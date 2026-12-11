@@ -7,7 +7,8 @@ keywords: ["EdiVote®", "PowerPoint audience response", "classroom clickers", "q
 website_url: https://www.replysystems.com/edivote-pro/
 website_urls:
   - https://www.replysystems.com/audience-response-software/
-updated: 2026-11-08
+translation_of: ../../de/loesungen/edivote-powerpoint-abstimmung.md
+updated: 2026-12-11
 ---
 
 # EdiVote® for training, classrooms and conferences
@@ -44,7 +45,7 @@ No distraction from email or messengers, no dependence on internet or Wi-Fi, ins
 
 - EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
 Related: [Keypads vs smartphones](../guides/keypads-vs-smartphones.md)

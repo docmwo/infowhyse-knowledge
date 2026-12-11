@@ -7,7 +7,8 @@ keywords: ["4elections", "AGM voting system", "shareholder meeting voting keypad
 website_url: https://www.replysystems.com/audience-response-software/
 website_urls:
   - https://www.replysystems.com/de/software-fuer-ted-abstimmungen/
-updated: 2026-09-26
+translation_of: ../../de/loesungen/4elections-hauptversammlung-wahlen.md
+updated: 2026-12-11
 ---
 
 # 4elections™ for AGMs and general meetings

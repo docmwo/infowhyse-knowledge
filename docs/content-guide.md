@@ -18,14 +18,27 @@ Ziel jedes Artikels: Eine Person (oder KI), die eine konkrete Frage hat, bekommt
 title: "…"                 # sucherfreundlich, 50–70 Zeichen
 description: "…"           # 1–2 Sätze, wird auch in llms.txt verwendet
 lang: de                   # de | en
-type: loesung              # branche | loesung | hardware | ratgeber | glossar | faq | unternehmen | guide | solution
+type: loesung              # de: branche | loesung | hardware | ratgeber | glossar | faq | unternehmen
+                           # en: industry | solution | hardware | guide | glossary | faq | company
 keywords: ["…"]            # Begriffe, nach denen Menschen suchen
 website_url: https://…     # maßgebliche Seite auf infowhyse.com / replysystems.com
 website_urls:              # optional, weitere Seiten
   - https://…
+translation_of: ../../de/…/artikel.md   # nur en: deutsches Gegenstück (für hreflang), optional
 updated: 2026-09-26
 ---
 ```
+
+## Zwei Sprachen, zwei Websites
+
+| Ordner | Website | Pfad | Import |
+|---|---|---|---|
+| `content/de` | infowhyse.com | `/wissen/…` | `--site infowhyse` |
+| `content/en` | replysystems.com | `/knowledge/…` | `--site replysystems` |
+
+Englische Ordner: `industries` (Branchen), `solutions` (Lösungen), `products` (Geräte), `guides` (Ratgeber); `about-reply-systems.md`, `faq.md`, `glossary.md` auf oberster Ebene. Englische Artikel werden für Leser in den USA und Großbritannien geschrieben, nicht wörtlich übersetzt: dortige Begriffe (roll-call vote, bylaws, HOA, AGM), keine deutschen Rechtsbezüge. Links in englischen Artikeln zeigen auf replysystems.com; Miete `https://www.replysystems.com/rent-keypads/`, Kauf `https://www.replysystems.com/buy-a-voting-system/`.
+
+Wird ein deutscher Artikel geändert, den englischen Artikel mit `translation_of` auf diese Datei ebenfalls prüfen.
 
 ## Aufbau
 
@@ -41,8 +54,9 @@ updated: 2026-09-26
 1. Suchanfrage oder Kundenfrage formulieren („Abstimmungssystem für …“).
 2. Datei im passenden Ordner anlegen (`kleinbuchstaben-mit-bindestrichen.md`).
 3. Innerlich verlinken: zu Lösung, Hardware und Ratgeber.
-4. `python scripts/build.py` ausführen: prüft Frontmatter, Links und erzeugt `llms.txt`.
-5. Committen.
+4. `python scripts/build.py` ausführen: prüft Frontmatter, Links und `translation_of`, erzeugt `llms.txt` und `site/<domain>/llms.txt`.
+5. Optional: `python scripts/import_wordpress.py --site replysystems --local` (bzw. `infowhyse`) prüft den Import ohne WordPress-Zugriff.
+6. Committen, dann in GitHub Actions „Test WordPress Import“ mit der passenden Zielseite starten.
 
 ## Interne Quellen
 

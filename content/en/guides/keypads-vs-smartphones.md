@@ -8,7 +8,8 @@ website_url: https://www.replysystems.com/reply-technology-advantages/
 website_urls:
   - https://www.replysystems.com/byopad/
   - https://www.replysystems.com/reply-keypads-and-clickers/
-updated: 2026-11-08
+translation_of: ../../de/ratgeber/keypad-oder-smartphone.md
+updated: 2026-12-11
 ---
 
 # Voting keypads vs smartphones
@@ -36,7 +37,7 @@ Use **keypads** for formal or critical votes, weak or restricted networks, mixed
 
 **Choose smartphones when** people join online, groups are small, or handing out devices is impractical.
 
-**Choose hybrid when** presence and remote participants must vote in one result: see [Hybrid voting with BYOPAD™](../solutions/hybrid-voting-byopad.md).
+**Choose hybrid when** presence and remote participants must vote in one result: see [Hybrid voting](../solutions/hybrid-voting.md).
 
 ## Common mistakes
 
@@ -50,4 +51,4 @@ Use **keypads** for formal or critical votes, weak or restricted networks, mixed
 - BYOPAD™: <https://www.replysystems.com/byopad/>
 - Keypads: <https://www.replysystems.com/reply-keypads-and-clickers/>
 
-Related: [Audience response systems explained](audience-response-systems-guide.md) · [Keypad overview](../products/reply-keypads-overview.md)
+Related: [Offline voting with keypads](../solutions/offline-voting-keypads.md) · [Audience response systems explained](audience-response-systems-guide.md) · [Keypad overview](../products/reply-keypads-overview.md)

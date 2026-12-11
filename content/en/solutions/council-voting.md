@@ -7,7 +7,8 @@ keywords: ["council voting system", "city council voting keypads", "CouncilARS",
 website_url: https://www.replysystems.com/town-hall-and-city-councils/
 website_urls:
   - https://www.replysystems.com/councilars/
-updated: 2026-09-26
+translation_of: ../../de/loesungen/councilars-kommunale-abstimmung.md
+updated: 2026-12-11
 ---
 
 # Electronic voting for councils and committees
@@ -52,4 +53,4 @@ Cheshire East Council (UK), Hansestadt Herford, Landeshauptstadt Magdeburg, Land
 - CouncilARS™: <https://www.replysystems.com/councilars/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [Keypad overview](../products/reply-keypads-overview.md) · [Hybrid voting](hybrid-voting-byopad.md)
+Related: [Keypad overview](../products/reply-keypads-overview.md) · [Hybrid voting](byopad-browser-voting.md)

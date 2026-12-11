@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /downloads/
+Disallow: /miab/
+Disallow: /meeting-in-a-box.com/
+
+Sitemap: https://www.replysystems.com/sitemap_index.xml

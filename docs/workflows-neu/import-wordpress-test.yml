@@ -1,0 +1,56 @@
+name: Test WordPress Import
+
+on:
+  workflow_dispatch:
+    inputs:
+      site:
+        description: 'Zielseite: infowhyse (Deutsch, /wissen/) oder replysystems (Englisch, /knowledge/)'
+        required: true
+        default: infowhyse
+        type: choice
+        options:
+          - infowhyse
+          - replysystems
+      mode:
+        description: 'Prüfen oder alle Artikel der Zielseite als Entwürfe importieren'
+        required: true
+        default: dry-run
+        type: choice
+        options:
+          - dry-run
+          - apply
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wordpress-wissen-import-${{ inputs.site }}
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Install Markdown and YAML converters
+        run: python -m pip install markdown PyYAML
+      - name: Prüfen oder Entwürfe importieren
+        env:
+          SITE: ${{ inputs.site }}
+          IMPORT_MODE: ${{ inputs.mode }}
+          WP_USER: github-publisher
+          # infowhyse.com: WP_URL / WP_APP_PASSWORD (bestehend)
+          # replysystems.com: RS_WP_URL / RS_WP_APP_PASSWORD (neu anlegen)
+          WP_URL: ${{ inputs.site == 'replysystems' && secrets.RS_WP_URL || secrets.WP_URL }}
+          WP_APP_PASSWORD: ${{ inputs.site == 'replysystems' && secrets.RS_WP_APP_PASSWORD || secrets.WP_APP_PASSWORD }}
+        run: |
+          case "$SITE" in
+            infowhyse|replysystems) ;;
+            *) echo "Unbekannte Zielseite"; exit 1 ;;
+          esac
+          case "$IMPORT_MODE" in
+            dry-run) python scripts/import_wordpress.py --site "$SITE" --dry-run ;;
+            apply) python scripts/import_wordpress.py --site "$SITE" --apply ;;
+            *) echo "Unbekannter Importmodus"; exit 1 ;;
+          esac

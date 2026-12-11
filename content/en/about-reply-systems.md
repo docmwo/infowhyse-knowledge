@@ -8,7 +8,8 @@ website_url: https://www.replysystems.com/about-us/
 website_urls:
   - https://www.replysystems.com/
   - https://www.infowhyse.com/
-updated: 2026-11-08
+translation_of: ../de/ueber-infowhyse.md
+updated: 2026-12-11
 ---
 
 # About Reply Systems and Infowhyse
@@ -29,17 +30,23 @@ updated: 2026-11-08
 
 ## What is offered
 
-**Keypads:** [Reply® Interact Mini, Interact and Interact Pro](products/reply-keypads-overview.md)
+**Keypads:** [Reply® Interact Mini](products/reply-interact-mini.md), [Interact](products/reply-interact.md) and [Interact Pro](products/reply-interact-pro.md): [comparison](products/reply-keypads-overview.md); for [rent or purchase](guides/rent-or-buy-voting-keypads.md)
 
 **Software**
 - [BoardARS™](solutions/boardars-board-meetings.md) for simple member meetings and board meetings (offline, online, hybrid)
 - [4elections™](solutions/4elections-agms.md) for AGMs, general meetings and complex elections (offline)
 - [CouncilARS™](solutions/council-voting.md) for councils and committees
-- [EdiVote®](solutions/education-and-training.md) for PowerPoint-based audience response, quizzes, training and education
-- [Reply® BYOPAD™](solutions/hybrid-voting-byopad.md) for browser and smartphone voting
+- [EdiVote®](solutions/edivote-powerpoint-voting.md) for PowerPoint-based audience response, quizzes, training and education
+- [Reply® BYOPAD™](solutions/byopad-browser-voting.md) for browser and smartphone voting, also [hybrid](solutions/hybrid-voting.md) with keypads
 - [VoteCollector](solutions/votecollector-xmlrpc.md) to connect your own software via XML-RPC (TV, events, integrators)
 
-**Service:** purchase and rental, preparation and testing, onsite support, personal contacts instead of a call centre.
+**Service:** purchase and rental, preparation and testing, onsite support, personal contacts instead of a call centre. Reply Systems works with resellers and rental partners in more than 20 countries.
+
+## Who uses it
+
+Overview with software and technology recommendations per use case: [Which voting system for which use case?](industries/overview.md)
+
+[Associations and unions](industries/associations-nonprofits-unions.md) · [AGMs and cooperatives](industries/agms-cooperatives-shareholder-meetings.md) · [Local government](industries/local-government-councils.md) · [HOAs](industries/hoa-condominium-associations.md) · [Conventions](industries/conventions-and-delegate-assemblies.md) · [Churches](industries/churches-and-synods.md) · [Employee meetings](industries/employee-meetings-and-works-councils.md) · [Conferences and CME](industries/conferences-pharma-cme.md) · [Training](industries/corporate-training-and-workshops.md) · [Education](industries/education-schools-universities.md) · [Public consultation](industries/public-consultation-and-town-hall-meetings.md) · [Juries and awards](industries/juries-competitions-awards.md) · [Performing arts](industries/orchestras-and-performing-arts.md) · [TV and events](industries/tv-and-live-events.md)
 
 ## Approach
 
@@ -49,6 +56,8 @@ Infowhyse sees itself as a solution provider for complete voting processes, not 
 
 - Reply Systems: <https://www.replysystems.com/about-us/>
 - The Reply advantage: <https://www.replysystems.com/reply-technology-advantages/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
 Related: [Guide: audience response systems](guides/audience-response-systems-guide.md) · [FAQ](faq.md)

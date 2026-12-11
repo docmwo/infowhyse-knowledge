@@ -1,52 +1,77 @@
 ---
 title: "FAQ: voting keypads, clickers and audience response systems"
-description: "Answers to common questions: what is an audience response system, do keypads need internet, keypads or smartphones, rental, security, secret ballots, hybrid meetings, proxies."
+description: "Answers to common questions: what is an audience response system, do keypads need internet, keypads or smartphones, rental, security, secret ballots, weighted votes, hybrid meetings, own software."
 lang: en
 type: faq
-keywords: ["audience response system FAQ", "clickers FAQ", "voting keypads FAQ", "rent voting keypads", "secret ballot keypads", "AGM voting FAQ"]
+keywords: ["audience response system FAQ", "clickers FAQ", "voting keypads FAQ", "rent voting keypads", "secret ballot keypads", "AGM voting FAQ", "electronic voting questions"]
 website_url: https://www.replysystems.com/
 website_urls:
   - https://www.replysystems.com/contact-us/
-updated: 2026-11-08
+translation_of: ../de/faq.md
+updated: 2026-12-11
 ---
 
 # FAQ
 
+## Basics
+
 **What is an audience response system?**
-A system that collects votes or answers from a group in real time using keypads or smartphones, a receiver and software. → [Guide](guides/audience-response-systems-guide.md)
+A system that collects votes or answers from a group in real time using keypads or smartphones, a receiver and software. In German-speaking countries it is often called a TED system. → [Guide](guides/audience-response-systems-guide.md)
 
 **What is the difference between a keypad and a clicker?**
 None: both terms describe the same voting device.
 
 **Do keypads need internet or Wi-Fi?**
-No. They transmit by radio to a receiver on the PC. Only browser voting (BYOPAD™) needs internet.
+No. They transmit by radio to a receiver on the PC. Only browser voting (BYOPAD™) needs internet. → [Offline voting with keypads](solutions/offline-voting-keypads.md)
+
+**Do participants need an app?**
+No. Keypads need no app, and BYOPAD™ runs in the browser.
+
+## Technology and choice
 
 **Keypads or smartphones?**
-Keypads for critical votes, weak networks and focus; smartphones for remote participants; hybrid for both. → [Comparison](guides/keypads-vs-smartphones.md)
+Keypads for critical votes, weak networks, mixed audiences and focus; smartphones for remote participants and smaller groups; hybrid for both. → [Comparison](guides/keypads-vs-smartphones.md)
 
 **Which keypad should I choose?**
 Interact Mini (5 buttons) for councils and classrooms, Interact (10) for versatile use, Interact Pro (rechargeable, about 100 m) for large AGMs and elections. → [Overview](products/reply-keypads-overview.md)
 
+**How many participants are possible?**
+It depends on keypads, software and configuration; systems range from 5 to several thousand keypads. Ask us to check capacity for your event.
+
+**Can I combine in-person and remote voting?**
+Yes, with keypads in the room plus BYOPAD™ for remote participants. → [Hybrid voting](solutions/hybrid-voting.md)
+
+**Can I use my own software with the keypads?**
+Yes, through the [VoteCollector](solutions/votecollector-xmlrpc.md): it is controlled via XML-RPC and returns raw data.
+
+## Voting rules
+
 **Can votes be weighted and proxies handled?**
-Yes. BoardARS™ supports one weighting, 4elections™ several (offline only). → [BoardARS](solutions/boardars-board-meetings.md) · [4elections](solutions/4elections-agms.md)
+Yes. BoardARS™ supports one weighting, 4elections™ several (offline only). → [Weighted votes and proxies](guides/weighted-votes-and-proxies.md)
 
 **Are secret ballots possible?**
-Yes; only totals are stored for secret votes. Whether a procedure is legally valid depends on your statutes and applicable law.
+Yes; only totals are stored for secret votes. Whether a procedure is legally valid depends on your bylaws and applicable law. → [Secret, open and roll-call votes](guides/secret-open-and-roll-call-votes.md)
 
-**Can I combine on-site and remote voting?**
-Yes, with keypads plus BYOPAD™. → [Hybrid voting](solutions/hybrid-voting-byopad.md)
+**Who sets majorities and quorums?**
+Law, bylaws or rules of procedure. The system applies them per motion. → [Majorities and quorums](guides/majorities-and-quorums.md)
+
+**Is it legally compliant?**
+The software produces traceable results and reports. Whether a voting method is permitted is governed by law, bylaws and rules of procedure. Reply Systems advises on the technical setup, not on legal questions.
+
+## Cost and ordering
 
 **Can I rent keypads?**
-Yes: <https://www.replysystems.com/contact-us/>. Purchase: <https://www.replysystems.com/contact-us/>.
+Yes. Rental: <https://www.replysystems.com/rent-keypads/> · Purchase: <https://www.replysystems.com/buy-a-voting-system/> → [Rent or buy?](guides/rent-or-buy-voting-keypads.md)
 
 **Are there recurring licence fees?**
 Software licences are one-off purchases and do not expire. Updates and support are included in the first year; renewal of the maintenance programme is optional.
 
-**Is it legally compliant?**
-The software produces traceable results and reports. Whether a voting method is permitted is governed by law, statutes and rules of procedure. This is not legal advice.
-
 **Where can I get a quote?**
 <https://www.replysystems.com/contact-us/>. Helpful details: event type, number of voters, voting types, on-site/online/hybrid, date.
+
+## Use cases
+
+Overview with software and technology per use case: [Which voting system for which use case?](industries/overview.md). Examples: [Associations](industries/associations-nonprofits-unions.md) · [AGMs](industries/agms-cooperatives-shareholder-meetings.md) · [Local government](industries/local-government-councils.md) · [HOAs](industries/hoa-condominium-associations.md) · [Conferences](industries/conferences-pharma-cme.md) · [Education](industries/education-schools-universities.md) · [TV and events](industries/tv-and-live-events.md)
 
 ## More information
 

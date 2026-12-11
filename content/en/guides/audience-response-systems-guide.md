@@ -48,9 +48,10 @@ Keypads are preferred for critical votes, weak networks, mixed audiences and to 
 ## Choosing a system
 
 - Formal voting? You need voting rights, proxies, weighted votes, majorities and reports: [BoardARS™](../solutions/boardars-board-meetings.md) and [4elections™](../solutions/4elections-agms.md), [CouncilARS™](../solutions/council-voting.md).
-- Presentations and training? [EdiVote®](../solutions/education-and-training.md).
-- Remote participants? [BYOPAD™](../solutions/hybrid-voting-byopad.md).
+- Presentations and training? [EdiVote®](../solutions/edivote-powerpoint-voting.md).
+- Remote participants? [BYOPAD™](../solutions/byopad-browser-voting.md) and [hybrid voting](../solutions/hybrid-voting.md).
 - Which keypad? [Keypad overview](../products/reply-keypads-overview.md).
+- Which software for your sector? [Overview by use case](../industries/overview.md).
 
 ## More information
 
@@ -59,5 +60,5 @@ Keypads are preferred for critical votes, weak networks, mixed audiences and to 
 - Applications: <https://www.replysystems.com/application/>
 - Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
-- Buy a voting system: <https://www.replysystems.com/contact-us/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>

@@ -2058,17 +2058,23 @@ Quelle / Source: https://www.replysystems.com/about-us/
 
 ## What is offered
 
-**Keypads:** [Reply® Interact Mini, Interact and Interact Pro](products/reply-keypads-overview.md)
+**Keypads:** [Reply® Interact Mini](products/reply-interact-mini.md), [Interact](products/reply-interact.md) and [Interact Pro](products/reply-interact-pro.md): [comparison](products/reply-keypads-overview.md); for [rent or purchase](guides/rent-or-buy-voting-keypads.md)
 
 **Software**
 - [BoardARS™](solutions/boardars-board-meetings.md) for simple member meetings and board meetings (offline, online, hybrid)
 - [4elections™](solutions/4elections-agms.md) for AGMs, general meetings and complex elections (offline)
 - [CouncilARS™](solutions/council-voting.md) for councils and committees
-- [EdiVote®](solutions/education-and-training.md) for PowerPoint-based audience response, quizzes, training and education
-- [Reply® BYOPAD™](solutions/hybrid-voting-byopad.md) for browser and smartphone voting
+- [EdiVote®](solutions/edivote-powerpoint-voting.md) for PowerPoint-based audience response, quizzes, training and education
+- [Reply® BYOPAD™](solutions/byopad-browser-voting.md) for browser and smartphone voting, also [hybrid](solutions/hybrid-voting.md) with keypads
 - [VoteCollector](solutions/votecollector-xmlrpc.md) to connect your own software via XML-RPC (TV, events, integrators)
 
-**Service:** purchase and rental, preparation and testing, onsite support, personal contacts instead of a call centre.
+**Service:** purchase and rental, preparation and testing, onsite support, personal contacts instead of a call centre. Reply Systems works with resellers and rental partners in more than 20 countries.
+
+## Who uses it
+
+Overview with software and technology recommendations per use case: [Which voting system for which use case?](industries/overview.md)
+
+[Associations and unions](industries/associations-nonprofits-unions.md) · [AGMs and cooperatives](industries/agms-cooperatives-shareholder-meetings.md) · [Local government](industries/local-government-councils.md) · [HOAs](industries/hoa-condominium-associations.md) · [Conventions](industries/conventions-and-delegate-assemblies.md) · [Churches](industries/churches-and-synods.md) · [Employee meetings](industries/employee-meetings-and-works-councils.md) · [Conferences and CME](industries/conferences-pharma-cme.md) · [Training](industries/corporate-training-and-workshops.md) · [Education](industries/education-schools-universities.md) · [Public consultation](industries/public-consultation-and-town-hall-meetings.md) · [Juries and awards](industries/juries-competitions-awards.md) · [Performing arts](industries/orchestras-and-performing-arts.md) · [TV and events](industries/tv-and-live-events.md)
 
 ## Approach
 
@@ -2078,6 +2084,8 @@ Infowhyse sees itself as a solution provider for complete voting processes, not 
 
 - Reply Systems: <https://www.replysystems.com/about-us/>
 - The Reply advantage: <https://www.replysystems.com/reply-technology-advantages/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
 Related: [Guide: audience response systems](guides/audience-response-systems-guide.md) · [FAQ](faq.md)
@@ -2088,41 +2096,65 @@ Related: [Guide: audience response systems](guides/audience-response-systems-gui
 
 Quelle / Source: https://www.replysystems.com/
 
+## Basics
+
 **What is an audience response system?**
-A system that collects votes or answers from a group in real time using keypads or smartphones, a receiver and software. → [Guide](guides/audience-response-systems-guide.md)
+A system that collects votes or answers from a group in real time using keypads or smartphones, a receiver and software. In German-speaking countries it is often called a TED system. → [Guide](guides/audience-response-systems-guide.md)
 
 **What is the difference between a keypad and a clicker?**
 None: both terms describe the same voting device.
 
 **Do keypads need internet or Wi-Fi?**
-No. They transmit by radio to a receiver on the PC. Only browser voting (BYOPAD™) needs internet.
+No. They transmit by radio to a receiver on the PC. Only browser voting (BYOPAD™) needs internet. → [Offline voting with keypads](solutions/offline-voting-keypads.md)
+
+**Do participants need an app?**
+No. Keypads need no app, and BYOPAD™ runs in the browser.
+
+## Technology and choice
 
 **Keypads or smartphones?**
-Keypads for critical votes, weak networks and focus; smartphones for remote participants; hybrid for both. → [Comparison](guides/keypads-vs-smartphones.md)
+Keypads for critical votes, weak networks, mixed audiences and focus; smartphones for remote participants and smaller groups; hybrid for both. → [Comparison](guides/keypads-vs-smartphones.md)
 
 **Which keypad should I choose?**
 Interact Mini (5 buttons) for councils and classrooms, Interact (10) for versatile use, Interact Pro (rechargeable, about 100 m) for large AGMs and elections. → [Overview](products/reply-keypads-overview.md)
 
+**How many participants are possible?**
+It depends on keypads, software and configuration; systems range from 5 to several thousand keypads. Ask us to check capacity for your event.
+
+**Can I combine in-person and remote voting?**
+Yes, with keypads in the room plus BYOPAD™ for remote participants. → [Hybrid voting](solutions/hybrid-voting.md)
+
+**Can I use my own software with the keypads?**
+Yes, through the [VoteCollector](solutions/votecollector-xmlrpc.md): it is controlled via XML-RPC and returns raw data.
+
+## Voting rules
+
 **Can votes be weighted and proxies handled?**
-Yes. BoardARS™ supports one weighting, 4elections™ several (offline only). → [BoardARS](solutions/boardars-board-meetings.md) · [4elections](solutions/4elections-agms.md)
+Yes. BoardARS™ supports one weighting, 4elections™ several (offline only). → [Weighted votes and proxies](guides/weighted-votes-and-proxies.md)
 
 **Are secret ballots possible?**
-Yes; only totals are stored for secret votes. Whether a procedure is legally valid depends on your statutes and applicable law.
+Yes; only totals are stored for secret votes. Whether a procedure is legally valid depends on your bylaws and applicable law. → [Secret, open and roll-call votes](guides/secret-open-and-roll-call-votes.md)
 
-**Can I combine on-site and remote voting?**
-Yes, with keypads plus BYOPAD™. → [Hybrid voting](solutions/hybrid-voting-byopad.md)
+**Who sets majorities and quorums?**
+Law, bylaws or rules of procedure. The system applies them per motion. → [Majorities and quorums](guides/majorities-and-quorums.md)
+
+**Is it legally compliant?**
+The software produces traceable results and reports. Whether a voting method is permitted is governed by law, bylaws and rules of procedure. Reply Systems advises on the technical setup, not on legal questions.
+
+## Cost and ordering
 
 **Can I rent keypads?**
-Yes: <https://www.replysystems.com/contact-us/>. Purchase: <https://www.replysystems.com/contact-us/>.
+Yes. Rental: <https://www.replysystems.com/rent-keypads/> · Purchase: <https://www.replysystems.com/buy-a-voting-system/> → [Rent or buy?](guides/rent-or-buy-voting-keypads.md)
 
 **Are there recurring licence fees?**
 Software licences are one-off purchases and do not expire. Updates and support are included in the first year; renewal of the maintenance programme is optional.
 
-**Is it legally compliant?**
-The software produces traceable results and reports. Whether a voting method is permitted is governed by law, statutes and rules of procedure. This is not legal advice.
-
 **Where can I get a quote?**
 <https://www.replysystems.com/contact-us/>. Helpful details: event type, number of voters, voting types, on-site/online/hybrid, date.
+
+## Use cases
+
+Overview with software and technology per use case: [Which voting system for which use case?](industries/overview.md). Examples: [Associations](industries/associations-nonprofits-unions.md) · [AGMs](industries/agms-cooperatives-shareholder-meetings.md) · [Local government](industries/local-government-councils.md) · [HOAs](industries/hoa-condominium-associations.md) · [Conferences](industries/conferences-pharma-cme.md) · [Education](industries/education-schools-universities.md) · [TV and events](industries/tv-and-live-events.md)
 
 ## More information
 
@@ -2136,27 +2168,41 @@ The software produces traceable results and reports. Whether a voting method is 
 
 Quelle / Source: https://www.replysystems.com/how-it-works/
 
-**Audience response system (ARS):** system that collects and displays answers or votes from a group in real time. → [Guide](guides/audience-response-systems-guide.md)
+**Absolute majority:** more than half of all members entitled to vote (or of those present, depending on the rules). → [Majorities and quorums](guides/majorities-and-quorums.md)
 
-**BYOD / BYOPAD™:** participants use their own smartphone, tablet or laptop to vote. BYOPAD™ is Reply's browser-based tool. → [BYOPAD™](solutions/hybrid-voting-byopad.md)
+**Audience response system (ARS):** system that collects, evaluates and displays answers or votes from a group in real time. → [Guide](guides/audience-response-systems-guide.md)
+
+**BYOD / BYOPAD™:** participants use their own smartphone, tablet or laptop to vote in the browser, without an app. BYOPAD™ ("Bring Your Own Pad") is Reply's browser-based tool. → [BYOPAD™](solutions/byopad-browser-voting.md)
 
 **Clicker:** informal term for a voting keypad.
 
-**Hybrid voting:** on-site and remote participants vote in the same vote with one result.
+**Electronic election:** a vote in which people are elected to an office or board; often subject to additional legal requirements.
 
-**Keypad (voting device):** handheld wireless device for casting votes; linked to one participant; no app needed. → [Keypads](products/reply-keypads-overview.md)
+**Electronic voting system:** the complete system of keypads or browser access, receiver, software, result display and reports. → [Offline voting](solutions/offline-voting-keypads.md)
 
-**Named vote:** each vote is assigned to a participant and recorded.
+**Hybrid voting:** in-person and remote participants vote in the same vote with one result. → [Hybrid voting](solutions/hybrid-voting.md)
 
-**Proxy:** authorisation for a person to exercise another person's voting right, in whole or in part.
+**Keypad (voting device):** handheld wireless device for casting votes; linked to one participant; no app needed. → [Keypads compared](products/reply-keypads-overview.md)
+
+**Live voting:** voting during a running event with a result within seconds, for example at a conference, in training or on a TV show. → [EdiVote®](solutions/edivote-powerpoint-voting.md)
+
+**Majority of votes cast:** more than half of the votes actually cast; abstentions and blanks are usually not counted.
+
+**Named vote / roll-call vote:** each vote is assigned to a participant and recorded. → [Secret, open and roll-call votes](guides/secret-open-and-roll-call-votes.md)
+
+**Offline voting:** electronic voting without internet in a closed system of keypads, receiver and software.
+
+**Proxy:** authorisation for a person to exercise another person's voting right, in whole or in part. → [Weighted votes and proxies](guides/weighted-votes-and-proxies.md)
+
+**Qualified majority:** a higher threshold than a simple majority, for example two-thirds for bylaw amendments.
 
 **Quorum:** minimum requirement (attendance or votes cast) for a valid resolution.
 
 **Secret ballot:** individual votes cannot be traced; only the overall result is recorded.
 
-**TED system:** German term for an electronic voting system or ARS.
+**TED system:** German term for an electronic voting system or ARS (originally "Tele-Dialog").
 
-**Weighted vote:** a vote that counts differently, for example by shares or number of delegates.
+**Weighted vote:** a vote that counts differently, for example by shares, ownership share or number of delegates.
 
 ## More information
 
@@ -2203,9 +2249,10 @@ Keypads are preferred for critical votes, weak networks, mixed audiences and to 
 ## Choosing a system
 
 - Formal voting? You need voting rights, proxies, weighted votes, majorities and reports: [BoardARS™](../solutions/boardars-board-meetings.md) and [4elections™](../solutions/4elections-agms.md), [CouncilARS™](../solutions/council-voting.md).
-- Presentations and training? [EdiVote®](../solutions/education-and-training.md).
-- Remote participants? [BYOPAD™](../solutions/hybrid-voting-byopad.md).
+- Presentations and training? [EdiVote®](../solutions/edivote-powerpoint-voting.md).
+- Remote participants? [BYOPAD™](../solutions/byopad-browser-voting.md) and [hybrid voting](../solutions/hybrid-voting.md).
 - Which keypad? [Keypad overview](../products/reply-keypads-overview.md).
+- Which software for your sector? [Overview by use case](../industries/overview.md).
 
 ## More information
 
@@ -2214,8 +2261,67 @@ Keypads are preferred for critical votes, weak networks, mixed audiences and to 
 - Applications: <https://www.replysystems.com/application/>
 - Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
-- Buy a voting system: <https://www.replysystems.com/contact-us/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
+
+---
+
+# Checklist: how to choose an electronic voting system and supplier
+
+Quelle / Source: https://www.replysystems.com/reply-technology-advantages/
+
+## Short answer
+
+Choose a voting system by the **voting process**, not by the device: who may vote, how votes are weighted, which majorities apply, how results are documented and what happens if something fails. The questions below also work for tenders, RFPs and quote comparisons.
+
+## Questions to ask
+
+**Voting functions**
+- [ ] Open, named (roll-call) and secret votes per agenda item?
+- [ ] Weighted votes, proxies, exclusion of individual participants?
+- [ ] Any majority and quorum, set per motion?
+- [ ] Elections with several candidates and ballots?
+- [ ] Attendance and quorum visible live?
+- [ ] Can a vote be changed while voting is open, with a clear rule?
+
+**Technology and failure safety**
+- [ ] Does it work without internet and Wi-Fi?
+- [ ] What happens on power failure, keypad failure or connection loss?
+- [ ] Spare keypads and support on the day?
+- [ ] Range and capacity suited to the room and audience?
+- [ ] In person, online and hybrid in **one** result?
+
+**Data protection and security**
+- [ ] Where is the data stored (local, cloud, server)?
+- [ ] Are only totals stored for secret ballots?
+- [ ] How long is session data kept, and how is it deleted?
+- [ ] Is the radio or browser transmission encrypted?
+
+**Documentation**
+- [ ] Print-ready report per resolution (PDF, Excel)?
+- [ ] Can named results be exported?
+
+**Support and cost**
+- [ ] A personal contact instead of an anonymous hotline?
+- [ ] Preparation, test run and training included?
+- [ ] Clear cost model: purchase, rental, recurring licence, maintenance?
+- [ ] Can it grow with your needs?
+
+## How Reply Systems addresses these points
+
+- **No internet and no cloud** with Reply® radio keypads; browser voting as a complement
+- **Preparation as part of the project:** bylaws, voting rights, majorities, test run, direct contacts
+- **One-off software purchase**, updates and support in the first year, rental available
+- **Documentation:** PDF, Excel, text or screenshot depending on the software
+- Reply® technology in use since 1990; according to Reply Systems more than 6 million keypads produced
+
+## More information
+
+- The Reply advantage: <https://www.replysystems.com/reply-technology-advantages/>
+- Audience response software: <https://www.replysystems.com/audience-response-software/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Meeting preparation checklist](meeting-preparation-checklist.md) · [Keypads vs smartphones](keypads-vs-smartphones.md)
 
 ---
 
@@ -2246,7 +2352,7 @@ Use **keypads** for formal or critical votes, weak or restricted networks, mixed
 
 **Choose smartphones when** people join online, groups are small, or handing out devices is impractical.
 
-**Choose hybrid when** presence and remote participants must vote in one result: see [Hybrid voting with BYOPAD™](../solutions/hybrid-voting-byopad.md).
+**Choose hybrid when** presence and remote participants must vote in one result: see [Hybrid voting](../solutions/hybrid-voting.md).
 
 ## Common mistakes
 
@@ -2260,7 +2366,1172 @@ Use **keypads** for formal or critical votes, weak or restricted networks, mixed
 - BYOPAD™: <https://www.replysystems.com/byopad/>
 - Keypads: <https://www.replysystems.com/reply-keypads-and-clickers/>
 
-Related: [Audience response systems explained](audience-response-systems-guide.md) · [Keypad overview](../products/reply-keypads-overview.md)
+Related: [Offline voting with keypads](../solutions/offline-voting-keypads.md) · [Audience response systems explained](audience-response-systems-guide.md) · [Keypad overview](../products/reply-keypads-overview.md)
+
+---
+
+# Majorities, quorums and abstentions in electronic voting
+
+Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
+
+## Short answer
+
+Which **majority** a motion needs and when a meeting has a **quorum** is determined by law, your bylaws or rules of procedure, not by the software. A good voting system lets you set majorities and quorums **per agenda item** and shows whether a quorum is present throughout the meeting.
+
+## Terms
+
+| Term | Meaning |
+|---|---|
+| Quorum | minimum attendance (or votes) required for the meeting to take valid decisions; depends on members present, voting rights, proxies and exclusions |
+| Simple majority | more yes than no votes; whether abstentions count depends on the rules |
+| Majority of votes cast | more than half of the votes cast; blanks and abstentions are usually not counted as votes cast |
+| Absolute majority | more than half of all members entitled to vote, or of those present, depending on the rules |
+| Qualified majority / two-thirds | a higher threshold, for example for bylaw amendments |
+| Unanimity | all votes cast are yes |
+
+How abstentions are counted is one of the most common points of dispute and must be settled in advance. In the US, many organisations adopt *Robert's Rules of Order* as their parliamentary authority, which counts a majority as more than half of the votes cast, without abstentions, unless the bylaws say otherwise. Other rules, laws and countries may differ.
+
+## What to watch
+
+- **Each motion** can require a different majority; do not set "simple majority" across the board.
+- Check the quorum **before every relevant vote**, especially when people arrive or leave.
+- Set majorities and quorums **during preparation**; changes in the running meeting increase the risk of error.
+- Weights and proxies feed into the majority calculation ([Weighted votes and proxies](weighted-votes-and-proxies.md)).
+
+## Typical errors
+
+- Bylaws misinterpreted
+- One majority for all motions
+- Changes made only during the meeting
+- Treatment of abstentions not clarified
+
+This is not legal advice. If in doubt, clarify the interpretation with your counsel or parliamentarian beforehand; the vote is then configured to your rules.
+
+## More information
+
+- BoardARS™: <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Audience response software: <https://www.replysystems.com/audience-response-software/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [4elections™](../solutions/4elections-agms.md) (freely selectable quorum) · [Meeting preparation checklist](meeting-preparation-checklist.md)
+
+---
+
+# Preparing an electronic vote: checklist for chairs, secretaries and organisers
+
+Quelle / Source: https://www.replysystems.com/how-it-works/
+
+## Short answer
+
+An electronic vote is decided in the preparation, not on the day. The biggest sources of error are rarely technical; they are unclear procedures, misread bylaws and missing organisation. Settle **voting rights, proxies, majorities, registration and documentation** before the meeting and run a **test**.
+
+## Checklist
+
+### 1. Clarify the rules (weeks before)
+- [ ] Who may vote? Are there different vote weights?
+- [ ] Are proxies or transfers of voting rights allowed, and to what extent?
+- [ ] Which majority applies to which agenda item (simple, absolute, qualified)?
+- [ ] How is the quorum defined?
+- [ ] Must certain people be excluded from voting on certain items?
+- [ ] Which votes are secret, which by roll call?
+- [ ] Is hybrid or online participation permitted (law, bylaws, standing orders)?
+
+### 2. Prepare the content
+- [ ] Create or import the agenda and motions
+- [ ] Word each question unambiguously (Yes/No/Abstain, choice)
+- [ ] Set candidate lists and election mode (rounds, run-off)
+
+### 3. Participants and registration
+- [ ] Participant register with voting rights and weights
+- [ ] Record and check proxies before the meeting
+- [ ] Organise keypad handout or access codes
+- [ ] Plan a short briefing for participants
+
+### 4. Technology
+- [ ] Check room, projector, receiver position and range
+- [ ] Plan spare keypads and batteries
+- [ ] For hybrid: test the network and access data
+- [ ] Run a test with the chair and the minute taker
+
+### 5. On the day
+- [ ] Test keypads before the start
+- [ ] Check the quorum before every relevant vote, especially when people arrive or leave
+- [ ] Avoid changing proxies or voting rights in the middle of the meeting
+
+### 6. After the meeting
+- [ ] Save the report (PDF, Excel, text)
+- [ ] Transfer the results to the minutes
+- [ ] Delete or archive session data according to your data protection rules
+
+## Typical errors
+
+- Bylaws not checked in advance, majorities set up wrongly
+- One majority used for all motions
+- Proxies handled only during the meeting
+- Keypads handed out without assignment
+- Receiver placed badly
+- Participants not informed about the procedure
+- Changes not documented
+
+## More information
+
+- How it works: <https://www.replysystems.com/how-it-works/>
+- Board meetings and AGMs: <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Weighted votes and proxies](weighted-votes-and-proxies.md) · [Majorities and quorums](majorities-and-quorums.md)
+
+---
+
+# Rent or buy voting keypads? A decision guide
+
+Quelle / Source: https://www.replysystems.com/rent-keypads/
+
+## Short answer
+
+**Renting** makes sense for single or occasional events (an annual meeting, a conference, a TV production). **Buying** pays off when keypads are used regularly (council or board meetings, ongoing training). Reply Systems offers Reply® keypads for rent and for purchase; prices are quoted according to quantity and period. Reply Systems also works with resellers and rental partners in more than 20 countries.
+
+## Criteria
+
+| Question | Leans to renting | Leans to buying |
+|---|---|---|
+| How often per year? | 1–3 times | regularly, e.g. monthly meetings |
+| How many keypads? | very many, but rarely | a core set that can grow |
+| Who runs the technology? | external support wanted | own staff available |
+| Storage and maintenance | should not be your concern | not a problem |
+| Budgeting | per event | one-off investment |
+
+## When buying
+
+- Software (for example CouncilARS™, BoardARS™, EdiVote®) is bought as a licence; the licence does not expire.
+- Updates and support are included in the first year; the maintenance programme is optional afterwards.
+- Keypads can be added one at a time as your body grows.
+- Plan spare keypads and a carry case.
+
+## When renting
+
+- Agree on date and duration, delivery and return.
+- A test run before the event is worthwhile, and so is a briefing for the chair or presenter.
+- Book onsite technical support if needed.
+
+## What to include in a quote request
+
+- Type of event and date
+- Number of voting participants and number of proxies
+- Types of votes (open, secret, named, elections, weighted)
+- In person, online or hybrid
+- Room and equipment (projector, network)
+- Reports and documentation needed
+
+## More information
+
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Reply® keypads compared](../products/reply-keypads-overview.md) · [Checklist: choosing a voting system](choosing-a-voting-system-checklist.md)
+
+---
+
+# Secret ballot, open vote and roll-call vote: how to run them electronically
+
+Quelle / Source: https://www.replysystems.com/councilars/
+
+## Short answer
+
+In a **named (roll-call) vote**, each vote is assigned to a participant and recorded. In a **secret ballot**, only the overall result is stored and individual votes cannot be reconstructed. **Open** means voting behaviour is visible (for example on a traffic-light display) but does not have to be recorded in the minutes. Electronic systems such as CouncilARS™ and BoardARS™ support these variants per agenda item.
+
+## The variants
+
+| Variant | Individual vote visible | Individual vote recorded | Typical use |
+|---|---|---|---|
+| Open | yes, during the vote | optional | motions in boards and councils |
+| Named (roll-call) | yes | yes | councils, resolutions that must be documented |
+| Unnamed | no | no, only the total (in CouncilARS™) | standard vote without individual assignment |
+| Secret | no | no, only the total | elections of officers and boards, sensitive resolutions |
+
+## Requirements
+
+**Named:** unambiguous identification of each participant, correct voting rights and proxies, complete records. CouncilARS™ can also record party-group behaviour (not for secret votes).
+
+**Secret:** anonymised votes, a traceable overall result, protection of personal data. For secret ballots, BoardARS™ and CouncilARS™ store only the total.
+
+## Elections need extra care
+
+Whether and how a **secret election** may be held electronically is governed by law, bylaws or standing orders and differs by organisation and country. In councils, for example, a result displayed on a wall screen can conflict with ballot secrecy, and some supervisory authorities require paper ballots for secret elections. This is not legal advice; check your rules before the meeting.
+
+## Best practice
+
+Decide during preparation which agenda items are voted secretly or by roll call and which reports you need afterwards. This avoids misconfiguration during the meeting.
+
+## More information
+
+- CouncilARS™ (roll-call votes): <https://www.replysystems.com/councilars/>
+- BoardARS™ (secret ballots): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Council voting](../solutions/council-voting.md) · [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md)
+
+---
+
+# Security and data protection in electronic voting
+
+Quelle / Source: https://www.replysystems.com/reply-technology-advantages/
+
+## Short answer
+
+With Reply® keypads, in-person votes travel by **encrypted radio without internet**, the data stays **locally on the organiser's PC**, and there is **no cloud connection** (CouncilARS™). With browser voting (BYOPAD™), votes pass through a server and session data is deleted after the session. For secret ballots, only the overall result is stored. No method offers absolute security; what matters is a suitable concept and good organisation.
+
+## Wireless keypads (Reply® Interact)
+
+- **Proprietary radio protocol** with its own encryption and integrity check; signals can only be read or generated with the matching parameters (modulation, address, format).
+- **Short range:** the signal essentially stays within the meeting room.
+- **Confirmation to the keypad:** participants see that their vote arrived.
+- **Honest assessment:** any encryption can in principle be broken with enough effort; the aim is to make interception and forgery as hard as possible.
+
+## Browser voting (BYOPAD™)
+
+- No app, no user registration
+- Encrypted transmission; votes pass through a server; session data is deleted after the session
+- **Choose event codes that cannot be guessed**, and for sensitive sessions use a session password or individual passwords per participant
+- Session types: anonymous, anonymous with password, identified with individual password
+
+## Data storage
+
+| Question | Answer |
+|---|---|
+| Where is keypad voting data stored? | only on the organiser's PC |
+| Cloud? | no (CouncilARS™) |
+| Internet needed? | no for keypads; yes for browser voting |
+| Secret ballot | only the total is stored |
+| Named vote | individual votes are recorded |
+| Retention and deletion | set by the organiser according to its data protection rules |
+
+## Recommendations for organisers
+
+- Decide before the meeting which data is stored and for how long.
+- Collect personal data (names, voting rights) only to the extent necessary.
+- For livestreams, obtain the consent of those shown where required.
+- Do not display keypads' assignments or access data publicly.
+
+Infowhyse is based in Germany, where the EU General Data Protection Regulation (GDPR) applies. The legal assessment for your meeting (data protection, public records, corporate or association law) is a matter for the organiser and its counsel.
+
+## More information
+
+- The Reply advantage: <https://www.replysystems.com/reply-technology-advantages/>
+- How it works: <https://www.replysystems.com/how-it-works/>
+- BYOPAD™: <https://www.replysystems.com/byopad/>
+- Privacy policy and terms: <https://www.replysystems.com/terms-of-use/>
+
+Related: [Offline voting with keypads](../solutions/offline-voting-keypads.md) · [Secret, open and roll-call votes](secret-open-and-roll-call-votes.md)
+
+---
+
+# Weighted votes and proxies in electronic voting
+
+Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
+
+## Short answer
+
+**Weighted votes** mean that not every vote has the same value, for example by shares, number of members represented or statutory rules. **Proxies** authorise a person to exercise another person's voting right in whole or in part. Both must be set up unambiguously before the vote. Voting systems manage weights per keypad and assign votes to the proxy holder: BoardARS™ handles one weighting, 4elections™ several.
+
+## Weighted votes
+
+**Where they occur:** AGMs and shareholder meetings (shares), cooperatives, HOAs and condominium associations (unit or ownership shares), federations with delegate votes.
+
+**What the system must do:**
+- different weights per keypad or participant
+- show head count and weighted votes side by side (BoardARS™)
+- document changes traceably
+- test the weighting before the event
+
+## Proxies
+
+**Whether proxies are allowed, and how many, is set by law or your bylaws.** The system applies the result of those rules.
+
+**Typical process:**
+1. Record the proxy and check its validity
+2. Assign it to the proxy holder
+3. Include it in the weighting
+4. Document it for the final report
+
+**Typical errors:** no bylaw check, the same proxy assigned twice, outdated participant data, incomplete documentation.
+
+## Rule of thumb
+
+Proxies and weights belong in the preparation, not in the running meeting. Changes mid-meeting increase the risk of errors and slow things down.
+
+## More information
+
+- BoardARS™: <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Audience response software: <https://www.replysystems.com/audience-response-software/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md) · [Majorities and quorums](majorities-and-quorums.md) · [HOAs](../industries/hoa-condominium-associations.md)
+
+---
+
+# Voting system for AGMs, cooperatives and shareholder meetings
+
+Quelle / Source: https://www.replysystems.com/audience-response-software/
+
+## Short answer
+
+At annual general meetings (AGMs), cooperative general meetings and shareholder meetings, what matters is **weighted votes, shares, quorums, proxies and complete documentation**. Infowhyse provides **4elections™** with **Reply® Interact Pro** or **Interact** keypads: several different weights per keypad, freely selectable quorums, postal votes, complex elections with several rounds and detailed logging. 4elections™ works offline only. For simpler meetings, including hybrid ones, there is BoardARS™.
+
+## Typical votes
+
+- Appropriation of profits, approval of the board's and supervisory board's actions
+- Election of directors, supervisory board, delegates and advisory boards
+- Amendments to articles or bylaws and capital measures
+- For cooperatives: mergers, annual accounts, elections
+
+## Special requirements
+
+- **Shares or voting rights** differ; one vote does not count the same for everyone
+- **Proxies and postal votes** must be recorded before the meeting starts
+- **The quorum changes** as participants arrive or leave
+- **Individual exclusions** from certain votes
+- **Documentation** per resolution for the chair, the notary or company secretary and the minutes
+- **Large attendance** and big halls: range and channel planning
+
+## What the system does
+
+| Requirement | Implementation |
+|---|---|
+| Weighted votes | different weights per keypad; head count and weighted votes side by side |
+| Quorums and majorities | freely selectable quorum per agenda item |
+| Registration | network-based registration front end, overview of shares and participants present |
+| Postal votes | taken into account |
+| Elections | one or several candidates, several rounds with one click |
+| Open, named, secret | per agenda item |
+| Minutes | detailed log per voting event, print-ready |
+
+In Infowhyse's experience, most errors do not come from the technology but from unclear rules in the articles or bylaws. That is why voting rights, majorities and special cases are reviewed together in advance. This is not legal advice; please clarify legal questions with your counsel.
+
+## Recommended setup
+
+- **In person:** [Reply® Interact Pro](../products/reply-interact-pro.md) (rechargeable, about 100 m range, candidate elections) or [Interact](../products/reply-interact.md)
+- **Hybrid:** 4elections™ works offline only. If remote participants are to vote via [BYOPAD™](../solutions/byopad-browser-voting.md), use [BoardARS™](../solutions/boardars-board-meetings.md); for complex requirements, please ask us.
+
+## More information
+
+- Audience response software: <https://www.replysystems.com/audience-response-software/>
+- Board meetings and AGMs: <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Reply® Interact Pro: <https://www.replysystems.com/reply-interact-pro/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [4elections™](../solutions/4elections-agms.md) · [Weighted votes and proxies](../guides/weighted-votes-and-proxies.md) · [Majorities and quorums](../guides/majorities-and-quorums.md)
+
+---
+
+# Voting system for associations, nonprofits and unions: annual meetings and elections
+
+Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
+
+## Short answer
+
+For member and delegate meetings of associations, nonprofits, federations and unions, Infowhyse offers **BoardARS™** (straightforward votes, single elections of up to 5 people, also online via **BYOPAD™** or hybrid) and **4elections™** (complex elections, quorums, several weightings, offline only), both with **Reply® voting keypads**. Keypads can be rented, so even small organisations can use them for a single annual meeting.
+
+## Typical votes
+
+- Approval of the board's report and accounts
+- Election of the board, officers, delegates and auditors
+- Bylaw amendments (often with a two-thirds or other qualified majority)
+- Budget and membership dues
+- Motions from the membership
+
+## What associations expect from a system
+
+- **Clear voting rights:** who may vote and who is excluded on certain items (for example board members when their own actions are approved)
+- **Proxies and delegate votes**, sometimes weighted by the number of members represented
+- **Secret ballots** for elections, open votes on motions
+- **Fast, accurate counting** instead of hands and paper ballots
+- **Documentation** for the minutes
+- **Usable by all ages**, also without smartphone experience
+
+## Recommended setup
+
+| Situation | Recommendation |
+|---|---|
+| In-person meeting, mixed ages, many participants | Keypads (Interact Mini / Interact / Pro), offline; 4elections™ for complex elections and weightings |
+| Members spread out, online participation wanted | BYOPAD™ (browser) with BoardARS™ |
+| Both in the same meeting | Hybrid: keypads in the room plus BYOPAD™ (BoardARS™) |
+| One-off meeting, no purchase needed | Rent keypads |
+
+Why keypads: no smartphone distraction, no internet needed, simple to use, fast and accurate counts. Whether an electronic, hybrid or fully virtual meeting is permitted depends on applicable law and your bylaws; check this during preparation.
+
+## Common questions
+
+**How many keypads do we need?**
+One per voting member or delegate. With proxies, one keypad can carry several votes. We size the system from your participant list.
+
+**Can we rent keypads?**
+Yes: <https://www.replysystems.com/rent-keypads/>
+
+**What happens to data in a secret ballot?**
+Only the overall result is stored, no individual votes.
+
+## More information
+
+- BoardARS™: <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Audience response software: <https://www.replysystems.com/audience-response-software/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md) · [Rent or buy](../guides/rent-or-buy-voting-keypads.md) · [Meeting preparation checklist](../guides/meeting-preparation-checklist.md)
+
+---
+
+# Voting system for churches, synods and congregational meetings
+
+Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
+
+## Short answer
+
+For synods, church conventions and conferences, church councils, vestries and congregational meetings, **BoardARS™** with **Reply® keypads** fits well. The keypads need no app and no technical knowledge, which matters for bodies with a wide age range. Secret ballots, single elections of up to 5 people, voting-rights administration and minutes are supported; remote members can join via BYOPAD™.
+
+## Typical votes
+
+- Election of council members, officers and delegates
+- Budgets, staffing and building projects
+- Resolutions at synods and conventions
+- Congregational meetings with opinion polls
+
+## Requirements
+
+- **Very simple operation** for all ages, clear buttons, confirmation of each vote
+- **Secret ballots** for elections
+- **Independence from the network** in parish halls and churches with weak coverage
+- **Quorum and attendance** documented
+- **Cost control:** keypads can be rented for a single meeting
+
+## Recommended setup
+
+- Council and committee meetings: [Reply® Interact Mini](../products/reply-interact-mini.md) with BoardARS™
+- Larger synods and conventions: [Interact](../products/reply-interact.md) or [Interact Pro](../products/reply-interact-pro.md)
+- Remote members: [BYOPAD™](../solutions/byopad-browser-voting.md)
+- Complex elections with several ballots: [4elections™](../solutions/4elections-agms.md)
+
+Infowhyse's customers include church youth organisations in Germany.
+
+## More information
+
+- Board meetings and AGMs (BoardARS™): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [Associations and nonprofits](associations-nonprofits-unions.md)
+
+---
+
+# Audience response for conferences, pharma events and CME
+
+Quelle / Source: https://www.replysystems.com/edivote-pro/
+
+## Short answer
+
+For congresses, scientific conferences, pharma meetings and continuing medical education (CME), **EdiVote®** connects live questions with PowerPoint. The audience answers with **Reply® keypads** or **smartphones (BYOPAD™)**. Results appear in the presentation immediately and can be analysed in an Excel report.
+
+## Typical uses
+
+- **Knowledge checks before and after a talk** to show learning progress
+- **Case votes** in symposia and workshops
+- **Opinion polls** and audience questions without microphone logistics
+- **Anonymous feedback** on sessions and speakers
+- **Quizzes** and gamification to keep attendees engaged
+- **Breakdowns by group**, for example by specialty (demographic analysis)
+
+## Requirements
+
+- Answers within seconds, even with hundreds of participants
+- Reliable even when hotel Wi-Fi is overloaded
+- Anonymous answers where needed
+- Integration into speakers' existing slide decks
+- Reports for organisers and sponsors
+
+## Keypads or smartphones?
+
+| | Keypads | Smartphones (BYOPAD™) |
+|---|---|---|
+| Network needed | no | yes |
+| Distraction | low | higher |
+| Device handout | yes | no |
+| Cost for very large groups | rental | lower |
+| Remote attendees | only with add-on | yes |
+
+Many conferences mix both: keypads in the hall, BYOPAD™ for online attendees. Details: [Keypads vs smartphones](../guides/keypads-vs-smartphones.md).
+
+## Practical notes
+
+- EdiVote® runs with PowerPoint for Windows (2016 up to Office 365; not the browser version, not Mac). Check early if speakers use Macs.
+- Keypads can be **rented** for a conference.
+- A rehearsal before the event reduces risk; presentations and run-of-show can be prepared together with the organiser.
+
+## More information
+
+- EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
+- BYOPAD™: <https://www.replysystems.com/byopad/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [EdiVote®](../solutions/edivote-powerpoint-voting.md) · [TV and live events](tv-and-live-events.md)
+
+---
+
+# Voting system for conventions, delegate assemblies and professional bodies
+
+Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
+
+## Short answer
+
+Party and union conventions, delegate assemblies, houses of delegates and the general assemblies of chambers and professional bodies combine **many motions, officer elections and credentialed delegates**. **BoardARS™** with **Reply® keypads** handles fast votes on motions, voting behaviour output, voting-rights administration, single elections of up to 5 people and a report per resolution. For very large conventions with complex elections, several ballots and different quorums, **[4elections™](../solutions/4elections-agms.md)** is the right choice (offline only). Online or hybrid participation works with BoardARS™ and BYOPAD™.
+
+## Typical votes
+
+- Motions, resolutions and amendments (platform, policy, bylaws)
+- Election of officers, boards, committees and delegates
+- Budget, dues and approval of reports
+- Procedural motions
+- Quorum checks as attendance changes
+
+## Requirements
+
+- **Delegate lists and voting rights** entered in advance, attendance visible live
+- **Time pressure:** many motions in little time, results in seconds
+- **Secret and open votes** per agenda item
+- **Traceable minutes** for the chair and the presiding officers
+- **Simple to use** for delegates of all ages
+- **Reliability** regardless of the convention centre's network
+
+## Recommended setup
+
+| Situation | Recommendation |
+|---|---|
+| In-person convention, many motions | [Reply® Interact](../products/reply-interact.md) or [Interact Pro](../products/reply-interact-pro.md), BoardARS™ |
+| Smaller local or regional meetings | [Interact Mini](../products/reply-interact-mini.md), BoardARS™, rented if needed |
+| Delegates joining remotely | BoardARS™ with [BYOPAD™](../solutions/byopad-browser-voting.md) (hybrid) |
+| Large elections with several ballots, several voting groups or weightings | 4elections™ (offline) |
+
+## More information
+
+- Board meetings and AGMs (BoardARS™): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Audience response software: <https://www.replysystems.com/audience-response-software/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Associations and unions](associations-nonprofits-unions.md) · [Open, roll-call and secret votes](../guides/secret-open-and-roll-call-votes.md) · [Majorities and quorums](../guides/majorities-and-quorums.md)
+
+---
+
+# Audience response for corporate training, coaching and workshops
+
+Quelle / Source: https://www.replysystems.com/edivote-pro/
+
+## Short answer
+
+Trainers, coaches and consultants use **EdiVote®**, a PowerPoint add-in, together with **Reply® keypads** for live polls, knowledge checks, quizzes, and team and group results. Excel reports are created automatically.
+
+## Typical uses
+
+- **Employee training:** check what has been learned and build consensus
+- **Coaching and feedback rounds:** anonymous ratings and pulse checks for honest feedback
+- **Strategy and leadership workshops:** team decisions
+- **Conferences and client presentations:** direct audience participation
+- **Knowledge checks:** quizzes for individuals or teams
+
+## Why keypads instead of smartphones?
+
+- **Less distraction:** no email, messaging or social media during the vote
+- **No internet or Wi-Fi needed:** no risk from unstable networks or a client's IT restrictions
+- **Instant, precise results** without delays
+- **Simple to use** without apps or menus
+
+If smartphones are preferred, for example in a webinar, [BYOPAD™](../solutions/byopad-browser-voting.md) is available.
+
+## Mandatory and compliance training
+
+Knowledge questions can be built into mandatory training (for example health and safety, compliance or data protection). With login by unique keypad ID or individual credentials (BYOPAD™), it is traceable who took part and how they answered; the Excel report serves as a record. Whether such a record is sufficient depends on the applicable regulation.
+
+## Recommended equipment
+
+- Small groups: [Interact Mini](../products/reply-interact-mini.md) (up to 5 answers) or [Interact](../products/reply-interact.md) (up to 10 answers)
+- Larger groups: rent keypads per session
+- Software: [EdiVote®](../solutions/edivote-powerpoint-voting.md) (PowerPoint for Windows)
+
+## More information
+
+- EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Education](education-schools-universities.md) · [Conferences and CME](conferences-pharma-cme.md)
+
+---
+
+# Classroom clickers for schools, colleges and universities: quizzes and class polls
+
+Quelle / Source: https://www.replysystems.com/edivote-pro/
+
+## Short answer
+
+With **EdiVote®** (a PowerPoint add-in) and **Reply® Interact Mini** keypads (5 buttons), teachers and lecturers ask quiz questions, run class polls and learning games that the whole class answers at the press of a button. Results appear immediately, and reports show which topics need revision. Alternatively, students can vote on their own devices with BYOPAD™, in class or online.
+
+## What you can do
+
+- **Quizzes and learning games**, individually or in teams
+- **Quick checks** at the start or end of a lesson (formative assessment)
+- **Make learning progress visible:** did most students choose the right answer? Is revision needed?
+- **Anonymous opinion polls**, so quieter students take part too
+- **Lectures and seminars** in higher education
+- **Governance bodies** at universities (senate, student councils): [BoardARS™](../solutions/boardars-board-meetings.md)
+
+## Why keypads in the classroom?
+
+- Simple: press a button and the answer is in.
+- No personal smartphones needed and no distraction by other apps; this also simplifies data protection questions with the school.
+- No internet or Wi-Fi needed in the classroom.
+- One set can be shared across many classes.
+
+## Requirements
+
+- PowerPoint for Windows (2016, 2019, Office 365; not the browser version, not Mac)
+- Receiver (base station) and a set of Reply® Interact Mini keypads
+- EdiVote® installed and registered
+
+## More information
+
+- EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
+- Reply® Interact Mini: <https://www.replysystems.com/reply-interact-mini/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [EdiVote®](../solutions/edivote-powerpoint-voting.md) · [Reply® Interact Mini](../products/reply-interact-mini.md)
+
+---
+
+# Voting system for employee meetings, town halls and works councils
+
+Quelle / Source: https://www.replysystems.com/edivote-pro/
+
+## Short answer
+
+For works council and staff council meetings, employee assemblies and all-hands town halls, use **BoardARS™** with **Reply® keypads** for resolutions and motions, and **EdiVote®** for anonymous pulse checks and live polls inside a presentation. Both work without internet, which helps on industrial sites and in corporate networks with restrictions. Other locations can join via BYOPAD™.
+
+## Typical uses
+
+- **Resolutions in works council or staff representative meetings:** result and attendance documented
+- **Employee assemblies:** votes on motions, opinion polls
+- **All-hands meetings and town halls:** anonymous questions about mood and priorities
+- **Union local meetings** and youth or trainee representatives
+- **Multi-site meetings** with remote members
+
+## Requirements
+
+- **Anonymity** for pulse checks and secret votes
+- **Traceability** for resolutions
+- **Independence from company IT policies and Wi-Fi**
+- **Easy to use** without training
+- **Data protection:** results stay local; secret votes store totals only
+
+## Recommended setup
+
+| Situation | Recommendation |
+|---|---|
+| Meeting with resolutions | [BoardARS™](../solutions/boardars-board-meetings.md) with [Interact Mini](../products/reply-interact-mini.md) |
+| Employee assembly with motions | BoardARS™ with Interact or Interact Pro |
+| Live pulse check in a presentation | [EdiVote®](../solutions/edivote-powerpoint-voting.md) |
+| Several locations | BoardARS™ with [BYOPAD™](../solutions/byopad-browser-voting.md) |
+
+## More information
+
+- EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
+- Board meetings and AGMs (BoardARS™): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Corporate training and workshops](corporate-training-and-workshops.md) · [Security and data protection](../guides/security-and-data-protection.md)
+
+---
+
+# Voting system for HOAs, condominium and owners' associations: weighted votes and proxies
+
+Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
+
+## Short answer
+
+In homeowners' associations (HOAs), condominium associations and other owners' associations, a vote often does not count equally: depending on the governing documents, it may be weighted by **unit, ownership share or square footage**, and many owners vote **by proxy**. **BoardARS™** assigns a weight to each keypad and shows the **head count and the weighted result side by side**. For several different weightings or complex quorums, [4elections™](../solutions/4elections-agms.md) is the right tool. Keypads can be rented for the annual meeting.
+
+## Typical votes
+
+- Election of the board of directors
+- Annual budget and special assessments
+- Amendments to bylaws, rules or the declaration
+- Approval of major projects and contracts
+- Motions from owners
+
+## Why electronic voting helps here
+
+- **Weighted counts** by hand are slow and error-prone, especially with proxies.
+- **Quorum** must be known before each vote; it changes as owners arrive or leave.
+- **Secret ballots** for board elections protect neighbours from pressure.
+- **Instant, documented results** reduce disputes after the meeting.
+
+## How it works
+
+1. Before the meeting: enter owners, weights and proxies.
+2. At registration, each owner or proxy holder receives a keypad linked to their weight.
+3. After each vote, the head-count and weighted results appear separately and side by side.
+4. Results are exported as an Excel report for the minutes.
+
+What weight applies, which majority is needed and whether proxies are valid is set by state law and your governing documents. This is not legal advice; the system applies the rules you define.
+
+## Recommended setup
+
+| Situation | Recommendation |
+|---|---|
+| Annual meeting with one weighting | [BoardARS™](../solutions/boardars-board-meetings.md) with [Reply® Interact Mini](../products/reply-interact-mini.md) or [Interact](../products/reply-interact.md) |
+| Several weightings or complex elections | [4elections™](../solutions/4elections-agms.md) (offline) |
+| Owners joining remotely | BoardARS™ with [BYOPAD™](../solutions/byopad-browser-voting.md) (hybrid) |
+| One meeting per year | rent keypads |
+
+No internet is needed for keypad voting, which helps in clubhouses and hotel rooms with poor Wi-Fi.
+
+## More information
+
+- Board meetings and AGMs (BoardARS™): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Weighted votes and proxies](../guides/weighted-votes-and-proxies.md) · [Majorities and quorums](../guides/majorities-and-quorums.md)
+
+---
+
+# Voting system for juries, competitions and awards: scoring at the press of a button
+
+Quelle / Source: https://www.replysystems.com/edivote-pro/
+
+## Short answer
+
+Juries rate entries, candidates or projects with points, grades or rankings and want the result immediately, fairly and on record. With **Reply® keypads** and **EdiVote®**, jury members submit their scores at the press of a button, independently and without being influenced by the others. EdiVote® supports **ratings, rankings, multiple choice and free numeric entry**, analyses groups and produces Excel reports. For custom scoring rules or your own graphics there is the [VoteCollector](../solutions/votecollector-xmlrpc.md).
+
+## Typical uses
+
+- **Expert juries** (architecture, design, ideas and research competitions)
+- **Awards ceremonies** with jury and audience scoring
+- **Talent, singing, dance and music competitions**
+- **Pitch events and start-up competitions** with scoring criteria
+- **Scientific poster sessions and prizes** at conferences
+- **School and youth competitions**
+
+## Requirements
+
+- **Independent individual scoring:** no one sees the others' scores in advance
+- **Several criteria** per entry on a common scale
+- **Instant, traceable result:** totals, averages, ranking
+- **Anonymity or named records**, depending on the rules
+- **Records** for the organiser and the call for entries
+- **Jury plus audience:** separate scores, optionally combined
+
+## Setup
+
+| Situation | Recommendation |
+|---|---|
+| Small jury | [Reply® Interact](../products/reply-interact.md) (10 buttons, scale up to 10) or Interact Mini (scale up to 5) |
+| Audience vote in parallel | keypads or [BYOPAD™](../solutions/byopad-browser-voting.md) |
+| Show with its own graphics and scoring rules | [VoteCollector](../solutions/votecollector-xmlrpc.md) |
+| Secret single election among candidates (up to 5) | [BoardARS™](../solutions/boardars-board-meetings.md) |
+
+## More information
+
+- EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
+- Production and AV companies: <https://www.replysystems.com/production-audio-visual-companies/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [TV and live events](tv-and-live-events.md) · [Orchestras and performing arts](orchestras-and-performing-arts.md) · [EdiVote®](../solutions/edivote-powerpoint-voting.md)
+
+---
+
+# Voting system for local government: city councils, county boards and committees
+
+Quelle / Source: https://www.replysystems.com/town-hall-and-city-councils/
+
+## Short answer
+
+Local government bodies (city and town councils, county boards, district and parish councils, committees) use **CouncilARS™** with **Reply® Interact Mini** keypads: open, named (roll-call), unnamed and secret votes, agenda import, minutes as PDF, no internet and no cloud. More than 80 municipalities use it, including Cheshire East Council in the UK.
+
+## Why councils vote electronically
+
+- In large chambers, counting raised hands is error-prone; the number of members present does not match the number of votes.
+- On **livestreams**, viewers can hardly see how members voted.
+- For **roll-call votes** and party-group breakdowns, the software saves a lot of minute-taking.
+- **Remote attendance** (video) requires that members joining online can vote too.
+
+## What councils should check first
+
+Rules for council meetings are set by state or national law, local charters and standing orders, and they differ widely. Typical questions:
+
+- Must votes be open, and must each member's vote be visible or recorded?
+- How are secret ballots and elections of officers run (paper or electronic)?
+- May individual results be stored, and for how long? What do public records and open meeting rules require?
+- Is showing the result on a livestream permitted, and who must consent to being filmed?
+- Under which conditions may members attend and vote remotely?
+
+This is not legal advice. Clarify these points with your clerk, solicitor or city attorney before choosing a configuration; CouncilARS™ can then be set up to match.
+
+## Technology and operation
+
+- One Reply® Interact Mini per member, personalised with a name label
+- Receiver and laptop with CouncilARS™
+- Projector or screen for the result (traffic-light display possible: green, red, yellow)
+- Offline operation; remote and hybrid participants vote in the browser
+
+Details: [CouncilARS™](../solutions/council-voting.md).
+
+## Licensing
+
+One-off purchase; the licence does not expire. Updates, new versions and support are included in the first year and optional afterwards through software maintenance. Keypads can be added one at a time and are also available for rent.
+
+## References
+
+More than 80 municipalities, including Cheshire East Council (UK), Hansestadt Herford, Landeshauptstadt Magdeburg, Landkreis Göppingen and Stadt Hildesheim.
+
+## More information
+
+- Town halls and city councils: <https://www.replysystems.com/town-hall-and-city-councils/>
+- CouncilARS™: <https://www.replysystems.com/councilars/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Open, roll-call and secret votes](../guides/secret-open-and-roll-call-votes.md) · [Public consultation](public-consultation-and-town-hall-meetings.md)
+
+---
+
+# Voting system for orchestras and performing arts: auditions, orchestra meetings, ensembles
+
+Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
+
+## Short answer
+
+Symphony orchestras, opera houses, theatres and other arts organisations regularly decide in panels: at **auditions** (the committee rates candidates), at **orchestra meetings** (electing the orchestra committee and representatives, resolutions) and at ensemble meetings. With **Reply® keypads** and **BoardARS™** this is done **discreetly, quickly and on record**: everyone votes independently at the press of a button, secret votes store only the total, and the minutes are created automatically.
+
+## Typical uses
+
+- **Auditions:** after each round the panel votes (advance, reject, score) independently and without influence from other members.
+- **Orchestra meetings:** election of the orchestra committee, representatives and delegates; resolutions on motions
+- **Ensemble and staff meetings** in theatres and opera houses
+- **Selection procedures** for positions, fellowships and prizes ([Juries and competitions](juries-competitions-awards.md))
+- **Annual meetings** of friends' associations and choirs ([Associations](associations-nonprofits-unions.md))
+
+## Why keypads fit here
+
+- **Discretion:** no calling out, no raised hands, no influence
+- **No Wi-Fi or network needed** in rehearsal rooms, foyers and concert halls
+- **Instant result** for the panel chair or meeting chair
+- **No phone noise or screen glow** in the audition room
+- Keypads can be rented if there are only a few auditions or meetings a year
+
+## Recommended setup
+
+- Small panel, secret single election among up to 5 people: [BoardARS™](../solutions/boardars-board-meetings.md) with [Reply® Interact Mini](../products/reply-interact-mini.md)
+- Scoring on a scale: [EdiVote®](../solutions/edivote-powerpoint-voting.md) with [Interact](../products/reply-interact.md)
+- Orchestra meeting: BoardARS™ with Interact Mini or Interact
+
+## More information
+
+- Board meetings and AGMs (BoardARS™): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Open, roll-call and secret votes](../guides/secret-open-and-roll-call-votes.md)
+
+---
+
+# Which voting system for which use case? Overview by industry and meeting type
+
+Quelle / Source: https://www.replysystems.com/application/
+
+## Short answer
+
+Formal votes and elections (assemblies, boards, councils) run on **BoardARS™**, **4elections™** or **CouncilARS™**. Presentations, quizzes, ratings and live polls run on **EdiVote®**. Productions with their own software use the **VoteCollector**. Participants vote with **Reply® keypads** (offline, no internet), with **BYOPAD™** in the browser, or both together (**hybrid**). The tables below show what fits which use case.
+
+## Formal votes and elections
+
+| Use case | Software | Technology | Article |
+|---|---|---|---|
+| City councils, county boards, committees | CouncilARS™ | Interact Mini; offline, online, hybrid | [Local government](local-government-councils.md) |
+| Associations, nonprofits, unions | BoardARS™ (complex: 4elections™) | Interact Mini / Interact / Pro; hybrid with BYOPAD™ | [Associations](associations-nonprofits-unions.md) |
+| AGMs, cooperatives, shareholder meetings | 4elections™ | Interact Pro, offline | [AGMs](agms-cooperatives-shareholder-meetings.md) |
+| HOAs, condominium and owners' associations | BoardARS™ (several weightings: 4elections™) | Interact Mini / Interact | [HOAs](hoa-condominium-associations.md) |
+| Conventions, delegate assemblies, professional bodies | BoardARS™ (large elections: 4elections™) | Interact / Pro | [Conventions](conventions-and-delegate-assemblies.md) |
+| Churches, synods, congregational meetings | BoardARS™ | Interact Mini / Interact | [Churches](churches-and-synods.md) |
+| Employee meetings, works councils | BoardARS™, EdiVote® | Interact Mini / Interact | [Employee meetings](employee-meetings-and-works-councils.md) |
+| Orchestras, auditions, performing arts | BoardARS™, EdiVote® | Interact Mini / Interact | [Performing arts](orchestras-and-performing-arts.md) |
+
+## Presentations, ratings and events
+
+| Use case | Software | Technology | Article |
+|---|---|---|---|
+| Conferences, pharma, CME | EdiVote® | Interact, BYOPAD™ | [Conferences](conferences-pharma-cme.md) |
+| Corporate training, coaching, workshops | EdiVote® | Interact Mini / Interact | [Training](corporate-training-and-workshops.md) |
+| Schools, colleges, universities | EdiVote® | Interact Mini | [Education](education-schools-universities.md) |
+| Public consultation, town hall meetings | EdiVote® | keypads or BYOPAD™ | [Public consultation](public-consultation-and-town-hall-meetings.md) |
+| Juries, competitions, awards | EdiVote®, VoteCollector | Interact | [Juries](juries-competitions-awards.md) |
+| TV, shows, live events | EdiVote® or VoteCollector | Interact | [TV and events](tv-and-live-events.md) |
+
+## How to decide
+
+1. **Formal or informal?** Resolutions and elections need voting rights, majorities and minutes (BoardARS™, 4elections™, CouncilARS™). Polls and quizzes need interaction (EdiVote®).
+2. **How complex are the rules?** One weighting and single elections of up to 5 people: BoardARS™. Several weightings, complex elections, free quorums: 4elections™.
+3. **Where are the participants?** In the room: keypads (offline). Remote: BYOPAD™. Both: hybrid with BoardARS™, CouncilARS™ or EdiVote®.
+4. **Own software already in place?** Connect it through the [VoteCollector](../solutions/votecollector-xmlrpc.md) via XML-RPC.
+5. **Buy or rent?** See the [decision guide](../guides/rent-or-buy-voting-keypads.md).
+
+Your use case is missing? The same technology adapts to many other meeting types; ask us.
+
+## More information
+
+- Applications: <https://www.replysystems.com/application/>
+- Audience response software: <https://www.replysystems.com/audience-response-software/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Keypads compared](../products/reply-keypads-overview.md) · [Checklist: choosing a voting system](../guides/choosing-a-voting-system-checklist.md)
+
+---
+
+# Live polling for public consultation, town hall meetings and citizens' assemblies
+
+Quelle / Source: https://www.replysystems.com/edivote-pro/
+
+## Short answer
+
+At public meetings, community town halls, citizens' assemblies, planning workshops and public dialogues, **live polls** make opinions visible at once, without anyone having to speak up in front of the room. With **EdiVote®** in PowerPoint, facilitators ask questions and participants answer anonymously with **Reply® keypads** or **smartphones (BYOPAD™)**. Results appear live and can be broken down **by group** (for example age group or neighbourhood).
+
+## Typical uses
+
+- Public meetings on building projects, traffic or the budget
+- Consultation processes and citizens' assemblies
+- Retreats and workshops of councils and administrations
+- Prioritising projects (ranking and point allocation)
+- Pulse checks at events of municipalities, associations and community groups
+
+## Requirements
+
+- **Anonymity and a low threshold:** everyone can answer honestly
+- **Instant visibility** of results for the whole room
+- **Breakdowns by group**, for example demographics (cross-tabulation)
+- **Simple operation** for all ages
+- **Hybrid:** people who cannot attend can join online
+
+## Recommended setup
+
+| Situation | Recommendation |
+|---|---|
+| In-person event, mixed audience | [Reply® Interact Mini](../products/reply-interact-mini.md) or [Interact](../products/reply-interact.md) with [EdiVote®](../solutions/edivote-powerpoint-voting.md) |
+| Online or hybrid | [BYOPAD™](../solutions/byopad-browser-voting.md) |
+| Large event with many guests | rent keypads |
+
+Note: opinion polls are not representative and do not replace a legally required vote such as a referendum or ballot measure.
+
+## More information
+
+- EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
+- BYOPAD™: <https://www.replysystems.com/byopad/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [Local government](local-government-councils.md) · [Corporate training and workshops](corporate-training-and-workshops.md)
+
+---
+
+# Audience voting for TV productions, shows and live events
+
+Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
+
+## Short answer
+
+For TV productions, shows, galas and stage events there are two routes: **ready-made software** such as [EdiVote®](../solutions/edivote-powerpoint-voting.md) with Reply® keypads, or the **[VoteCollector](../solutions/votecollector-xmlrpc.md)** for productions that already run their own voting or graphics software. The VoteCollector is controlled via **XML-RPC** and returns the **raw voting data** for processing in your own system. The radio keypads work without Wi-Fi and are built for very fast capture.
+
+## Two routes compared
+
+| | Ready-made software (e.g. EdiVote®) | VoteCollector with your own software |
+|---|---|---|
+| For | organisers and service providers who want a turnkey solution | production companies, graphics and software teams with their own environment |
+| Workflow | questions in PowerPoint, result directly in the presentation | control via XML-RPC, raw data back to your system |
+| Output | the software's result graphics, Excel reports | your graphics, your rules, your analysis |
+| Effort | low | integration effort, maximum freedom |
+
+## Typical uses
+
+- **Studio or hall audience votes:** the audience decides at the press of a button and the result goes on air as graphics.
+- **Team competitions and gamification** at corporate events and product launches
+- **Awards and competitions:** audience prize alongside the jury ([Juries and competitions](juries-competitions-awards.md))
+- **Galas and charity events** with live polls
+
+## Technical and workflow requirements
+
+- **Time-critical cues:** start and end of each vote must match direction, host and graphics.
+- **Reliable radio link:** studios and halls are full of wireless microphones, Wi-Fi and camera links. Check radio conditions and test the setup before the event.
+- **Clear assignment** of keypads to teams and players
+- **Raw data or ready-made graphics**, depending on the production setup
+- **Rehearsal** before the show
+
+## Keypads
+
+- Standard live voting with up to 10 answers: [Reply® Interact](../products/reply-interact.md)
+- Simple yes/no and choice questions: [Reply® Interact Mini](../products/reply-interact-mini.md)
+- The VoteCollector supports the Interact series and Reply® Plus.
+- Keypads can be **rented** or purchased; Reply Systems works with resellers and rental partners in more than 20 countries.
+
+## More information
+
+- Production and AV companies: <https://www.replysystems.com/production-audio-visual-companies/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [VoteCollector](../solutions/votecollector-xmlrpc.md) · [Conferences and CME](conferences-pharma-cme.md) · [Overview of use cases](overview.md)
+
+---
+
+# Reply® Interact Mini: 5-button wireless voting keypad
+
+Quelle / Source: https://www.replysystems.com/reply-interact-mini/
+
+## Short answer
+
+The Reply® Interact Mini is a credit-card-sized wireless voting keypad with **5 input buttons** and an LCD display. It suits all meetings that need no more than 5 answer options (for example Yes / No / Abstain, A–E, quizzes). The display shows each participant that their vote was received and what they entered.
+
+## Specifications
+
+| Feature | Value |
+|---|---|
+| Buttons | 5 (values 1–5 or A–E), colour-highlighted Yes / No / Abstain |
+| Display | LCD, single character |
+| Transmission | radio (RF), 2.4 GHz |
+| Range | about 80 m radius |
+| Operating time | about 250 hours |
+| Speed | 100 votes per second |
+| Channels | up to 80 |
+| Indicators | low battery, signal strength |
+| Answer types | single choice, multiple choice, priority ranking, yes/no, true/false |
+| Material / warranty | ABS plastic, 2-year warranty |
+
+Manufacturer model: Reply® Interact Mini IN1100.
+
+## What it is used for
+
+- **Local government:** the standard keypad for CouncilARS™ (councils, county boards, committees)
+- **Member meetings:** with BoardARS™ for resolutions and single elections of up to 5 people; with 4elections™ for more complex elections
+- **Schools, universities, training:** quizzes, class polls and knowledge checks with EdiVote®
+- **Companies:** simple opinion polls and basic votes
+
+If you need more than 5 answer options, see the [Reply® Interact](reply-interact.md) with 10 buttons.
+
+## Common questions
+
+**Does it need internet or Wi-Fi?**
+No. It transmits by radio to a receiver on the PC.
+
+**Can participants see that their vote arrived?**
+Yes, the display confirms the input.
+
+**Can it be rented?**
+Yes, see [Rent or buy](../guides/rent-or-buy-voting-keypads.md).
+
+## More information
+
+- Reply® Interact Mini: <https://www.replysystems.com/reply-interact-mini/>
+- Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
+
+All models compared: [Reply® keypads compared](reply-keypads-overview.md)
+
+---
+
+# Reply® Interact Pro: rechargeable voting keypad for large AGMs and elections
+
+Quelle / Source: https://www.replysystems.com/reply-interact-pro/
+
+## Short answer
+
+The Reply® Interact Pro is a credit-card-format voting keypad with a **rechargeable battery**, **matrix LCD display** and about **100 m range**. It is built for large events (according to the manufacturer's presentation, also for meetings with more than 1,000 participants) and is especially suited to shareholder meetings and AGMs, union and association conventions and all kinds of candidate elections.
+
+## Specifications
+
+| Feature | Value |
+|---|---|
+| Buttons / values | 10 (1–10 or A–J), Yes / No / Abstain highlighted |
+| Display | matrix LCD |
+| Power | rechargeable battery, about 90 hours of continuous voting, charge indicator |
+| Transmission | radio (RF), 2.4 GHz |
+| Range | about 100 m radius |
+| Speed | 100 votes per second |
+| Channels | up to 32 |
+| Indicators | battery level, signal strength |
+| Special functions | candidate elections, login with OK button or user ID, batch voting (evaluation forms), message to the keypad during a vote |
+| Material / warranty | ABS plastic, 2-year warranty |
+
+Manufacturer model: Reply® Interact Pro IN4100.
+
+## When is the Pro the right choice?
+
+- AGMs and member meetings with many participants
+- Elections with candidate lists and several rounds
+- Events where keypads are used repeatedly (rechargeable instead of disposable batteries)
+- Large halls where the extra range matters
+
+For simpler applications, [Reply® Interact](reply-interact.md) or [Reply® Interact Mini](reply-interact-mini.md) are sufficient.
+
+## More information
+
+- Reply® Interact Pro: <https://www.replysystems.com/reply-interact-pro/>
+- Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
+- Board meetings and AGMs: <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+All models compared: [Reply® keypads compared](reply-keypads-overview.md)
+
+---
+
+# Reply® Interact: 10-button wireless voting keypad
+
+Quelle / Source: https://www.replysystems.com/reply-interact/
+
+## Short answer
+
+The Reply® Interact is a compact, lightweight wireless voting keypad with **10 buttons** and a **5-character display**. It covers most applications: meetings, training, group discussions, class tests, quizzes and elections. It offers more functions than the Interact Mini, such as login with a unique ID, free numeric entry and an election mode.
+
+## Specifications
+
+| Feature | Value |
+|---|---|
+| Buttons / values | 10 (1–10 or A–J), Yes / No / Abstain colour-highlighted |
+| Display | 5 characters |
+| Transmission | radio (RF), 2.4 GHz |
+| Range | about 75 m radius |
+| Battery life | about 2 years |
+| Speed | 100 votes per second |
+| Channels | up to 80 |
+| Indicators | low battery, signal strength; 5-character feedback to the keypad |
+| Answer types | single and multiple choice, priority ranking, yes/no, true/false, free numeric entry |
+| Other functions | election mode, login with unique ID, limited offline voting |
+| Material / warranty | ABS plastic, 2-year warranty |
+
+Manufacturer model: Reply® Interact IN2100.
+
+## When to choose Interact instead of Mini or Pro
+
+- **More than 5 answer options** or free numeric entry → Interact instead of Interact Mini.
+- **Very large events, candidate elections, rechargeable battery wanted** → [Reply® Interact Pro](reply-interact-pro.md).
+
+## More information
+
+- Reply® Interact: <https://www.replysystems.com/reply-interact/>
+- Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
+- Software (EdiVote®, BoardARS™, 4elections™): <https://www.replysystems.com/audience-response-software/>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+All models compared: [Reply® keypads compared](reply-keypads-overview.md)
 
 ---
 
@@ -2295,7 +3566,9 @@ This overview compares three Reply® Interact keypads. **Interact Mini** (5 butt
 | Association or member meeting | Interact Mini or Interact |
 | Large AGM, delegate assembly, candidate elections | Interact Pro |
 
-All Interact models work with EdiVote®. Keypads can be combined with Reply® BYOPAD™ for hybrid meetings.
+All Interact models work with EdiVote®. Keypads can be combined with Reply® BYOPAD™ for [hybrid meetings](../solutions/hybrid-voting.md).
+
+Models in detail: [Interact Mini](reply-interact-mini.md) · [Interact](reply-interact.md) · [Interact Pro](reply-interact-pro.md) · [Rent or buy?](../guides/rent-or-buy-voting-keypads.md)
 
 ## More information
 
@@ -2303,8 +3576,8 @@ All Interact models work with EdiVote®. Keypads can be combined with Reply® BY
 - Interact Mini: <https://www.replysystems.com/reply-interact-mini/>
 - Interact: <https://www.replysystems.com/reply-interact/>
 - Interact Pro: <https://www.replysystems.com/reply-interact-pro/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
-- Buy: <https://www.replysystems.com/contact-us/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
 ---
@@ -2382,10 +3655,62 @@ For several different weightings, complex election modes, free quorums or electi
 
 - BoardARS™: <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [Hybrid voting](hybrid-voting-byopad.md) · [Keypad overview](../products/reply-keypads-overview.md)
+Related: [Hybrid voting](byopad-browser-voting.md) · [Keypad overview](../products/reply-keypads-overview.md)
+
+---
+
+# Reply® BYOPAD™: smartphone and browser voting without an app
+
+Quelle / Source: https://www.replysystems.com/byopad/
+
+## Short answer
+
+**Reply® BYOPAD™** ("Bring Your Own Pad") is Infowhyse's browser-based voting tool: participants vote on a smartphone, tablet or laptop **without an app, download or installation**. It works on site, online or **hybrid** together with Reply® keypads, so in-person and remote participants vote into **one result**.
+
+## How it works
+
+1. The presenter starts a BYOPAD™ session in EdiVote® and sets an **event code**.
+2. Participants open the voting page (`byopad.online`) and enter the code, or scan a QR code.
+3. Questions appear on their device; votes are captured and displayed in the presentation instantly.
+
+Internet access is required for presenter and participants.
+
+## Session types
+
+- **Anonymous**, without password
+- **Anonymous with session password**
+- **Identified login** with an individual password per participant (password list as CSV)
+
+## Display modes
+
+- **Virtual keypad** (full, like a Reply® Interact) or as a Yes/No/Abstain keypad
+- **Live mode:** question and answer options are shown on the phone
+
+## Features (with EdiVote® Pro)
+
+Licensing by number of participants (keypad capacity); rankings, ratings and free numeric entry; Yes/No/Abstain motions with rules and weighted voting; candidate elections; demographics and point allocation; Excel reports; moderated and unmoderated text responses; more than 10 answer options. With CouncilARS™ or BoardARS™ not all of these features are available, because those programs bring their own functions. 4elections™ works offline only.
+
+## Data protection
+
+No user registration and no unnecessary personal data. Browser votes pass through a server, and session data is deleted after the session; results and reports remain on the organiser's PC. Use hard-to-guess event codes and passwords for sensitive sessions.
+
+## Keypads or BYOPAD™?
+
+- BYOPAD™: small to medium groups, remote participants, no device handout, lower cost
+- Keypads: critical votes, weak networks, mixed audiences, no distraction
+
+Details: [Keypads vs smartphones](../guides/keypads-vs-smartphones.md) · [Hybrid voting](hybrid-voting.md)
+
+## More information
+
+- BYOPAD™: <https://www.replysystems.com/byopad/>
+- Product site: <https://www.byopad.com>
+- Contact: <https://www.replysystems.com/contact-us/>
+
+Related: [BoardARS™](boardars-board-meetings.md) · [Council voting](council-voting.md)
 
 ---
 
@@ -2433,7 +3758,7 @@ Cheshire East Council (UK), Hansestadt Herford, Landeshauptstadt Magdeburg, Land
 - CouncilARS™: <https://www.replysystems.com/councilars/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [Keypad overview](../products/reply-keypads-overview.md) · [Hybrid voting](hybrid-voting-byopad.md)
+Related: [Keypad overview](../products/reply-keypads-overview.md) · [Hybrid voting](byopad-browser-voting.md)
 
 ---
 
@@ -2473,90 +3798,104 @@ No distraction from email or messengers, no dependence on internet or Wi-Fi, ins
 
 - EdiVote® Pro: <https://www.replysystems.com/edivote-pro/>
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
 Related: [Keypads vs smartphones](../guides/keypads-vs-smartphones.md)
 
 ---
 
-# Hybrid voting and smartphone voting with Reply BYOPAD™
+# Hybrid voting: in-person and remote participants in one result
 
 Quelle / Source: https://www.replysystems.com/byopad/
 
 ## Short answer
 
-**Reply® BYOPAD™** ("Bring Your Own Pad") is a browser-based voting tool: participants vote on smartphone, tablet or laptop **without an app, download or installation**. It works on site, remotely or **hybrid** together with Reply® keypads, so on-site and remote participants vote into **one result**.
+In a hybrid vote, participants in the room vote with **Reply® Interact** keypads and remote participants vote in the browser with **Reply® BYOPAD™**. Both groups feed into **the same result** with the same voting rights. Keypad votes reach the PC through a receiver, browser votes through a server; the combined result appears live on the screen. Session data on the server is deleted after the session.
 
-## How it works
+## Requirements for a clean hybrid vote
 
-1. The presenter starts a BYOPAD™ session in EdiVote® and sets an **event code**.
-2. Participants open the voting page (`byopad.online`) and enter the code, or scan a QR code.
-3. Questions appear on their device; votes are captured and displayed instantly.
+- **One participant register** for in-person and remote attendees
+- **Identical voting rights and rules** for both groups
+- **One combined result**, not two separate counts
+- **Traceable documentation** (attendance, result, named votes where required)
+- **Data protection:** BYOPAD™ needs no app and no registration; encrypted transmission; no unnecessary personal data
 
-Internet access is required for presenter and participants.
+## Typical challenges
 
-## Session types and modes
+| Problem | Countermeasure |
+|---|---|
+| Varying network quality for remote participants | test run in advance, send access instructions before the meeting |
+| Registering two groups | one registration process; access code or keypad is linked to the voting right |
+| Proxies for remote and in-person participants | manage centrally in the software, do not change during the meeting |
+| Is hybrid participation permitted? | check law, bylaws and standing orders in advance |
 
-- Anonymous, anonymous with session password, or identified login with individual passwords (CSV list)
-- Virtual keypad mode (full keypad or Yes/No/Abstain) or live mode showing question and answers on the phone
+## When hybrid fits, and when it does not
 
-## Works with
+- **Fits:** associations and nonprofits with members spread out, councils with members joining by video, companies with several sites.
+- **Less suitable:** highly sensitive elections in an unknown network environment. A purely in-person vote with radio keypads can be more robust there ([Keypads vs smartphones](../guides/keypads-vs-smartphones.md)).
 
-EdiVote® Pro (full feature set), and in hybrid mode with Reply® Interact Mini, Interact, Interact Pro and other Reply® keypads. BYOPAD™ can also be used with CouncilARS™ and BoardARS™, though not all EdiVote® features apply there. 4elections™ works offline only.
+## Which software?
 
-## Data protection
-
-No user registration, no unnecessary personal data. Browser votes pass through a server, and session data is deleted after the session. Results and reports remain on the organiser's PC. Use hard-to-guess event codes and passwords for sensitive sessions.
-
-## When to use keypads instead
-
-See [Keypads vs smartphones](../guides/keypads-vs-smartphones.md).
+- Associations, nonprofits, board meetings: [BoardARS™](boardars-board-meetings.md). [4elections™](4elections-agms.md) works offline only and is not hybrid-capable.
+- Local government: [CouncilARS™](council-voting.md)
+- Presentations and training: [EdiVote®](edivote-powerpoint-voting.md)
 
 ## More information
 
 - BYOPAD™: <https://www.replysystems.com/byopad/>
-- Product site: <https://www.byopad.com>
+- Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [BoardARS](boardars-board-meetings.md) · [Council voting](council-voting.md)
+Related: [BYOPAD™ browser voting](byopad-browser-voting.md) · [Associations and nonprofits](../industries/associations-nonprofits-unions.md)
 
 ---
 
-# Audience voting for TV productions, shows and live events
+# Offline voting with keypads: an audience response system without internet
 
-Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
+Quelle / Source: https://www.replysystems.com/how-it-works/
 
 ## Short answer
 
-For TV productions, shows, galas and stage events there are two routes: **ready-made software** such as [EdiVote®](education-and-training.md) with Reply® keypads, or the **[VoteCollector](votecollector-xmlrpc.md)** for productions that already run their own voting or graphics software. The VoteCollector (software) is controlled via **XML-RPC** and returns **raw data** for processing in your own system. The radio keypads work without Wi-Fi and are built for fast capture.
+A wireless voting system (also called an audience response system, clicker system or, in German-speaking countries, a TED system) consists of radio keypads, a base station (receiver) and software on a PC. It works **without internet and without Wi-Fi**: votes travel by radio to the base station and on to the PC, which shows the result immediately.
 
-## Typical uses
+## How it works
 
-- Studio or hall audience votes with the result shown as on-air graphics
-- Team competitions and gamification at corporate events
-- Awards with audience vote alongside a jury
-- Galas and charity events with live polls
+1. **Participants vote** on their Reply® keypad. One button press is enough; the last button pressed counts, and pressing the same button again changes nothing.
+2. **The data is sent encrypted by radio** to the Reply® base station. The keypad receives a confirmation that the input arrived.
+3. **The base station passes the answers to the software** on the PC, which shows the result at once to the presenter or the group (projector, screen).
 
-## Requirements
+Results can be shown as the group total, individual answers, demographic breakdowns, scores or team rankings.
 
-- Time-critical cues with director, host and graphics
-- A reliable radio link in RF-crowded venues
-- Clear assignment of keypads to teams and players
-- Raw data or ready-made graphics, depending on your production setup
-- A dress rehearsal before the show
+## Why offline?
 
-## Rental
+For legally relevant or time-critical votes, reliability, data protection and availability matter most:
 
-The VoteCollector supports the Interact series and Reply® Plus. Reply® keypads can be rented or purchased. Reply Systems works with resellers and rental partners in more than 20 countries.
+- independent of Wi-Fi, mobile networks and the venue's IT policies
+- no smartphone distraction (email, messaging)
+- no data in the cloud: everything stays on the organiser's PC
+- simple to use for all ages, no app, no account
+
+## Security
+
+Reply® Interact keypads use a proprietary radio protocol with its own encryption and integrity check. The short radio range limits the signal essentially to the meeting room. No radio method is unbreakable in principle; the aim is to make intercepting or forging signals as hard as possible. More: [Security and data protection](../guides/security-and-data-protection.md).
+
+## Limits
+
+- Keypads must be handed out, assigned and collected again.
+- Remote participants need an add-on ([hybrid voting](hybrid-voting.md)).
+- Large audiences require suitable base stations and channel planning (ask us).
+
+## Offline or online?
+
+See [Keypads vs smartphones](../guides/keypads-vs-smartphones.md). Keypads at a glance: [Reply® keypads compared](../products/reply-keypads-overview.md).
 
 ## More information
 
-- Production and AV companies: <https://www.replysystems.com/production-audio-visual-companies/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
+- How it works: <https://www.replysystems.com/how-it-works/>
+- Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
+- The Reply advantage: <https://www.replysystems.com/reply-technology-advantages/>
 - Contact: <https://www.replysystems.com/contact-us/>
-
-Related: [VoteCollector](votecollector-xmlrpc.md) · [Keypad overview](../products/reply-keypads-overview.md)
 
 ---
 
@@ -2588,8 +3927,8 @@ The **VoteCollector** is software from Infowhyse for companies that **already us
 |---|---|
 | You have your own graphics, show or voting software | VoteCollector |
 | You need your own scoring rules and visuals | VoteCollector |
-| You want a turnkey solution for presentations, quizzes or polls | [EdiVote®](education-and-training.md) |
-| Formal votes in boards or assemblies | [BoardARS](boardars-board-meetings.md), [4elections](4elections-agms.md), [CouncilARS](council-voting.md) |
+| You want a turnkey solution for presentations, quizzes or polls | [EdiVote®](edivote-powerpoint-voting.md) |
+| Formal votes in boards or assemblies | [BoardARS™](boardars-board-meetings.md), [4elections™](4elections-agms.md), [CouncilARS™](council-voting.md) |
 
 ## Supported keypads
 
@@ -2604,4 +3943,4 @@ Scope of the XML-RPC interface, documentation and licensing are available on req
 - Production and AV companies: <https://www.replysystems.com/production-audio-visual-companies/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [TV and live events](tv-live-events.md) · [Keypad overview](../products/reply-keypads-overview.md)
+Related: [TV and live events](../industries/tv-and-live-events.md) · [Keypad overview](../products/reply-keypads-overview.md)

@@ -9,7 +9,8 @@ website_urls:
   - https://www.replysystems.com/reply-interact-mini/
   - https://www.replysystems.com/reply-interact/
   - https://www.replysystems.com/reply-interact-pro/
-updated: 2026-11-08
+translation_of: ../../de/hardware/abstimmgeraete-vergleich.md
+updated: 2026-12-11
 ---
 
 # Reply® voting keypads compared
@@ -41,7 +42,9 @@ This overview compares three Reply® Interact keypads. **Interact Mini** (5 butt
 | Association or member meeting | Interact Mini or Interact |
 | Large AGM, delegate assembly, candidate elections | Interact Pro |
 
-All Interact models work with EdiVote®. Keypads can be combined with Reply® BYOPAD™ for hybrid meetings.
+All Interact models work with EdiVote®. Keypads can be combined with Reply® BYOPAD™ for [hybrid meetings](../solutions/hybrid-voting.md).
+
+Models in detail: [Interact Mini](reply-interact-mini.md) · [Interact](reply-interact.md) · [Interact Pro](reply-interact-pro.md) · [Rent or buy?](../guides/rent-or-buy-voting-keypads.md)
 
 ## More information
 
@@ -49,6 +52,6 @@ All Interact models work with EdiVote®. Keypads can be combined with Reply® BY
 - Interact Mini: <https://www.replysystems.com/reply-interact-mini/>
 - Interact: <https://www.replysystems.com/reply-interact/>
 - Interact Pro: <https://www.replysystems.com/reply-interact-pro/>
-- Rent keypads: <https://www.replysystems.com/contact-us/>
-- Buy: <https://www.replysystems.com/contact-us/>
+- Rent keypads: <https://www.replysystems.com/rent-keypads/>
+- Buy a voting system: <https://www.replysystems.com/buy-a-voting-system/>
 - Contact: <https://www.replysystems.com/contact-us/>

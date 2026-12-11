@@ -6,10 +6,16 @@ Aufruf:
     python scripts/build.py --check    # nur prüfen (für CI)
     python scripts/build.py --urls     # zusätzlich prüfen, ob website_url erreichbar ist
 
+Erzeugt werden:
+  - llms.txt, llms-full.txt          (Repo, beide Sprachen, Links auf GitHub)
+  - site/infowhyse.com/llms.txt      (deutsch, Links auf infowhyse.com/wissen/)
+  - site/replysystems.com/llms.txt   (englisch, Links auf replysystems.com/knowledge/)
+
 Geprüft wird pro Artikel:
   - Frontmatter mit title, description, lang, type, website_url, updated
   - Abschnitt "Mehr Informationen" bzw. "More information" mit mindestens einem https-Link
   - relative Markdown-Links zeigen auf existierende Dateien
+  - translation_of (nur englische Artikel) zeigt auf einen deutschen Artikel, höchstens einmal je Artikel
 """
 import re
 import sys
@@ -33,6 +39,7 @@ SECTIONS = {
     ],
     "en": [
         ("Company", lambda p: p.name == "about-reply-systems.md"),
+        ("Industries and use cases", lambda p: p.parent.name == "industries"),
         ("Solutions", lambda p: p.parent.name == "solutions"),
         ("Keypads", lambda p: p.parent.name == "products"),
         ("Guides", lambda p: p.parent.name == "guides"),
@@ -58,6 +65,29 @@ def parse(path):
     return meta, m.group(2)
 
 
+# Website-Ziele für die llms.txt je Domain (Pfad im Repo -> URL der Wissensseite)
+SITE_TARGETS = {
+    "infowhyse.com": {
+        "lang": "de", "base": "https://www.infowhyse.com/wissen/",
+        "title": "# Infowhyse GmbH: Wissen zu elektronischen Abstimmungssystemen",
+        "intro": "> Infowhyse GmbH (Friedberg, Hessen) liefert elektronische Abstimmungslösungen: Reply®-Funk-Abstimmgeräte "
+                 "(Keypads, Clicker, TED-Systeme) und Software für Hauptversammlungen, Mitgliederversammlungen, Kommunalgremien, "
+                 "Kongresse, Schulungen und Events, offline, online (Browser) oder hybrid.",
+        "other": "English: https://www.replysystems.com/knowledge/start/ (Reply Systems, Marke der Infowhyse GmbH)",
+        "start": "Wissensübersicht",
+    },
+    "replysystems.com": {
+        "lang": "en", "base": "https://www.replysystems.com/knowledge/",
+        "title": "# Reply Systems: knowledge base on electronic voting and audience response",
+        "intro": "> Reply Systems, a brand of Infowhyse GmbH (Germany), supplies wireless voting keypads (clickers) and software "
+                 "for AGMs, member and board meetings, councils, HOAs, conventions, conferences, training, education and TV, "
+                 "offline, online (browser) or hybrid. Reply® technology has been in use since 1990.",
+        "other": "Deutsch: https://www.infowhyse.com/wissen/start/ (Infowhyse GmbH)",
+        "start": "Knowledge base home",
+    },
+}
+
+
 def check(path, meta, body):
     errors = []
     rel = path.relative_to(ROOT)
@@ -71,6 +101,12 @@ def check(path, meta, body):
     m = re.search(r"^## (Mehr Informationen|More information)\s*\n(.*?)(?=^## |\Z)", body, re.S | re.M)
     if not m or "https://" not in m.group(2):
         errors.append(f"{rel}: Abschnitt 'Mehr Informationen' mit Link fehlt")
+    if meta.get("translation_of"):
+        if meta.get("lang") != "en":
+            errors.append(f"{rel}: translation_of nur in englischen Artikeln verwenden")
+        t = (path.parent / meta["translation_of"]).resolve()
+        if not t.is_file() or (CONTENT / "de") not in t.parents:
+            errors.append(f"{rel}: translation_of zeigt nicht auf einen deutschen Artikel")
     for target in re.findall(r"\]\(((?!https?://|#|mailto:)[^)]+)\)", body):
         t = (path.parent / target.split("#")[0]).resolve()
         if not t.exists():
@@ -105,6 +141,14 @@ def main():
                     seen.add(u)
                     if not url_ok(u):
                         errors.append(f"{f.relative_to(ROOT)}: URL nicht erreichbar {u}")
+    seen_translations = {}
+    for f, meta, _ in articles:
+        t = meta.get("translation_of")
+        if t:
+            key = (f.parent / t).resolve()
+            if key in seen_translations:
+                errors.append(f"{f.relative_to(ROOT)}: translation_of doppelt (auch {seen_translations[key]})")
+            seen_translations[key] = f.relative_to(ROOT)
     if errors:
         print("\n".join(errors))
         print(f"\n{len(errors)} Problem(e) in {len(files)} Dateien.")
@@ -125,7 +169,7 @@ def main():
         "Infowhyse GmbH and its brand Reply Systems supply electronic voting solutions: wireless voting keypads (clickers, audience response systems) "
         "and software for AGMs, member meetings, councils, conferences, training and events, offline, online or hybrid.",
         "",
-        "Websites: https://www.infowhyse.com (Deutsch) · https://www.replysystems.com (Deutsch/English)",
+        "Websites: https://www.infowhyse.com (Deutsch, Wissen: /wissen/) · https://www.replysystems.com (English, knowledge base: /knowledge/)",
         "",
     ]
     for lang, sections in SECTIONS.items():
@@ -159,6 +203,26 @@ def main():
         full.append(body.strip())
     (ROOT / "llms-full.txt").write_text("\n".join(full) + "\n", encoding="utf-8")
     print("llms.txt und llms-full.txt erzeugt.")
+
+    # llms.txt je Website: Links auf die veröffentlichten Wissensseiten
+    for domain, cfg in SITE_TARGETS.items():
+        lang = cfg["lang"]
+        root = CONTENT / lang
+        langs = [(f, m) for f, m, _ in articles if m.get("lang") == lang]
+        out = [cfg["title"], "", cfg["intro"], "", f"{cfg['start']}: {cfg['base']}start/", "", cfg["other"], ""]
+        for name, pred in SECTIONS[lang]:
+            items = [(f, m) for f, m in langs if pred(f)]
+            if not items:
+                continue
+            out += [f"## {name}", ""]
+            for f, m in items:
+                url = cfg["base"] + f.relative_to(root).with_suffix("").as_posix() + "/"
+                out.append(f"- [{m['title']}]({url}): {m['description']}")
+            out.append("")
+        target = ROOT / "site" / domain / "llms.txt"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text("\n".join(out), encoding="utf-8")
+        print(f"site/{domain}/llms.txt erzeugt ({len(langs)} Artikel).")
 
 
 if __name__ == "__main__":

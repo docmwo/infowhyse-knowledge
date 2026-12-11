@@ -7,7 +7,8 @@ keywords: ["VoteCollector", "XML-RPC voting", "audience response API", "raw voti
 website_url: https://www.replysystems.com/production-audio-visual-companies/
 website_urls:
   - https://www.replysystems.com/contact-us/
-updated: 2026-11-08
+translation_of: ../../de/loesungen/votecollector-schnittstelle.md
+updated: 2026-12-11
 ---
 
 # VoteCollector
@@ -36,8 +37,8 @@ The **VoteCollector** is software from Infowhyse for companies that **already us
 |---|---|
 | You have your own graphics, show or voting software | VoteCollector |
 | You need your own scoring rules and visuals | VoteCollector |
-| You want a turnkey solution for presentations, quizzes or polls | [EdiVote®](education-and-training.md) |
-| Formal votes in boards or assemblies | [BoardARS](boardars-board-meetings.md), [4elections](4elections-agms.md), [CouncilARS](council-voting.md) |
+| You want a turnkey solution for presentations, quizzes or polls | [EdiVote®](edivote-powerpoint-voting.md) |
+| Formal votes in boards or assemblies | [BoardARS™](boardars-board-meetings.md), [4elections™](4elections-agms.md), [CouncilARS™](council-voting.md) |
 
 ## Supported keypads
 
@@ -52,4 +53,4 @@ Scope of the XML-RPC interface, documentation and licensing are available on req
 - Production and AV companies: <https://www.replysystems.com/production-audio-visual-companies/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [TV and live events](tv-live-events.md) · [Keypad overview](../products/reply-keypads-overview.md)
+Related: [TV and live events](../industries/tv-and-live-events.md) · [Keypad overview](../products/reply-keypads-overview.md)

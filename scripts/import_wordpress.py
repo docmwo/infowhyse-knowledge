@@ -1,3 +1,17 @@
+"""Wissensartikel aus content/<sprache> per REST-API nach WordPress übertragen.
+
+Zwei Zielseiten:
+  --site infowhyse     content/de  -> https://www.infowhyse.com/wissen/...      (Standard)
+  --site replysystems  content/en  -> https://www.replysystems.com/knowledge/...
+
+Neue Artikel werden immer als Entwurf angelegt; bei vorhandenen Artikeln bleibt
+der Status (Entwurf/veröffentlicht) erhalten.
+
+Umgebungsvariablen: WP_URL, WP_USER, WP_APP_PASSWORD
+Optional: IW_ALTERNATES=1 schreibt auch auf infowhyse.com den Sprachverweis
+(hreflang) auf die englische Fassung; dafür muss dort das Plugin
+wordpress/iw-knowledge-hreflang.php installiert sein.
+"""
 import html as html_lib
 import argparse
 import base64
@@ -14,14 +28,127 @@ import markdown
 import yaml
 
 # --------------------------------------------------
-# WordPress-Konfiguration
+# Zielseiten
 # --------------------------------------------------
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[1]
-CONTENT_ROOT = REPO_ROOT / "content/de"
+
+SITES = {
+    "infowhyse": {
+        "lang": "de",
+        "content": "content/de",
+        "rest_base": "wissen",
+        "path": "wissen",
+        "base_url": "https://www.infowhyse.com",
+        "polylang": None,
+        "alternates": os.environ.get("IW_ALTERNATES") == "1",
+        "alternate_lang": "en",
+        "sections": {
+            "branchen": "Branchen",
+            "loesungen": "Lösungen",
+            "hardware": "Abstimmgeräte",
+            "ratgeber": "Ratgeber",
+            "begriffe": "Begriffe",
+        },
+        "intros": {
+            "branchen": "Finden Sie passende Abstimmungslösungen für Ihre Branche und Ihre Versammlung.",
+            "loesungen": "Vergleichen Sie Software und Verfahren für Wahlen, Abstimmungen und Live-Umfragen.",
+            "hardware": "Lernen Sie Reply-Abstimmgeräte kennen und vergleichen Sie die Modelle.",
+            "ratgeber": "Planen Sie Ihre Abstimmung mit Checklisten, Entscheidungshilfen und Praxiswissen.",
+            "begriffe": "Schlagen Sie Begriffe rund um elektronische Abstimmungen nach.",
+        },
+        "home_entries": [
+            ("branchen", "Branchen", None),
+            ("loesungen", "Lösungen", None),
+            ("hardware", "Abstimmgeräte", None),
+            ("ratgeber", "Ratgeber", None),
+            ("begriffe/glossar", "Glossar", "Begriffe verständlich erklärt."),
+            ("faq", "Häufige Fragen", "Antworten auf häufige Fragen zu Abstimmungssystemen."),
+        ],
+        "required": ("faq", "begriffe/glossar", "ueber-infowhyse"),
+        "about": ("ueber-infowhyse", "Über Infowhyse"),
+        "home_title": "Wissen",
+        "home_intro": "Wie stimmen Sie sicher und passend zu Ihrer Veranstaltung ab? "
+                      "Hier finden Sie Lösungen, Geräte und praktische Hilfen für Ihre Planung.",
+        "home_seo": {
+            "_yoast_wpseo_title": "Wissen zu Abstimmungssystemen | Infowhyse",
+            "_yoast_wpseo_metadesc": "Branchen, Abstimmungslösungen, Reply-Abstimmgeräte und Ratgeber: "
+                                     "Finden Sie das passende Wissen für Ihre Veranstaltung.",
+            "_yoast_wpseo_focuskw": "Abstimmungssysteme",
+        },
+        "section_seo_suffix": " | Infowhyse Wissen",
+        "crumb_label": "Brotkrümelnavigation",
+        "back_section": "Zur Bereichsübersicht",
+        "back_home": "Zur Wissensübersicht",
+        "marker": "<!-- infowhyse:generated-navigation:v1 -->",
+    },
+    "replysystems": {
+        "lang": "en",
+        "content": "content/en",
+        "rest_base": "knowledge",
+        "path": "knowledge",
+        "base_url": "https://www.replysystems.com",
+        "polylang": "en",
+        "alternates": True,
+        "alternate_lang": "de",
+        "sections": {
+            "industries": "Industries",
+            "solutions": "Solutions",
+            "products": "Keypads",
+            "guides": "Guides",
+        },
+        "intros": {
+            "industries": "Find the right voting solution for your organisation, meeting or event.",
+            "solutions": "Compare software and methods for elections, formal votes and live polling.",
+            "products": "Get to know the Reply® voting keypads and compare the models.",
+            "guides": "Plan your vote with checklists, decision guides and practical know-how.",
+        },
+        "home_entries": [
+            ("industries", "Industries", None),
+            ("solutions", "Solutions", None),
+            ("products", "Keypads", None),
+            ("guides", "Guides", None),
+            ("glossary", "Glossary", "Voting and audience response terms explained."),
+            ("faq", "FAQ", "Answers to common questions about voting systems and keypads."),
+        ],
+        "required": ("faq", "glossary", "about-reply-systems"),
+        "about": ("about-reply-systems", "About Reply Systems"),
+        "home_title": "Knowledge base",
+        "home_intro": "How do you run a reliable vote that fits your meeting or event? "
+                      "Here you will find solutions, keypads and practical guides for your planning.",
+        "home_seo": {
+            "_yoast_wpseo_title": "Knowledge base: voting systems and audience response | Reply Systems",
+            "_yoast_wpseo_metadesc": "Industries, voting software, Reply® keypads and practical guides: "
+                                     "everything you need to plan electronic voting for your meeting or event.",
+            "_yoast_wpseo_focuskw": "electronic voting system",
+        },
+        "section_seo_suffix": " | Reply Systems Knowledge",
+        "crumb_label": "Breadcrumb",
+        "back_section": "Back to section overview",
+        "back_home": "Back to knowledge base",
+        "marker": "<!-- replysystems:generated-navigation:v1 -->",
+    },
+}
+
+ALTERNATE_META = "_iw_alternate_url"
+
+SITE = None
+CONTENT_ROOT = None
+PARENT_TITLES = {}
+SECTION_INTROS = {}
+GENERATED_MARKER = ""
 BASE_URL = ""
 API_URL = ""
 auth = ""
+
+
+def select_site(name):
+    global SITE, CONTENT_ROOT, PARENT_TITLES, SECTION_INTROS, GENERATED_MARKER
+    SITE = SITES[name]
+    CONTENT_ROOT = REPO_ROOT / SITE["content"]
+    PARENT_TITLES = SITE["sections"]
+    SECTION_INTROS = SITE["intros"]
+    GENERATED_MARKER = SITE["marker"]
 
 
 def configure():
@@ -30,7 +157,13 @@ def configure():
     parsed = urllib.parse.urlsplit(BASE_URL)
     if parsed.scheme != "https" or not parsed.netloc or parsed.query or parsed.fragment:
         raise RuntimeError("WP_URL muss eine HTTPS-Basisadresse sein.")
-    API_URL = f"{BASE_URL}/wp-json/wp/v2/wissen"
+    expected = urllib.parse.urlsplit(SITE["base_url"]).netloc
+    if parsed.netloc != expected:
+        raise RuntimeError(
+            f"WP_URL ({parsed.netloc}) passt nicht zur gewählten Seite ({expected}). "
+            "Bitte Secrets und --site prüfen."
+        )
+    API_URL = f"{BASE_URL}/wp-json/wp/v2/{SITE['rest_base']}"
     auth = base64.b64encode(
         f"{os.environ['WP_USER']}:{os.environ['WP_APP_PASSWORD']}".encode("utf-8")
     ).decode("ascii")
@@ -107,6 +240,11 @@ def api(method, path="", data=None, params=None):
                 print(f"Leseabfrage: HTTP {error.code}; erneuter Versuch in {delay} Sekunden.", flush=True)
                 time.sleep(delay)
                 continue
+            if error.code == 404 and "rest_no_route" in details:
+                raise RuntimeError(
+                    f"REST-Route fehlt: {url}. Ist der Beitragstyp '{SITE['rest_base']}' "
+                    "angelegt und mit show_in_rest freigegeben?"
+                ) from error
             raise RuntimeError(f"WordPress API HTTP {error.code}: {details}") from error
 
 # --------------------------------------------------
@@ -114,15 +252,16 @@ def api(method, path="", data=None, params=None):
 # --------------------------------------------------
 
 def find_article(slug, parent=0):
-    results = api(
-        "GET",
-        params={
-            "slug": slug,
-            "status": "draft,publish,future,private,pending",
-            "per_page": 100,
-            "context": "edit",
-        },
-    )
+    params = {
+        "slug": slug,
+        "status": "draft,publish,future,private,pending",
+        "per_page": 100,
+        "context": "edit",
+    }
+    if SITE["polylang"]:
+        # Polylang filtert sonst nach der Standardsprache.
+        params["lang"] = SITE["polylang"]
+    results = api("GET", params=params)
 
     if not isinstance(results, list) or any(not isinstance(item, dict) for item in results):
         raise RuntimeError(f"Unerwartete WordPress-Suchantwort für '{slug}'.")
@@ -144,6 +283,10 @@ def find_article(slug, parent=0):
 # Artikel aktualisieren; neue Artikel ausschließlich als Entwurf erstellen
 # --------------------------------------------------
 
+def language_fields():
+    return {"pll_lang": SITE["polylang"]} if SITE["polylang"] else {}
+
+
 def upsert_article(slug, parent, title, content):
     existing = find_article(slug, parent)
 
@@ -160,6 +303,7 @@ def upsert_article(slug, parent, title, content):
             {
                 "title": title,
                 "content": content,
+                **language_fields(),
             },
         )
 
@@ -175,6 +319,7 @@ def upsert_article(slug, parent, title, content):
             "title": title,
             "content": content,
             "status": "draft",
+            **language_fields(),
         },
     )
 
@@ -219,11 +364,11 @@ def convert_links(text, source):
         try:
             relative = resolved.relative_to(CONTENT_ROOT.resolve())
         except ValueError:
-            raise RuntimeError(f"Interner Link außerhalb content/de: {source}: {target}")
+            raise RuntimeError(f"Interner Link außerhalb {SITE['content']}: {source}: {target}")
         if not resolved.is_file():
             raise RuntimeError(f"Internes Linkziel fehlt: {source}: {target}")
         slug = relative.with_suffix("").as_posix()
-        url = f"{BASE_URL}/wissen/{slug}/"
+        url = f"{BASE_URL}/{SITE['path']}/{slug}/"
         if parsed.query:
             url += "?" + parsed.query
         if parsed.fragment:
@@ -231,6 +376,40 @@ def convert_links(text, source):
         return f"[{label}]({url})"
 
     return re.sub(r"(?<!!)\[([^\]]+)\]\(([^)\s]+)\)", replace, text)
+
+
+# --------------------------------------------------
+# Sprachverweise (hreflang) zwischen infowhyse.com und replysystems.com
+# --------------------------------------------------
+
+def alternate_map():
+    """Ordnet jedem Artikel der gewählten Seite die URL der anderssprachigen Fassung zu.
+
+    Quelle ist das Feld translation_of in den englischen Artikeln
+    (relativer Pfad auf den deutschen Artikel).
+    """
+    en_root = REPO_ROOT / SITES["replysystems"]["content"]
+    de_root = REPO_ROOT / SITES["infowhyse"]["content"]
+    mapping = {}
+    for source in sorted(en_root.rglob("*.md")):
+        metadata, _ = read_markdown(source)
+        target = metadata.get("translation_of")
+        if not target:
+            continue
+        de_file = (source.parent / target).resolve()
+        if not de_file.is_file():
+            raise RuntimeError(f"translation_of zeigt ins Leere: {source}: {target}")
+        en_path = source.relative_to(en_root).with_suffix("").as_posix()
+        de_path = de_file.relative_to(de_root.resolve()).with_suffix("").as_posix()
+        en_url = f"{SITES['replysystems']['base_url']}/{SITES['replysystems']['path']}/{en_path}/"
+        de_url = f"{SITES['infowhyse']['base_url']}/{SITES['infowhyse']['path']}/{de_path}/"
+        if SITE is SITES["replysystems"]:
+            mapping[en_path] = de_url
+        else:
+            if de_path in mapping:
+                raise RuntimeError(f"Mehrere englische Fassungen für {de_path}")
+            mapping[de_path] = en_url
+    return mapping
 
 
 # --------------------------------------------------
@@ -266,15 +445,14 @@ def yoast_values(metadata):
 
 
 def update_yoast_fields(article_id, expected_values, expected_status):
-    print("\nÜbernehme Yoast-Metadaten aus YAML ...")
+    print("\nÜbernehme SEO-Metadaten aus YAML ...")
 
     # Den beim Inhaltsimport bestätigten Status vor dem SEO-Schreiben prüfen.
     current = api("GET", f"/{article_id}", params={"context": "edit"})
     if current.get("status") != expected_status or expected_status not in ("draft", "publish"):
-        raise RuntimeError("Yoast-Import abgebrochen: Artikelstatus geändert oder nicht freigegeben.")
+        raise RuntimeError("SEO-Import abgebrochen: Artikelstatus geändert oder nicht freigegeben.")
 
-    # Nur SEO-Metadaten aktualisieren.
-    # Der Artikelstatus bleibt unverändert.
+    # Nur Metadaten aktualisieren. Der Artikelstatus bleibt unverändert.
     api(
         "POST",
         f"/{article_id}",
@@ -304,32 +482,29 @@ def update_yoast_fields(article_id, expected_values, expected_status):
         actual = meta.get(field)
 
         if actual != expected:
+            hint = ""
+            if field == ALTERNATE_META:
+                hint = " (Plugin iw-knowledge-hreflang.php installiert?)"
             raise RuntimeError(
-                f"Yoast-Feld wurde nicht korrekt "
-                f"gespeichert: {field}. "
+                f"Metafeld wurde nicht korrekt "
+                f"gespeichert: {field}{hint}. "
                 f"Erwartet: {expected!r}, "
                 f"erhalten: {actual!r}"
             )
 
         print(f"Erfolgreich gespeichert: {field}")
 
-    print(
-        "\nAlle drei Yoast-Felder erfolgreich "
-        "gespeichert und überprüft!"
-    )
+    if SITE["polylang"] and saved.get("pll_lang") != SITE["polylang"]:
+        raise RuntimeError(
+            f"Sprache nicht gesetzt (erwartet {SITE['polylang']!r}, erhalten {saved.get('pll_lang')!r}). "
+            "Ist das Plugin rs-knowledge-base.php installiert und Polylang aktiv?"
+        )
+
+    print(f"\nAlle {len(expected_values)} Metafelder gespeichert und überprüft.")
 
 # --------------------------------------------------
 # Hauptprogramm
 # --------------------------------------------------
-
-PARENT_TITLES = {
-    "branchen": "Branchen",
-    "loesungen": "Lösungen",
-    "hardware": "Abstimmgeräte",
-    "ratgeber": "Ratgeber",
-    "begriffe": "Begriffe",
-}
-
 
 def verify_identity(article, slug, parent, expected_status=None):
     if (article.get("status") not in ("draft", "publish")
@@ -343,6 +518,7 @@ def prepare_articles():
     sources = sorted(CONTENT_ROOT.rglob("*.md"))
     if not sources:
         raise RuntimeError(f"Keine Artikel gefunden: {CONTENT_ROOT}")
+    alternates = alternate_map() if SITE["alternates"] else {}
     articles = []
     errors = []
     for source in sources:
@@ -357,11 +533,14 @@ def prepare_articles():
                 raise RuntimeError("Artikel kollidiert mit einem Bereichs-Slug.")
             metadata, content = read_markdown(source)
             seo = yoast_values(metadata)
-            if metadata.get("lang") != "de":
-                raise RuntimeError("Erwartet lang: de.")
+            if metadata.get("lang") != SITE["lang"]:
+                raise RuntimeError(f"Erwartet lang: {SITE['lang']}.")
+            path = relative.as_posix()
+            if path in alternates:
+                seo[ALTERNATE_META] = alternates[path]
             html = markdown.markdown(convert_links(content, source),
                                      extensions=["extra", "sane_lists"])
-            articles.append({"path": relative.as_posix(), "slug": relative.name,
+            articles.append({"path": path, "slug": relative.name,
                              "section": section, "title": metadata["title"],
                              "content": html, "meta": seo,
                              "description": metadata["description"]})
@@ -372,18 +551,8 @@ def prepare_articles():
     return articles
 
 
-GENERATED_MARKER = "<!-- infowhyse:generated-navigation:v1 -->"
-SECTION_INTROS = {
-    "branchen": "Finden Sie passende Abstimmungslösungen für Ihre Branche und Ihre Versammlung.",
-    "loesungen": "Vergleichen Sie Software und Verfahren für Wahlen, Abstimmungen und Live-Umfragen.",
-    "hardware": "Lernen Sie Reply-Abstimmgeräte kennen und vergleichen Sie die Modelle.",
-    "ratgeber": "Planen Sie Ihre Abstimmung mit Checklisten, Entscheidungshilfen und Praxiswissen.",
-    "begriffe": "Schlagen Sie Begriffe rund um elektronische Abstimmungen nach.",
-}
-
-
 def knowledge_url(path):
-    return f"{BASE_URL}/wissen/{path}/"
+    return f"{BASE_URL}/{SITE['path']}/{path}/"
 
 
 def link(path, label):
@@ -394,9 +563,11 @@ def link(path, label):
 def navigation_content(articles):
     """Übersichten aus denselben Quelldaten wie die Artikel erzeugen."""
     by_path = {article["path"]: article for article in articles}
-    for required in ("faq", "begriffe/glossar"):
+    for required in SITE["required"]:
         if required not in by_path:
             raise RuntimeError(f"Navigation benötigt den Artikel: {required}")
+    home_label = SITE["home_title"]
+    crumb_label = html_lib.escape(SITE["crumb_label"], quote=True)
     sections = {}
     for section in PARENT_TITLES:
         children = sorted((a for a in articles if a["section"] == section),
@@ -408,42 +579,36 @@ def navigation_content(articles):
             f'<p>{html_lib.escape(a["description"])}</p></li>' for a in children
         )
         sections[section] = (
-            GENERATED_MARKER + '<nav aria-label="Brotkrümelnavigation">'
-            + link("start", "Wissen") + ' / '
+            GENERATED_MARKER + f'<nav aria-label="{crumb_label}">'
+            + link("start", home_label) + ' / '
             + html_lib.escape(PARENT_TITLES[section]) + '</nav>'
             + f'<p>{html_lib.escape(SECTION_INTROS[section])}</p><ul>{items}</ul>'
         )
     entries = [
-        ("branchen", "Branchen", SECTION_INTROS["branchen"]),
-        ("loesungen", "Lösungen", SECTION_INTROS["loesungen"]),
-        ("hardware", "Abstimmgeräte", SECTION_INTROS["hardware"]),
-        ("ratgeber", "Ratgeber", SECTION_INTROS["ratgeber"]),
-        ("begriffe/glossar", "Glossar", "Begriffe verständlich erklärt."),
-        ("faq", "Häufige Fragen", "Antworten auf häufige Fragen zu Abstimmungssystemen."),
+        (path, title, description or SECTION_INTROS[path])
+        for path, title, description in SITE["home_entries"]
     ]
     cards = "".join(
         '<li style="border:1px solid #ddd;border-radius:8px;padding:1.25rem;">'
         f'<h2>{link(path, title)}</h2><p>{html_lib.escape(description)}</p></li>'
         for path, title, description in entries
     )
+    about_path, about_label = SITE["about"]
     home = (GENERATED_MARKER
-            + '<p>Wie stimmen Sie sicher und passend zu Ihrer Veranstaltung ab? '
-            'Hier finden Sie Lösungen, Geräte und praktische Hilfen für Ihre Planung.</p>'
+            + f'<p>{html_lib.escape(SITE["home_intro"])}</p>'
             + '<ul style="list-style:none;padding:0;display:grid;'
             'grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem;">'
-            + cards + '</ul><p>' + link("ueber-infowhyse", "Über Infowhyse") + '</p>')
-    if "ueber-infowhyse" not in by_path:
-        raise RuntimeError("Navigation benötigt ueber-infowhyse.md.")
+            + cards + '</ul><p>' + link(about_path, about_label) + '</p>')
     for article in articles:
         section = article["section"]
-        crumbs = link("start", "Wissen")
+        crumbs = link("start", home_label)
         if section:
             crumbs += " / " + link(section, PARENT_TITLES[section])
         article["content"] = (
-            '<nav aria-label="Brotkrümelnavigation">' + crumbs + ' / '
+            f'<nav aria-label="{crumb_label}">' + crumbs + ' / '
             + html_lib.escape(article["title"]) + '</nav>' + article["content"]
-            + '<p>' + (link(section, "Zur Bereichsübersicht") if section
-                       else link("start", "Zur Wissensübersicht")) + '</p>'
+            + '<p>' + (link(section, SITE["back_section"]) if section
+                       else link("start", SITE["back_home"])) + '</p>'
         )
     return home, sections
 
@@ -466,7 +631,7 @@ def preflight(articles):
     """Alle betroffenen vorhandenen Artikel vor dem ersten POST prüfen."""
     start = find_article("start", 0)
     check_generated_target(start, "start")
-    print("Wissen-Startseite: " + ("aktualisieren" if start else "neu"))
+    print("Startseite: " + ("aktualisieren" if start else "neu"))
     parents = {}
     for section in sorted({a["section"] for a in articles if a["section"]}):
         existing = find_article(section, 0)
@@ -486,13 +651,26 @@ def preflight(articles):
 
 def main():
     parser = argparse.ArgumentParser(description="Wissensartikel aktualisieren; Status bewahren, neue Inhalte als Entwurf.")
+    parser.add_argument("--site", choices=sorted(SITES), default="infowhyse",
+                        help="Zielseite (Standard: infowhyse)")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--apply", action="store_true", help="Artikel schreiben und SEO prüfen; bestehende Veröffentlichung bewahren")
     mode.add_argument("--dry-run", action="store_true", help="Nur prüfen (Standard)")
+    mode.add_argument("--local", action="store_true", help="Nur lokale Vorprüfung, ohne WordPress-Zugriff")
     args = parser.parse_args()
+    select_site(args.site)
+    if args.local:
+        global BASE_URL
+        BASE_URL = SITE["base_url"]
+        articles = prepare_articles()
+        navigation_content(articles)
+        with_alt = sum(1 for a in articles if ALTERNATE_META in a["meta"])
+        print(f"Lokal geprüft ({args.site}): {len(articles)} Artikel, "
+              f"{with_alt} mit Sprachverweis. Kein WordPress-Zugriff.")
+        return
     configure()
     articles = prepare_articles()
-    print(f"Lokal geprüft: {len(articles)} deutsche Artikel; keine englischen Inhalte.")
+    print(f"Lokal geprüft ({args.site}): {len(articles)} Artikel in {SITE['content']}.")
     home_content, section_contents = navigation_content(articles)
     parents = preflight(articles)
     if not args.apply:
@@ -500,19 +678,15 @@ def main():
         return
     # Vorhandene URLs und Parent-Zuordnungen bleiben erhalten.
     check_generated_target(find_article("start", 0), "start")
-    home = upsert_article("start", 0, "Wissen", home_content)
-    update_yoast_fields(home["id"], {
-        "_yoast_wpseo_title": "Wissen zu Abstimmungssystemen | Infowhyse",
-        "_yoast_wpseo_metadesc": "Branchen, Abstimmungslösungen, Reply-Abstimmgeräte und Ratgeber: Finden Sie das passende Wissen für Ihre Veranstaltung.",
-        "_yoast_wpseo_focuskw": "Abstimmungssysteme",
-    }, home["status"])
+    home = upsert_article("start", 0, SITE["home_title"], home_content)
+    update_yoast_fields(home["id"], SITE["home_seo"], home["status"])
     parent_ids = {}
     for section in parents:
         check_generated_target(find_article(section, 0), section)
         saved = upsert_article(section, 0, PARENT_TITLES[section], section_contents[section])
         parent_ids[section] = saved["id"]
         update_yoast_fields(saved["id"], {
-            "_yoast_wpseo_title": PARENT_TITLES[section] + " | Infowhyse Wissen",
+            "_yoast_wpseo_title": PARENT_TITLES[section] + SITE["section_seo_suffix"],
             "_yoast_wpseo_metadesc": SECTION_INTROS[section],
             "_yoast_wpseo_focuskw": PARENT_TITLES[section],
         }, saved["status"])
@@ -526,9 +700,10 @@ def main():
         update_yoast_fields(saved["id"], article["meta"], saved["status"])
         persisted = api("GET", f"/{saved['id']}", params={"context": "edit"})
         verify_identity(persisted, article["slug"], parent_id, saved["status"])
-        print(f"Geprüft: {BASE_URL}/wissen/{article['path']}/ (ID {saved['id']})")
-    print(f"Import erfolgreich: {len(articles)} Artikel, 5 Bereiche und Wissen-Startseite geprüft; vorhandener Status bewahrt, neue Inhalte als Entwurf.")
-    print("Menüziel Wissen:", knowledge_url("start"))
+        print(f"Geprüft: {knowledge_url(article['path'])} (ID {saved['id']})")
+    print(f"Import erfolgreich ({args.site}): {len(articles)} Artikel, {len(parents)} Bereiche "
+          "und Startseite geprüft; vorhandener Status bewahrt, neue Inhalte als Entwurf.")
+    print("Menüziel:", knowledge_url("start"))
 
 
 if __name__ == "__main__":

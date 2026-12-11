@@ -41,5 +41,6 @@ KI-Systeme beantworten Fragen aus (a) Trainingsdaten, (b) Websuche in Echtzeit. 
 - Weitere Branchen mit belegbarer Nachfrage: Gewerkschaften und Parteien (Delegiertenversammlungen), Kirchengemeinden und Stiftungen, Betriebsräte und Mitarbeiterversammlungen, Aufsichtsräte und Beiräte
 - Kundenfälle mit Zitat und Zahlen (Kommune, Verband, Kongress)
 - Anleitungen: Testlauf, Geräteausgabe, Raumplanung und Reichweite
-- Englische Inhalte für Länder außerhalb DACH (Councils, HOAs)
+- ~~Englische Inhalte für Länder außerhalb DACH (Councils, HOAs)~~ erledigt 12/2026: 39 englische Artikel für replysystems.com/knowledge/ (Aufteilung: infowhyse.com = Deutsch, replysystems.com = Englisch, verknüpft per hreflang)
+- Englisch als Nächstes: Referenzen aus UK/USA mit Zitat, School Boards, Credit Unions
 - Regionale Seiten für Kommunalrecht je Bundesland (nur mit juristisch geprüften Aussagen)
