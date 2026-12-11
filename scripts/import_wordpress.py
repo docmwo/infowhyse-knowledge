@@ -613,31 +613,42 @@ def navigation_content(articles):
     return home, sections
 
 
+KEEP_MANUAL = False
+
+
 def check_generated_target(existing, slug):
+    """True, wenn die Seite von Hand gepflegt ist und (mit --keep-manual) unverändert bleiben soll."""
     if not existing:
-        return
+        return False
     verify_identity(existing, slug, 0)
     content = existing.get("content", {}).get("raw")
     if not isinstance(content, str):
         raise RuntimeError(f"Bereichsinhalt nicht lesbar: {slug}")
     if content.strip() and GENERATED_MARKER not in content:
+        if KEEP_MANUAL:
+            return True
         raise RuntimeError(
             f"'{slug}' enthält manuell gepflegte Inhalte. "
-            "Automatisches Überschreiben abgebrochen."
+            "Automatisches Überschreiben abgebrochen. "
+            "Mit --keep-manual bleibt die Seite unverändert und nur die Artikel werden aktualisiert."
         )
+    return False
 
 
 def preflight(articles):
     """Alle betroffenen vorhandenen Artikel vor dem ersten POST prüfen."""
     start = find_article("start", 0)
-    check_generated_target(start, "start")
-    print("Startseite: " + ("aktualisieren" if start else "neu"))
+    if check_generated_target(start, "start"):
+        print("Startseite: von Hand gepflegt, bleibt unverändert")
+    else:
+        print("Startseite: " + ("aktualisieren" if start else "neu"))
     parents = {}
     for section in sorted({a["section"] for a in articles if a["section"]}):
         existing = find_article(section, 0)
-        check_generated_target(existing, section)
+        manual = check_generated_target(existing, section)
         parents[section] = existing
-        print(f"Bereich {section}: " + (existing["status"] + " vorhanden" if existing else "neu"))
+        print(f"Bereich {section}: " + ("von Hand gepflegt, bleibt unverändert" if manual
+              else existing["status"] + " vorhanden" if existing else "neu"))
     for article in articles:
         section = article["section"]
         parent = parents.get(section) if section else None
@@ -657,7 +668,11 @@ def main():
     mode.add_argument("--apply", action="store_true", help="Artikel schreiben und SEO prüfen; bestehende Veröffentlichung bewahren")
     mode.add_argument("--dry-run", action="store_true", help="Nur prüfen (Standard)")
     mode.add_argument("--local", action="store_true", help="Nur lokale Vorprüfung, ohne WordPress-Zugriff")
+    parser.add_argument("--keep-manual", action="store_true",
+                        help="Von Hand gestaltete Start- und Bereichsseiten nicht überschreiben, nur Artikel aktualisieren")
     args = parser.parse_args()
+    global KEEP_MANUAL
+    KEEP_MANUAL = args.keep_manual
     select_site(args.site)
     if args.local:
         global BASE_URL
@@ -677,12 +692,18 @@ def main():
         print("Prüfmodus abgeschlossen. Keine Änderungen an WordPress.")
         return
     # Vorhandene URLs und Parent-Zuordnungen bleiben erhalten.
-    check_generated_target(find_article("start", 0), "start")
-    home = upsert_article("start", 0, SITE["home_title"], home_content)
-    update_yoast_fields(home["id"], SITE["home_seo"], home["status"])
+    if check_generated_target(find_article("start", 0), "start"):
+        print("Startseite übersprungen (von Hand gepflegt).")
+    else:
+        home = upsert_article("start", 0, SITE["home_title"], home_content)
+        update_yoast_fields(home["id"], SITE["home_seo"], home["status"])
     parent_ids = {}
     for section in parents:
-        check_generated_target(find_article(section, 0), section)
+        current = find_article(section, 0)
+        if check_generated_target(current, section):
+            parent_ids[section] = current["id"]
+            print(f"Bereich {section} übersprungen (von Hand gepflegt).")
+            continue
         saved = upsert_article(section, 0, PARENT_TITLES[section], section_contents[section])
         parent_ids[section] = saved["id"]
         update_yoast_fields(saved["id"], {
