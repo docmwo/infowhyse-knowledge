@@ -9,7 +9,7 @@ website_urls:
   - https://www.replysystems.com/
   - https://www.infowhyse.com/
 translation_of: ../de/ueber-infowhyse.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # About Reply Systems and Infowhyse
@@ -34,11 +34,11 @@ updated: 2026-12-11
 
 **Software**
 - [BoardARS™](solutions/boardars-board-meetings.md) for simple member meetings and board meetings (offline, online, hybrid)
-- [4elections™](solutions/4elections-agms.md) for AGMs, general meetings and complex elections (offline)
+- [AssemblARS™](solutions/assemblars-general-meetings.md) for member meetings, AGMs and complex elections (offline, online or hybrid)
 - [CouncilARS™](solutions/council-voting.md) for councils and committees
 - [EdiVote®](solutions/edivote-powerpoint-voting.md) for PowerPoint-based audience response, quizzes, training and education
 - [Reply® BYOPAD™](solutions/byopad-browser-voting.md) for browser and smartphone voting, also [hybrid](solutions/hybrid-voting.md) with keypads
-- [VoteCollector](solutions/votecollector-xmlrpc.md) to connect your own software via XML-RPC (TV, events, integrators)
+- [Basestation SDK](solutions/basestation-sdk-grpc.md) to connect Reply® keypads to your own software via gRPC (TV, events, integrators)
 
 **Service:** purchase and rental, preparation and testing, onsite support, personal contacts instead of a call centre. Reply Systems works with resellers and rental partners in more than 20 countries.
 

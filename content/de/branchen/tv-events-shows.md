@@ -1,27 +1,27 @@
 ---
-title: "Abstimmungssystem für TV-Produktionen, Shows und Live-Events: mit VoteCollector und XML-RPC"
-description: "Publikumsvoting und Quiz für TV-Shows, Galas und Bühnenevents: Reply-Keypads für Live-Abstimmungen, fertige Software wie EdiVote® oder der VoteCollector, der per XML-RPC gesteuert wird und Rohdaten für eigene Grafik- und Abstimmungssoftware liefert."
+title: "Abstimmungssystem für TV-Produktionen, Shows und Live-Events: mit dem Basestation SDK"
+description: "Publikumsvoting und Quiz für TV-Shows, Galas und Bühnenevents: Reply-Keypads für Live-Abstimmungen, fertige Software wie EdiVote® oder das Basestation SDK, das jeden Tastendruck per gRPC live an eigene Grafik- und Abstimmungssoftware liefert."
 lang: de
 type: branche
-keywords: ["Abstimmung TV-Produktion", "Publikumsvoting Show", "VoteCollector", "XML-RPC Abstimmung", "Quiz Abstimmgeräte Studio", "Audience Response TV", "Live Voting Event", "Rohdaten Abstimmung Schnittstelle"]
+keywords: ["Abstimmung TV-Produktion", "Publikumsvoting Show", "Basestation SDK", "gRPC Abstimmung", "Quiz Abstimmgeräte Studio", "Audience Response TV", "Live Voting Event", "Rohdaten Abstimmung Schnittstelle"]
 website_url: https://www.replysystems.com/production-audio-visual-companies/
 website_urls:
   - https://www.infowhyse.com/kontakt-zu-infowhyse/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Abstimmungssystem für TV, Shows und Live-Events
 
 ## Kurzantwort
 
-Für TV-Produktionen, Shows, Galas und Bühnenevents gibt es bei Infowhyse zwei Wege: **fertige Software** wie [EdiVote®](../loesungen/edivote-powerpoint-abstimmung.md) mit Reply®-Keypads, oder den **[VoteCollector](../loesungen/votecollector-schnittstelle.md)** für Produktionen, die bereits eigene Abstimmungs- oder Grafiksoftware einsetzen: Der VoteCollector (Software) wird per **XML-RPC** gesteuert und liefert die **Rohdaten** der Abstimmung zurück, die in der eigenen Software weiterverarbeitet werden. Die Funkgeräte arbeiten ohne WLAN und sind für sehr schnelle Erfassung ausgelegt.
+Für TV-Produktionen, Shows, Galas und Bühnenevents gibt es bei Infowhyse zwei Wege: **fertige Software** wie [EdiVote®](../loesungen/edivote-powerpoint-abstimmung.md) mit Reply®-Keypads, oder das **[Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md)** für Produktionen, die bereits eigene Abstimmungs- oder Grafiksoftware einsetzen: Ihre Software startet über eine **gRPC-Schnittstelle** Abstimmungen und erhält **jeden Tastendruck live** (Keypad-ID, Wert, Zeit) zur Weiterverarbeitung, Wertung und Grafik. Die Funkgeräte arbeiten ohne WLAN und sind für sehr schnelle Erfassung ausgelegt.
 
 ## Zwei Wege im Vergleich
 
-| | Fertige Software (z. B. EdiVote®) | VoteCollector mit eigener Software |
+| | Fertige Software (z. B. EdiVote®) | Basestation SDK mit eigener Software |
 |---|---|---|
 | Für wen | Veranstalter und Dienstleister, die eine schlüsselfertige Lösung wollen | Produktionsfirmen, Grafik- und Software-Teams mit eigener Umgebung |
-| Ablauf | Fragen in PowerPoint, Ergebnis direkt in der Präsentation | Steuerung per XML-RPC, Rohdaten zurück an das eigene System |
+| Ablauf | Fragen in PowerPoint, Ergebnis direkt in der Präsentation | Steuerung per gRPC, jeder Tastendruck live im eigenen System |
 | Ausgabe | Ergebnisgrafik der Software, Excel-Berichte | eigene Grafik, eigene Regelwerke, eigene Auswertung |
 | Aufwand | gering | Integrationsaufwand, dafür maximale Freiheit |
 
@@ -44,13 +44,13 @@ Für TV-Produktionen, Shows, Galas und Bühnenevents gibt es bei Infowhyse zwei 
 
 - Standard-Live-Voting mit bis zu 10 Antworten: [Reply® Interact](../hardware/reply-interact.md)
 - Einfache Ja/Nein- und Auswahlfragen: [Reply® Interact Mini](../hardware/reply-interact-mini.md)
-- Der VoteCollector unterstützt die Interact-Serie und Reply® Plus.
+- Das Basestation SDK arbeitet mit der Reply®-Basisstation und Reply®-Keypads; ein Simulationsmodus erlaubt Proben ohne Hardware.
 - Geräte lassen sich **mieten** und kaufen; Reply Systems arbeitet mit Vertriebs- und Mietpartnern in über 20 Ländern zusammen.
 
 ## Mehr Informationen
 
 - Produktions- und AV-Unternehmen (Reply Systems, englisch): <https://www.replysystems.com/production-audio-visual-companies/>
 - Geräte mieten: <https://www.infowhyse.com/anfrage/>
-- Anfrage zum VoteCollector und zu Produktionen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
+- Anfrage zum Basestation SDK und zu Produktionen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [VoteCollector](../loesungen/votecollector-schnittstelle.md) · [Kongresse und Pharma](kongresse-pharma-cme.md) · [Übersicht der Branchen](uebersicht-branchen.md)
+Verwandt: [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md) · [Kongresse und Pharma](kongresse-pharma-cme.md) · [Übersicht der Branchen](uebersicht-branchen.md)

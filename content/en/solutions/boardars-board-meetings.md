@@ -8,14 +8,14 @@ website_url: https://www.replysystems.com/digitise-your-board-votes-board-meetin
 website_urls:
   - https://www.replysystems.com/audience-response-software/
 translation_of: ../../de/loesungen/boardars-abstimmung-mitgliederversammlung.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # BoardARS™ for board meetings, member meetings and associations
 
 ## Short answer
 
-**BoardARS™** is Infowhyse's voting software for **simple member meetings, board meetings and associations**. It is built for straightforward votes and single elections of up to 5 people, records voting behaviour, and works **offline** (Reply® Interact Mini), **online** via browser (BYOPAD™) or **hybrid**. For general meetings, AGMs and complex elections see [4elections™](4elections-agms.md).
+**BoardARS™** is Infowhyse's voting software for **simple member meetings, board meetings and associations**. It is built for straightforward votes and single elections of up to 5 people, records voting behaviour, and works **offline** (Reply® Interact Mini), **online** via browser (BYOPAD™) or **hybrid**. For general meetings, AGMs and complex elections see [AssemblARS™](assemblars-general-meetings.md).
 
 ## Features
 
@@ -32,7 +32,7 @@ updated: 2026-12-11
 
 ## Limits
 
-For several different weightings, complex election modes, free quorums or elections of more than 5 people, use [4elections™](4elections-agms.md) (offline only).
+For several different weightings, complex election modes, free quorums or elections of more than 5 people, use [AssemblARS™](assemblars-general-meetings.md).
 
 ## More information
 

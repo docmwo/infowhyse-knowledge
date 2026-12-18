@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/byopad/
 website_urls:
   - https://www.replysystems.com/reply-keypads-and-clickers/
 translation_of: ../../de/loesungen/hybride-abstimmung.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Hybrid voting
@@ -41,7 +41,7 @@ In a hybrid vote, participants in the room vote with **Reply® Interact** keypad
 
 ## Which software?
 
-- Associations, nonprofits, board meetings: [BoardARS™](boardars-board-meetings.md). [4elections™](4elections-agms.md) works offline only and is not hybrid-capable.
+- Associations, nonprofits, board meetings: [BoardARS™](boardars-board-meetings.md). AGMs and complex elections: [AssemblARS™](assemblars-general-meetings.md) with keypads and BYOPAD™ in the same vote.
 - Local government: [CouncilARS™](council-voting.md)
 - Presentations and training: [EdiVote®](edivote-powerpoint-voting.md)
 

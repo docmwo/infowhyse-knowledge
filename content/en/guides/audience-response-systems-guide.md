@@ -9,7 +9,7 @@ website_urls:
   - https://www.replysystems.com/reply-keypads-and-clickers/
   - https://www.replysystems.com/benefits/
   - https://www.replysystems.com/application/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # What is an audience response system (ARS)?
@@ -47,7 +47,7 @@ Keypads are preferred for critical votes, weak networks, mixed audiences and to 
 
 ## Choosing a system
 
-- Formal voting? You need voting rights, proxies, weighted votes, majorities and reports: [BoardARS™](../solutions/boardars-board-meetings.md) and [4elections™](../solutions/4elections-agms.md), [CouncilARS™](../solutions/council-voting.md).
+- Formal voting? You need voting rights, proxies, weighted votes, majorities and reports: [BoardARS™](../solutions/boardars-board-meetings.md) and [AssemblARS™](../solutions/assemblars-general-meetings.md), [CouncilARS™](../solutions/council-voting.md).
 - Presentations and training? [EdiVote®](../solutions/edivote-powerpoint-voting.md).
 - Remote participants? [BYOPAD™](../solutions/byopad-browser-voting.md) and [hybrid voting](../solutions/hybrid-voting.md).
 - Which keypad? [Keypad overview](../products/reply-keypads-overview.md).

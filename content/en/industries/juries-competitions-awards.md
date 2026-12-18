@@ -9,14 +9,14 @@ website_urls:
   - https://www.replysystems.com/production-audio-visual-companies/
   - https://www.replysystems.com/rent-keypads/
 translation_of: ../../de/branchen/jurys-wettbewerbe-preisgerichte.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Voting system for juries, competitions and awards
 
 ## Short answer
 
-Juries rate entries, candidates or projects with points, grades or rankings and want the result immediately, fairly and on record. With **Reply® keypads** and **EdiVote®**, jury members submit their scores at the press of a button, independently and without being influenced by the others. EdiVote® supports **ratings, rankings, multiple choice and free numeric entry**, analyses groups and produces Excel reports. For custom scoring rules or your own graphics there is the [VoteCollector](../solutions/votecollector-xmlrpc.md).
+Juries rate entries, candidates or projects with points, grades or rankings and want the result immediately, fairly and on record. With **Reply® keypads** and **EdiVote®**, jury members submit their scores at the press of a button, independently and without being influenced by the others. EdiVote® supports **ratings, rankings, multiple choice and free numeric entry**, analyses groups and produces Excel reports. For custom scoring rules or your own graphics there is the [Basestation SDK](../solutions/basestation-sdk-grpc.md).
 
 ## Typical uses
 
@@ -42,7 +42,7 @@ Juries rate entries, candidates or projects with points, grades or rankings and 
 |---|---|
 | Small jury | [Reply® Interact](../products/reply-interact.md) (10 buttons, scale up to 10) or Interact Mini (scale up to 5) |
 | Audience vote in parallel | keypads or [BYOPAD™](../solutions/byopad-browser-voting.md) |
-| Show with its own graphics and scoring rules | [VoteCollector](../solutions/votecollector-xmlrpc.md) |
+| Show with its own graphics and scoring rules | [Basestation SDK](../solutions/basestation-sdk-grpc.md) |
 | Secret single election among candidates (up to 5) | [BoardARS™](../solutions/boardars-board-meetings.md) |
 
 ## More information

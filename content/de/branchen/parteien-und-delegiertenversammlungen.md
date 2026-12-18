@@ -8,14 +8,14 @@ website_url: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 website_urls:
   - https://www.infowhyse.com/abstimmloesungen/
   - https://www.ted-kaufen.de/digitale-abstimmungen/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Abstimmungssystem für Parteien und Delegiertenversammlungen
 
 ## Kurzantwort
 
-Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenversammlungen eignet sich **BoardARS™** mit **Reply®-Abstimmgeräten**: schnelle Abstimmung über Anträge, Ausgabe des Abstimmverhaltens, Stimmrechtsverwaltung, Einzelwahlen mit bis zu 5 Personen und ein Protokoll je Beschluss. Bei sehr großen Parteitagen mit komplexen Wahlen, mehreren Wahlgängen und unterschiedlichen Quoren kommt [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) in Frage (rein offline). Online oder hybrid ist mit BoardARS™ und BYOPAD™ möglich.
+Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenversammlungen eignet sich **BoardARS™** mit **Reply®-Abstimmgeräten**: schnelle Abstimmung über Anträge, Ausgabe des Abstimmverhaltens, Stimmrechtsverwaltung, Einzelwahlen mit bis zu 5 Personen und ein Protokoll je Beschluss. Bei sehr großen Parteitagen mit komplexen Wahlen, mehreren Wahlgängen und unterschiedlichen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) in Frage. Online oder hybrid ist mit BoardARS™ oder AssemblARS™ und BYOPAD™ möglich.
 
 ## Typische Abstimmungen
 
@@ -39,12 +39,12 @@ Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenv
 | Präsenzparteitag, viele Anträge | Reply® Interact oder [Interact Pro](../hardware/reply-interact-pro.md), BoardARS™ |
 | Kleinere Versammlungen (Ortsverband, Kreisverband) | [Interact Mini](../hardware/reply-interact-mini.md), BoardARS™, ggf. gemietet |
 | Delegierte zugeschaltet | BoardARS™ mit [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) (hybrid) |
-| Große Wahlen mit mehreren Wahlgängen | 4elections™ (offline) |
+| Große Wahlen mit mehreren Wahlgängen | AssemblARS™ |
 
 ## Mehr Informationen
 
 - Vorstandssitzungen und Versammlungen: <https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/>
-- Digitale Abstimmungen bei Mitgliederversammlungen (4elections): <https://www.ted-kaufen.de/digitale-abstimmungen/>
+- Digitale Abstimmungen bei Mitgliederversammlungen: <https://www.ted-kaufen.de/digitale-abstimmungen/>
 - Geräte mieten: <https://www.infowhyse.com/anfrage/>
 - Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 

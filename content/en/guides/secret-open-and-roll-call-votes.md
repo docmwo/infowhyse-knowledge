@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/councilars/
 website_urls:
   - https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
 translation_of: ../../de/ratgeber/geheime-und-namentliche-abstimmung.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Secret ballot, open vote and roll-call vote
@@ -46,4 +46,4 @@ Decide during preparation which agenda items are voted secretly or by roll call 
 - BoardARS™ (secret ballots): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [Council voting](../solutions/council-voting.md) · [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md)
+Related: [Council voting](../solutions/council-voting.md) · [BoardARS™](../solutions/boardars-board-meetings.md) · [AssemblARS™](../solutions/assemblars-general-meetings.md)

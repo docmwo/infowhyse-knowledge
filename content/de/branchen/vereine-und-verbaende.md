@@ -8,14 +8,14 @@ website_url: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 website_urls:
   - https://www.infowhyse.com/referenzen-national-und-international-miete/
   - https://www.infowhyse.com/anfrage/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Abstimmungssystem für Vereine, Verbände und Gewerkschaften
 
 ## Kurzantwort
 
-Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewerkschaften eignen sich **BoardARS™** (einfache Abstimmungen, Einzelwahl bis 5 Personen, auch online per **BYOPAD™** oder hybrid) oder **4elections™** (komplexe Wahlen, Quoren, mehrere Gewichtungen, nur offline) mit **Reply®-Abstimmgeräten**. Die Geräte lassen sich mieten, sodass auch kleine Vereine sie für einzelne Versammlungen nutzen können.
+Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewerkschaften eignen sich **BoardARS™** (einfache Abstimmungen, Einzelwahl bis 5 Personen, auch online per **BYOPAD™** oder hybrid) oder **AssemblARS™** (komplexe Wahlen, Quoren, mehrere Gewichtungen, Vollmachten mit Weisungen, ebenfalls offline, online oder hybrid) mit **Reply®-Abstimmgeräten**. Die Geräte lassen sich mieten, sodass auch kleine Vereine sie für einzelne Versammlungen nutzen können.
 
 ## Typische Abstimmungen
 
@@ -38,7 +38,7 @@ Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewer
 
 | Situation | Empfehlung |
 |---|---|
-| Präsenzversammlung, gemischtes Alter, viele Teilnehmer | Keypads (Interact Mini / Interact / Pro), offline; bei komplexen Wahlen und Gewichtungen 4elections™ |
+| Präsenzversammlung, gemischtes Alter, viele Teilnehmer | Keypads (Interact Mini / Interact / Pro), offline; bei komplexen Wahlen und Gewichtungen AssemblARS™ |
 | Verteilte Mitglieder, Online-Teilnahme gewünscht | BYOPAD™ (Browser) mit BoardARS™ |
 | Beides in derselben Versammlung | Hybrid: Keypads vor Ort plus BYOPAD™ (BoardARS™) |
 | Einmalige Versammlung, kein Kaufbedarf | Geräte mieten |
@@ -67,4 +67,4 @@ Es wird nur das Gesamtergebnis gespeichert, keine individuellen Stimmen.
 - Geräte mieten: <https://www.infowhyse.com/anfrage/>
 - Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) · [Mieten oder kaufen](../ratgeber/abstimmgeraete-mieten-oder-kaufen.md) · [Versammlung vorbereiten](../ratgeber/versammlung-vorbereiten-checkliste.md)
+Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) · [Mieten oder kaufen](../ratgeber/abstimmgeraete-mieten-oder-kaufen.md) · [Versammlung vorbereiten](../ratgeber/versammlung-vorbereiten-checkliste.md)

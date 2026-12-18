@@ -13,9 +13,13 @@ Quelle / Source: https://www.infowhyse.com/funktionsweise-der-ted-abstimmungen/
 
 **Abstimmungssystem (elektronisches):** Gesamtsystem aus Eingabegeräten oder Browserzugang, Empfänger, Software, Ergebnisdarstellung und Berichtswesen. → [Offline-Abstimmung](../loesungen/offline-abstimmung-mit-keypads.md)
 
+**AssemblARS™:** Versammlungssoftware von Infowhyse für Mitglieder-, General- und Hauptversammlungen: Gewichtungen, Vollmachten mit Weisungen, Wahlen mit Folgewahlgängen, Protokoll; mit Keypads, BYOPAD™ oder beidem. → [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md)
+
 **Audience Response System (ARS):** System zur Erfassung, Auswertung und Darstellung von Antworten einer Gruppe in Echtzeit. Im Deutschen oft TED-System oder elektronische Abstimmanlage genannt.
 
 ## B
+
+**Basestation SDK:** Entwicklerpaket, das eine Reply®-Basisstation und ihre Keypads per gRPC mit eigener Software verbindet; jeder Tastendruck kommt live an. → [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md)
 
 **Beschlussfähigkeit:** Zustand, in dem eine Versammlung wirksam Beschlüsse fassen darf; ergibt sich aus Gesetz, Satzung oder Geschäftsordnung. → [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
 
@@ -209,7 +213,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Kurzantwort
 
-Bei Haupt-, General- und Aktionärsversammlungen kommt es auf **gewichtete Stimmen, Anteile, Quoren, Vollmachten und lückenlose Dokumentation** an. Dafür bietet Infowhyse **4elections™** mit **Reply® Interact Pro** oder **Interact**: mehrere unterschiedliche Stimmgewichte je Gerät, frei wählbares Quorum, Briefwahl, komplexe Wahlen mit mehreren Wahlgängen und detaillierte Protokollierung. 4elections™ arbeitet rein offline. Für einfachere Versammlungen (auch hybrid) gibt es BoardARS™.
+Bei Haupt-, General- und Aktionärsversammlungen kommt es auf **gewichtete Stimmen, Anteile, Quoren, Vollmachten und lückenlose Dokumentation** an. Dafür bietet Infowhyse **AssemblARS™** mit **Reply® Interact Pro** oder **Interact**: mehrere Gewichtungen (z. B. Köpfe und Anteile), frei wählbare Mehrheiten und Quoren, Vollmachten mit Weisungen, komplexe Wahlen mit Folgewahlgängen, Protokoll und Audit-Log. Abgestimmt wird offline mit Keypads, per Smartphone (BYOPAD™) oder mit beidem gleichzeitig. Für einfachere Versammlungen gibt es BoardARS™.
 
 ## Typische Abstimmungen
 
@@ -221,7 +225,7 @@ Bei Haupt-, General- und Aktionärsversammlungen kommt es auf **gewichtete Stimm
 ## Besondere Anforderungen
 
 - **Anteile oder Stimmrechte** unterscheiden sich; eine Stimme zählt nicht bei allen gleich
-- **Vollmachten und Briefwahl** müssen vor Beginn erfasst sein
+- **Vollmachten und Weisungen** müssen vor Beginn erfasst sein
 - **Beschlussfähigkeit** verändert sich, wenn Teilnehmer kommen oder gehen
 - **Einzelne Ausschlüsse** von Abstimmungen
 - **Dokumentation** je Beschluss für Versammlungsleitung, Notar und Protokoll
@@ -231,20 +235,20 @@ Bei Haupt-, General- und Aktionärsversammlungen kommt es auf **gewichtete Stimm
 
 | Anforderung | Umsetzung |
 |---|---|
-| Gewichtete Stimmen | unterschiedliche Gewichte pro Abstimmgerät; Kopf- und Gewichtsstimmen parallel |
-| Quoren und Mehrheiten | Quorum frei wählbar, je Tagesordnungspunkt |
-| Registrierung | netzwerkbasiertes Frontend, Übersicht über anwesende Anteile und Teilnehmer |
-| Briefwahl | wird berücksichtigt |
-| Wahlen | ein oder mehrere Kandidaten, mehrere Wahlgänge mit einem Klick |
-| Offen, namentlich, geheim | je Tagesordnungspunkt |
-| Protokoll | detailliert je Abstimmungsvorgang, druckfertig |
+| Gewichtete Stimmen | mehrere Gewichtungen je Teilnehmer (z. B. Köpfe und Anteile), Entscheidung nach bis zu drei Gewichtungen parallel |
+| Quoren und Mehrheiten | Berechnungsbasis und Mehrheit je Abstimmung, freier Prozentwert, Präsenzquorum je Tagesordnungspunkt |
+| Registrierung | Einlass im Browser (Tablet, Laptop) oder per Tastendruck, Übersicht über anwesende Anteile und Teilnehmer |
+| Vollmachten | Vertreter mit Weisungen je Tagesordnungspunkt, bis zu zwei Generalbevollmächtigte |
+| Wahlen | ein oder mehrere Sitze, Einzelwahl, Folgewahlgänge auf Vorschlag |
+| Offen, namentlich, geheim | je Abstimmung |
+| Protokoll | PDF oder Markdown mit Anwesenheit je Abstimmung, dazu Audit-Log |
 
 Nach Erfahrung von Infowhyse liegen die meisten Fehlerquellen nicht in der Technik, sondern in unklaren Satzungsregelungen. Deshalb werden Stimmrechte, Mehrheiten und Sonderfälle vorab gemeinsam geprüft. Das ist keine Rechtsberatung; rechtliche Fragen klären Sie mit Ihrer Rechtsberatung.
 
 ## Empfohlene Technik
 
 - **Präsenz:** [Reply® Interact Pro](../hardware/reply-interact-pro.md) (Akku, ca. 100 m Reichweite, Kandidatenwahl) oder [Interact](../hardware/reply-interact.md)
-- **Hybrid:** 4elections™ arbeitet rein offline. Wenn Online-Teilnehmer per [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) zugeschaltet werden sollen, ist das mit [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) möglich; bei komplexen Anforderungen lassen Sie sich bitte beraten.
+- **Hybrid:** AssemblARS™ kann Keypads und Smartphones per [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) in derselben Abstimmung auswerten (BYOPAD™ braucht Internet). Mehrfachstimmen für einen Kandidaten (Häufeln) gehen nur mit Keypads.
 
 ## Mehr Informationen
 
@@ -253,7 +257,7 @@ Nach Erfahrung von Infowhyse liegen die meisten Fehlerquellen nicht in der Techn
 - Software: <https://www.replysystems.com/de/software-fuer-ted-abstimmungen/>
 - Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) · [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [Gewichtete Stimmen und Vollmachten](../ratgeber/gewichtete-stimmen-und-vollmachten.md) · [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
+Verwandt: [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) · [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [Gewichtete Stimmen und Vollmachten](../ratgeber/gewichtete-stimmen-und-vollmachten.md) · [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
 
 ---
 
@@ -263,7 +267,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Kurzantwort
 
-In Jagdgenossenschaften, Wasser- und Bodenverbänden, Realgemeinden, Teilnehmergemeinschaften und ähnlichen Verbänden zählt häufig nicht nur die Zahl der Anwesenden, sondern auch die **vertretene Fläche**. Dafür ist ein System nötig, das **Kopfstimmen und gewichtete Stimmen parallel** auswertet. **BoardARS™** zeigt beide nebeneinander an und ordnet jedem Abstimmgerät ein Gewicht zu (z. B. Hektar). Bei mehreren Gewichtungen oder komplexen Quoren kommt [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) infrage.
+In Jagdgenossenschaften, Wasser- und Bodenverbänden, Realgemeinden, Teilnehmergemeinschaften und ähnlichen Verbänden zählt häufig nicht nur die Zahl der Anwesenden, sondern auch die **vertretene Fläche**. Dafür ist ein System nötig, das **Kopfstimmen und gewichtete Stimmen parallel** auswertet. **BoardARS™** zeigt beide nebeneinander an und ordnet jedem Abstimmgerät ein Gewicht zu (z. B. Hektar). Bei mehreren Gewichtungen oder komplexen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) infrage.
 
 ## Warum das für diese Verbände wichtig ist
 
@@ -297,7 +301,7 @@ Quelle / Source: https://www.infowhyse.com/abstimmsystem-powerpoint/
 
 ## Kurzantwort
 
-Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder Rangfolgen und wollen das Ergebnis sofort, fair und dokumentiert. Mit **Reply®-Abstimmgeräten** und **EdiVote®** geben Jurymitglieder ihre Bewertung per Tastendruck ab, unabhängig voneinander und ohne Beeinflussung durch die anderen. EdiVote® unterstützt **Bewertungen, Rankings, Multiple Choice und freie numerische Eingabe**, wertet Gruppen aus und erzeugt Excel-Berichte. Für individuelle Wertungsregeln oder eigene Grafik gibt es den [VoteCollector](../loesungen/votecollector-schnittstelle.md).
+Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder Rangfolgen und wollen das Ergebnis sofort, fair und dokumentiert. Mit **Reply®-Abstimmgeräten** und **EdiVote®** geben Jurymitglieder ihre Bewertung per Tastendruck ab, unabhängig voneinander und ohne Beeinflussung durch die anderen. EdiVote® unterstützt **Bewertungen, Rankings, Multiple Choice und freie numerische Eingabe**, wertet Gruppen aus und erzeugt Excel-Berichte. Für individuelle Wertungsregeln oder eigene Grafik gibt es das [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md).
 
 ## Typische Einsatzfälle
 
@@ -323,7 +327,7 @@ Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder R
 |---|---|
 | Jury von wenigen Personen | [Reply® Interact](../hardware/reply-interact.md) (10 Tasten, bis 10er-Skala) oder Interact Mini (5er-Skala) |
 | Publikumsvoting parallel | Keypads oder [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) |
-| Show mit eigener Grafik und Wertungsregeln | [VoteCollector](../loesungen/votecollector-schnittstelle.md) |
+| Show mit eigener Grafik und Wertungsregeln | [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md) |
 | Geheime Einzelwahl unter Kandidaten (bis 5) | [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) |
 
 ## Mehr Informationen
@@ -343,7 +347,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Kurzantwort
 
-Kammern (Industrie-, Handwerks-, Ärzte-, Apotheker-, Rechtsanwaltskammern u. a.), Versorgungswerke, Kassenvereinigungen und ähnliche Organisationen der Selbstverwaltung tagen in **Vollversammlungen, Delegierten- und Vertreterversammlungen** mit Anträgen, Wahlen und Haushaltsbeschlüssen. Dafür eignen sich **BoardARS™** (Standardversammlungen) oder **[4elections™](../loesungen/4elections-hauptversammlung-wahlen.md)** (komplexe Wahlen, freie Quoren, mehrere Gewichtungen) mit **Reply®-Abstimmgeräten**. Bei zugeschalteten Mitgliedern hilft BYOPAD™ (mit BoardARS™).
+Kammern (Industrie-, Handwerks-, Ärzte-, Apotheker-, Rechtsanwaltskammern u. a.), Versorgungswerke, Kassenvereinigungen und ähnliche Organisationen der Selbstverwaltung tagen in **Vollversammlungen, Delegierten- und Vertreterversammlungen** mit Anträgen, Wahlen und Haushaltsbeschlüssen. Dafür eignen sich **BoardARS™** (Standardversammlungen) oder **[AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md)** (komplexe Wahlen, freie Quoren, mehrere Gewichtungen) mit **Reply®-Abstimmgeräten**. Bei zugeschalteten Mitgliedern hilft BYOPAD™ (mit BoardARS™ oder AssemblARS™).
 
 ## Typische Abstimmungen
 
@@ -365,13 +369,13 @@ Kammern (Industrie-, Handwerks-, Ärzte-, Apotheker-, Rechtsanwaltskammern u. a.
 | Situation | Empfehlung |
 |---|---|
 | Vollversammlung mit Anträgen und Einzelwahlen | BoardARS™ mit [Interact](../hardware/reply-interact.md) oder [Interact Pro](../hardware/reply-interact-pro.md) |
-| Wahlen mit mehreren Wahlgängen und Quoren, mehrere Wahlgruppen | 4elections™ (offline) |
+| Wahlen mit mehreren Wahlgängen und Quoren, mehrere Wahlgruppen | AssemblARS™ |
 | Zugeschaltete Mitglieder | BoardARS™ mit [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) |
 
 ## Mehr Informationen
 
 - Vorstandssitzungen und Versammlungen: <https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/>
-- Digitale Abstimmungen und elektronische Wahlen (4elections): <https://www.ted-kaufen.de/digitale-abstimmungen/>
+- Digitale Abstimmungen und elektronische Wahlen: <https://www.ted-kaufen.de/digitale-abstimmungen/>
 - Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
 Verwandt: [Vereine und Verbände](vereine-und-verbaende.md) · [Genossenschaften und Hauptversammlungen](genossenschaften-und-hauptversammlungen.md) · [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
@@ -571,7 +575,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Kurzantwort
 
-Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenversammlungen eignet sich **BoardARS™** mit **Reply®-Abstimmgeräten**: schnelle Abstimmung über Anträge, Ausgabe des Abstimmverhaltens, Stimmrechtsverwaltung, Einzelwahlen mit bis zu 5 Personen und ein Protokoll je Beschluss. Bei sehr großen Parteitagen mit komplexen Wahlen, mehreren Wahlgängen und unterschiedlichen Quoren kommt [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) in Frage (rein offline). Online oder hybrid ist mit BoardARS™ und BYOPAD™ möglich.
+Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenversammlungen eignet sich **BoardARS™** mit **Reply®-Abstimmgeräten**: schnelle Abstimmung über Anträge, Ausgabe des Abstimmverhaltens, Stimmrechtsverwaltung, Einzelwahlen mit bis zu 5 Personen und ein Protokoll je Beschluss. Bei sehr großen Parteitagen mit komplexen Wahlen, mehreren Wahlgängen und unterschiedlichen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) in Frage. Online oder hybrid ist mit BoardARS™ oder AssemblARS™ und BYOPAD™ möglich.
 
 ## Typische Abstimmungen
 
@@ -595,12 +599,12 @@ Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenv
 | Präsenzparteitag, viele Anträge | Reply® Interact oder [Interact Pro](../hardware/reply-interact-pro.md), BoardARS™ |
 | Kleinere Versammlungen (Ortsverband, Kreisverband) | [Interact Mini](../hardware/reply-interact-mini.md), BoardARS™, ggf. gemietet |
 | Delegierte zugeschaltet | BoardARS™ mit [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) (hybrid) |
-| Große Wahlen mit mehreren Wahlgängen | 4elections™ (offline) |
+| Große Wahlen mit mehreren Wahlgängen | AssemblARS™ |
 
 ## Mehr Informationen
 
 - Vorstandssitzungen und Versammlungen: <https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/>
-- Digitale Abstimmungen bei Mitgliederversammlungen (4elections): <https://www.ted-kaufen.de/digitale-abstimmungen/>
+- Digitale Abstimmungen bei Mitgliederversammlungen: <https://www.ted-kaufen.de/digitale-abstimmungen/>
 - Geräte mieten: <https://www.infowhyse.com/anfrage/>
 - Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
@@ -652,20 +656,20 @@ Für verpflichtende Unterweisungen (z. B. Arbeitssicherheit, Compliance, Datensc
 
 ---
 
-# Abstimmungssystem für TV-Produktionen, Shows und Live-Events: mit VoteCollector und XML-RPC
+# Abstimmungssystem für TV-Produktionen, Shows und Live-Events: mit dem Basestation SDK
 
 Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
 
 ## Kurzantwort
 
-Für TV-Produktionen, Shows, Galas und Bühnenevents gibt es bei Infowhyse zwei Wege: **fertige Software** wie [EdiVote®](../loesungen/edivote-powerpoint-abstimmung.md) mit Reply®-Keypads, oder den **[VoteCollector](../loesungen/votecollector-schnittstelle.md)** für Produktionen, die bereits eigene Abstimmungs- oder Grafiksoftware einsetzen: Der VoteCollector (Software) wird per **XML-RPC** gesteuert und liefert die **Rohdaten** der Abstimmung zurück, die in der eigenen Software weiterverarbeitet werden. Die Funkgeräte arbeiten ohne WLAN und sind für sehr schnelle Erfassung ausgelegt.
+Für TV-Produktionen, Shows, Galas und Bühnenevents gibt es bei Infowhyse zwei Wege: **fertige Software** wie [EdiVote®](../loesungen/edivote-powerpoint-abstimmung.md) mit Reply®-Keypads, oder das **[Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md)** für Produktionen, die bereits eigene Abstimmungs- oder Grafiksoftware einsetzen: Ihre Software startet über eine **gRPC-Schnittstelle** Abstimmungen und erhält **jeden Tastendruck live** (Keypad-ID, Wert, Zeit) zur Weiterverarbeitung, Wertung und Grafik. Die Funkgeräte arbeiten ohne WLAN und sind für sehr schnelle Erfassung ausgelegt.
 
 ## Zwei Wege im Vergleich
 
-| | Fertige Software (z. B. EdiVote®) | VoteCollector mit eigener Software |
+| | Fertige Software (z. B. EdiVote®) | Basestation SDK mit eigener Software |
 |---|---|---|
 | Für wen | Veranstalter und Dienstleister, die eine schlüsselfertige Lösung wollen | Produktionsfirmen, Grafik- und Software-Teams mit eigener Umgebung |
-| Ablauf | Fragen in PowerPoint, Ergebnis direkt in der Präsentation | Steuerung per XML-RPC, Rohdaten zurück an das eigene System |
+| Ablauf | Fragen in PowerPoint, Ergebnis direkt in der Präsentation | Steuerung per gRPC, jeder Tastendruck live im eigenen System |
 | Ausgabe | Ergebnisgrafik der Software, Excel-Berichte | eigene Grafik, eigene Regelwerke, eigene Auswertung |
 | Aufwand | gering | Integrationsaufwand, dafür maximale Freiheit |
 
@@ -688,16 +692,16 @@ Für TV-Produktionen, Shows, Galas und Bühnenevents gibt es bei Infowhyse zwei 
 
 - Standard-Live-Voting mit bis zu 10 Antworten: [Reply® Interact](../hardware/reply-interact.md)
 - Einfache Ja/Nein- und Auswahlfragen: [Reply® Interact Mini](../hardware/reply-interact-mini.md)
-- Der VoteCollector unterstützt die Interact-Serie und Reply® Plus.
+- Das Basestation SDK arbeitet mit der Reply®-Basisstation und Reply®-Keypads; ein Simulationsmodus erlaubt Proben ohne Hardware.
 - Geräte lassen sich **mieten** und kaufen; Reply Systems arbeitet mit Vertriebs- und Mietpartnern in über 20 Ländern zusammen.
 
 ## Mehr Informationen
 
 - Produktions- und AV-Unternehmen (Reply Systems, englisch): <https://www.replysystems.com/production-audio-visual-companies/>
 - Geräte mieten: <https://www.infowhyse.com/anfrage/>
-- Anfrage zum VoteCollector und zu Produktionen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
+- Anfrage zum Basestation SDK und zu Produktionen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [VoteCollector](../loesungen/votecollector-schnittstelle.md) · [Kongresse und Pharma](kongresse-pharma-cme.md) · [Übersicht der Branchen](uebersicht-branchen.md)
+Verwandt: [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md) · [Kongresse und Pharma](kongresse-pharma-cme.md) · [Übersicht der Branchen](uebersicht-branchen.md)
 
 ---
 
@@ -707,19 +711,19 @@ Quelle / Source: https://www.infowhyse.com/abstimmloesungen/
 
 ## Kurzantwort
 
-Formelle Abstimmungen und Wahlen (Versammlungen, Gremien) laufen mit **BoardARS™**, **4elections™** oder **CouncilARS™**. Präsentationen, Quiz, Bewertungen und Live-Umfragen laufen mit **EdiVote®**. Produktionen mit eigener Software nutzen den **VoteCollector**. Als Eingabe dienen **Reply®-Keypads** (offline), **BYOPAD™** (Browser) oder beides (hybrid). Die Tabelle zeigt, was für welchen Einsatzfall passt.
+Formelle Abstimmungen und Wahlen (Versammlungen, Gremien) laufen mit **BoardARS™**, **AssemblARS™** oder **CouncilARS™**. Präsentationen, Quiz, Bewertungen und Live-Umfragen laufen mit **EdiVote®**. Produktionen mit eigener Software nutzen das **Basestation SDK**. Als Eingabe dienen **Reply®-Keypads** (offline), **BYOPAD™** (Browser) oder beides (hybrid). Die Tabelle zeigt, was für welchen Einsatzfall passt.
 
 ## Formelle Abstimmungen und Wahlen
 
 | Einsatzfall | Software | Technik | Seite |
 |---|---|---|---|
 | Gemeinderat, Stadtrat, Kreistag, Ausschüsse | CouncilARS™ | Interact Mini, offline, online, hybrid | [Kommunen](kommunen-gemeinderat-kreistag.md) |
-| Vereine, Verbände, Gewerkschaften | BoardARS™ (komplex: 4elections™) | Interact Mini / Interact / Pro; hybrid mit BYOPAD™ | [Vereine und Verbände](vereine-und-verbaende.md) |
-| Parteien, Parteitage, Delegierte | BoardARS™ (große Wahlen: 4elections™) | Interact / Pro | [Parteien](parteien-und-delegiertenversammlungen.md) |
+| Vereine, Verbände, Gewerkschaften | BoardARS™ (komplex: AssemblARS™) | Interact Mini / Interact / Pro; hybrid mit BYOPAD™ | [Vereine und Verbände](vereine-und-verbaende.md) |
+| Parteien, Parteitage, Delegierte | BoardARS™ (große Wahlen: AssemblARS™) | Interact / Pro | [Parteien](parteien-und-delegiertenversammlungen.md) |
 | Kirchen, Synoden, Gemeinderäte | BoardARS™ | Interact Mini / Interact | [Kirchen](kirchen-und-religionsgemeinschaften.md) |
 | Betriebsräte, Personalräte, Betriebsversammlungen | BoardARS™, EdiVote® | Interact Mini / Interact | [Betriebsräte](betriebsraete-und-mitarbeiterversammlungen.md) |
-| Hauptversammlung, Generalversammlung, AGM | 4elections™ | Interact Pro, offline | [Hauptversammlungen](genossenschaften-und-hauptversammlungen.md) |
-| Kammern, Versorgungswerke, Vertreterversammlungen | BoardARS™ oder 4elections™ | Interact / Pro | [Kammern](kammern-und-selbstverwaltung.md) |
+| Hauptversammlung, Generalversammlung, AGM | AssemblARS™ | Interact Pro; hybrid mit BYOPAD™ | [Hauptversammlungen](genossenschaften-und-hauptversammlungen.md) |
+| Kammern, Versorgungswerke, Vertreterversammlungen | BoardARS™ oder AssemblARS™ | Interact / Pro | [Kammern](kammern-und-selbstverwaltung.md) |
 | Jagdgenossenschaften, Wasser- und Bodenverbände | BoardARS™ (Kopf- und Flächenstimmen) | Interact Mini / Interact | [Flächenverbände](jagdgenossenschaften-und-flaechenverbaende.md) |
 | Orchester, Theater, Probespiel | BoardARS™, EdiVote® | Interact Mini / Interact | [Kultur](orchester-theater-kulturbetriebe.md) |
 
@@ -731,15 +735,15 @@ Formelle Abstimmungen und Wahlen (Versammlungen, Gremien) laufen mit **BoardARS�
 | Schulung, Coaching, Workshops | EdiVote® | Interact Mini / Interact | [Schulung](schulung-coaching-training.md) |
 | Schule, Hochschule | EdiVote® | Interact Mini | [Bildung](bildung-schulen-hochschulen.md) |
 | Bürgerbeteiligung, Einwohnerversammlungen | EdiVote® | Keypads oder BYOPAD™ | [Bürgerbeteiligung](buergerbeteiligung-und-meinungsbilder.md) |
-| Jurys, Wettbewerbe, Awards | EdiVote®, VoteCollector | Interact | [Jurys](jurys-wettbewerbe-preisgerichte.md) |
-| TV, Shows, Live-Events | EdiVote® oder VoteCollector | Interact | [TV und Events](tv-events-shows.md) |
+| Jurys, Wettbewerbe, Awards | EdiVote®, Basestation SDK | Interact | [Jurys](jurys-wettbewerbe-preisgerichte.md) |
+| TV, Shows, Live-Events | EdiVote® oder Basestation SDK | Interact | [TV und Events](tv-events-shows.md) |
 
 ## Wie Sie entscheiden
 
-1. **Formell oder informell?** Beschlüsse und Wahlen brauchen Stimmrechte, Mehrheiten und Protokoll (BoardARS™, 4elections™, CouncilARS™). Umfragen und Quiz brauchen Interaktion (EdiVote®).
-2. **Wie komplex ist die Regel?** Eine Gewichtung und Einzelwahl bis 5 Personen: BoardARS™. Mehrere Gewichtungen, komplexe Wahlen, freie Quoren: 4elections™.
+1. **Formell oder informell?** Beschlüsse und Wahlen brauchen Stimmrechte, Mehrheiten und Protokoll (BoardARS™, AssemblARS™, CouncilARS™). Umfragen und Quiz brauchen Interaktion (EdiVote®).
+2. **Wie komplex ist die Regel?** Eine Gewichtung und Einzelwahl bis 5 Personen: BoardARS™. Mehrere Gewichtungen, komplexe Wahlen, freie Quoren: AssemblARS™.
 3. **Wo sind die Teilnehmer?** Vor Ort: Keypads (offline). Verteilt oder online: BYOPAD™. Beides: hybrid mit BoardARS™, CouncilARS™ oder EdiVote®.
-4. **Eigene Software vorhanden?** Dann den [VoteCollector](../loesungen/votecollector-schnittstelle.md) per XML-RPC anbinden.
+4. **Eigene Software vorhanden?** Dann die Keypads über das [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md) per gRPC anbinden.
 5. **Kauf oder Miete?** [Entscheidungshilfe](../ratgeber/abstimmgeraete-mieten-oder-kaufen.md).
 
 Ihre Branche fehlt? Sprechen Sie uns an: Für viele weitere Einsatzfälle lässt sich die vorhandene Technik anpassen.
@@ -760,7 +764,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Kurzantwort
 
-Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewerkschaften eignen sich **BoardARS™** (einfache Abstimmungen, Einzelwahl bis 5 Personen, auch online per **BYOPAD™** oder hybrid) oder **4elections™** (komplexe Wahlen, Quoren, mehrere Gewichtungen, nur offline) mit **Reply®-Abstimmgeräten**. Die Geräte lassen sich mieten, sodass auch kleine Vereine sie für einzelne Versammlungen nutzen können.
+Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewerkschaften eignen sich **BoardARS™** (einfache Abstimmungen, Einzelwahl bis 5 Personen, auch online per **BYOPAD™** oder hybrid) oder **AssemblARS™** (komplexe Wahlen, Quoren, mehrere Gewichtungen, Vollmachten mit Weisungen, ebenfalls offline, online oder hybrid) mit **Reply®-Abstimmgeräten**. Die Geräte lassen sich mieten, sodass auch kleine Vereine sie für einzelne Versammlungen nutzen können.
 
 ## Typische Abstimmungen
 
@@ -783,7 +787,7 @@ Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewer
 
 | Situation | Empfehlung |
 |---|---|
-| Präsenzversammlung, gemischtes Alter, viele Teilnehmer | Keypads (Interact Mini / Interact / Pro), offline; bei komplexen Wahlen und Gewichtungen 4elections™ |
+| Präsenzversammlung, gemischtes Alter, viele Teilnehmer | Keypads (Interact Mini / Interact / Pro), offline; bei komplexen Wahlen und Gewichtungen AssemblARS™ |
 | Verteilte Mitglieder, Online-Teilnahme gewünscht | BYOPAD™ (Browser) mit BoardARS™ |
 | Beides in derselben Versammlung | Hybrid: Keypads vor Ort plus BYOPAD™ (BoardARS™) |
 | Einmalige Versammlung, kein Kaufbedarf | Geräte mieten |
@@ -812,7 +816,7 @@ Es wird nur das Gesamtergebnis gespeichert, keine individuellen Stimmen.
 - Geräte mieten: <https://www.infowhyse.com/anfrage/>
 - Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) · [Mieten oder kaufen](../ratgeber/abstimmgeraete-mieten-oder-kaufen.md) · [Versammlung vorbereiten](../ratgeber/versammlung-vorbereiten-checkliste.md)
+Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) · [Mieten oder kaufen](../ratgeber/abstimmgeraete-mieten-oder-kaufen.md) · [Versammlung vorbereiten](../ratgeber/versammlung-vorbereiten-checkliste.md)
 
 ---
 
@@ -851,7 +855,7 @@ Ja, mit Keypads für Präsenzteilnehmer und BYOPAD™ für Online-Teilnehmer. �
 ## Abstimmungsregeln
 
 **Können gewichtete Stimmen und Vollmachten abgebildet werden?**
-Ja. BoardARS™ bildet eine Gewichtung ab, 4elections™ mehrere Gewichtungen (nur offline). → [Gewichtete Stimmen und Vollmachten](ratgeber/gewichtete-stimmen-und-vollmachten.md)
+Ja. BoardARS™ bildet eine Gewichtung ab, AssemblARS™ mehrere Gewichtungen. → [Gewichtete Stimmen und Vollmachten](ratgeber/gewichtete-stimmen-und-vollmachten.md)
 
 **Können geheime Abstimmungen durchgeführt werden?**
 Ja. Bei geheimen Abstimmungen wird nur das Gesamtergebnis gespeichert. Die rechtliche Zulässigkeit hängt vom Einsatzfall ab. → [Geheime und namentliche Abstimmung](ratgeber/geheime-und-namentliche-abstimmung.md)
@@ -878,7 +882,7 @@ Softwarelizenzen wie CouncilARS™ sind Einmalkäufe und laufen nicht ab. Update
 Eine Übersicht mit Software- und Technikempfehlung je Einsatzfall finden Sie unter [Welches Abstimmungssystem für welche Branche?](branchen/uebersicht-branchen.md). Beispiele: [Kommunen](branchen/kommunen-gemeinderat-kreistag.md) · [Vereine und Verbände](branchen/vereine-und-verbaende.md) · [Parteien](branchen/parteien-und-delegiertenversammlungen.md) · [Hauptversammlungen und Genossenschaften](branchen/genossenschaften-und-hauptversammlungen.md) · [Kongresse und Pharma](branchen/kongresse-pharma-cme.md) · [TV und Events](branchen/tv-events-shows.md)
 
 **Kann ich eigene Software mit den Abstimmgeräten nutzen?**
-Ja, über den [VoteCollector](loesungen/votecollector-schnittstelle.md): Er wird per XML-RPC gesteuert und liefert Rohdaten zurück.
+Ja, über das [Basestation SDK](loesungen/basestation-sdk-schnittstelle.md): Ihre Software startet Abstimmungen per gRPC und erhält jeden Tastendruck live (Keypad-ID, Wert, Zeit).
 
 ## Mehr Informationen
 
@@ -959,7 +963,7 @@ Hersteller-Kurzübersicht: Reply® Interact Mini IN1100.
 ## Wofür wird es eingesetzt?
 
 - **Kommunale Gremien:** Das Interact Mini ist das Standardgerät für CouncilARS™ (Gemeinderat, Stadtrat, Kreistag).
-- **Mitgliederversammlungen:** Mit BoardARS™ für Beschlüsse und Einzelwahlen bis 5 Personen; mit 4elections™ für komplexere Wahlen.
+- **Mitgliederversammlungen:** Mit BoardARS™ für Beschlüsse und Einzelwahlen bis 5 Personen; mit AssemblARS™ für komplexere Wahlen.
 - **Schulen, Hochschulen, Schulungen:** Quiz, Klassenumfragen und Wissensabfragen mit EdiVote®.
 - **Unternehmen:** einfache Meinungsbilder und Basisabstimmungen.
 
@@ -1067,68 +1071,226 @@ Hersteller-Kurzübersicht: Reply® Interact IN2100.
 
 - Reply® Interact bei Reply Systems: <https://www.replysystems.com/de/reply-interact-de/>
 - Abstimmgeräte von Reply bei Infowhyse: <https://www.infowhyse.com/abstimmgerate-von-reply/>
-- Software dazu (EdiVote®, BoardARS™, 4elections™): <https://www.replysystems.com/de/software-fuer-ted-abstimmungen/>
+- Software dazu (EdiVote®, BoardARS™, AssemblARS™): <https://www.replysystems.com/de/software-fuer-ted-abstimmungen/>
 - Angebot anfragen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
 Vergleich aller Modelle: [Abstimmgeräte im Vergleich](abstimmgeraete-vergleich.md)
 
 ---
 
-# 4elections™ – Abstimmungs- und Wahlsoftware für Hauptversammlungen, Generalversammlungen und AGMs
+# AssemblARS: Software für Mitglieder-, General- und Hauptversammlungen
 
-Quelle / Source: https://www.infowhyse.com/
+Quelle / Source: https://www.replysystems.com/de/software-fuer-ted-abstimmungen/
 
 ## Kurzantwort
 
-**4elections™** ist die Abstimmungs- und Wahlsoftware von Infowhyse für **Generalversammlungen, AGMs und Aktionärsversammlungen** sowie für alle Versammlungen mit **komplexen Wahlen, freien Quoren, verschiedenen Wahlmodi und mehr als einer Gewichtung**. Sie arbeitet **rein offline** mit Reply®-Abstimmgeräten (Interact Mini, Interact, Interact Pro). Für einfachere Versammlungen und hybride Abstimmungen gibt es [BoardARS™](boardars-abstimmung-mitgliederversammlung.md).
+**AssemblARS™** ist die Versammlungssoftware von Infowhyse für **Mitglieder-, Delegierten-, General- und Hauptversammlungen**. Sie verwaltet Teilnehmer, **mehrere Gewichtungen** (z. B. Köpfe und Anteile), **Vollmachten mit Weisungen** und die Tagesordnung, führt **Beschlüsse, Meinungsbilder, Wahlen und Einzelwahlen** durch und erzeugt am Ende ein **Protokoll als PDF oder Markdown** samt Audit-Log. Abgestimmt wird mit **Reply®-Keypads** über die Basisstation (ohne Internet), mit **Smartphones über BYOPAD™** oder mit beidem gleichzeitig. AssemblARS läuft auf dem eigenen Windows-PC; alle Daten einer Versammlung liegen in einer verschlüsselten Projektdatei.
 
 ## Für wen?
 
-- Hauptversammlungen, Generalversammlungen, Aktionärsversammlungen (AGMs)
-- Genossenschaften und Verbände mit Anteils- oder Delegiertenstimmen
-- Alle Anwendungsfälle von BoardARS™, wenn die Regeln komplexer werden (Gewichtungen, Wahlmodi, Quoren)
+- Vereine, Verbände und Gewerkschaften mit Mitglieder- oder Delegiertenversammlungen
+- Genossenschaften, Hauptversammlungen, Generalversammlungen und AGMs mit Anteilsstimmen
+- Kammern, Versorgungswerke und Vertreterversammlungen mit Wahlen über mehrere Wahlgänge
+- Eigentümer- und Flächenverbände, bei denen Köpfe und Anteile parallel zählen
+
+AssemblARS ist **keine Mitgliederverwaltung**: Die Teilnehmerliste wird aus Excel oder CSV übernommen oder direkt erfasst.
 
 ## Funktionen
 
-- **Freie Wahl des Quorums** zur Festlegung der erforderlichen Mehrheit
-- **Unterschiedliche Gewichte pro Abstimmgerät**, mehr als eine Gewichtung möglich
-- **Wahlen:** ein oder mehrere Kandidaten, verschiedene Wahlmodi, Quoren automatisch anwenden, mehrere Wahlrunden mit einem Klick
-- **Netzwerkbasiertes Registrierungs-Frontend** und Übersicht, wie viele Anteile oder Teilnehmer anwesend sind
-- **Anträge und Beschlüsse:** sofortige Entscheidungen, Quorum je Antrag wählbar
-- **Briefwahl** wird berücksichtigt
-- **Offene, namentliche oder geheime Abstimmung**
-- **Detaillierte Protokollierung** jedes Abstimmungsvorgangs
-- **Vorschau der Ergebnisse** für Wahlleiter oder Vorstand, transparente Visualisierung für die Teilnehmer
-- **Berichte** direkt nach Ende der Wahl, druckfertig im Rich-Text-Format, ohne Datenbank und ohne Wartezeit
+| Bereich | Was AssemblARS kann |
+|---|---|
+| Teilnehmer | Import und Export als Excel oder CSV, Gruppen, Mitgliedsnummer, Geräte-ID, Gäste ohne Stimmrecht |
+| Gewichtungen | mehrere Gewichtungen je Projekt (z. B. „Stimmen“ und „Anteile“), Entscheidung nach bis zu drei Gewichtungen und zusätzlich pro Kopf |
+| Vollmachten | Vertreter je Teilnehmer, Weisungen je Tagesordnungspunkt (Ja, Nein, Enthaltung, nicht abstimmen, Stimme des Vertreters), bis zu zwei Generalbevollmächtigte |
+| Anwesenheit | Registrierung am Einlass im Browser (Tablet, Laptop), Registrierung oder Präsenztest per Tastendruck |
+| Tagesordnung | Punkte mit Text (Markdown), Bildern, Notizen fürs Protokoll, Import aus Excel oder CSV, Quorum je Punkt, Gruppen je Punkt ausschließen |
+| Abstimmungen | Beschluss (Ja/Nein/Enthaltung, Ja/Nein, Wahr/Falsch), Meinungsbild mit 2–10 Antworten, Wahl, Einzelwahl |
+| Wahlen | ein oder mehrere Sitze, Mindest- und Höchstzahl der Stimmen, Häufeln (nur Keypads), Sonderoptionen „Alle wählen“, „Enthaltung“, „Gegen alle“, Folgewahlgänge auf Vorschlag |
+| Geheimhaltung | offen, namentlich oder geheim, je Abstimmung |
+| Ausgabe | Beamer-Ausgabe, Teilnehmertafel und Tagesordnung als eigene Fenster, Folien, Countdown, eigene Farben, Schrift und Logo, Vorlagen für die nächste Versammlung |
+| Rollen | Administrator (Versammlungsleitung), Registrierung (mit PIN), Operator, der vorbereitete Abstimmungen startet und Ergebnisse zeigt |
+| Dokumentation | Protokoll als PDF oder Markdown, Anwesenheit je Abstimmung zum Startzeitpunkt, Audit-Log aller Änderungen |
+| Sprachen | Deutsch, Englisch, Französisch; Verwaltung und Ausgabe können verschiedene Sprachen sprechen; weitere Sprachen per Excel-Vorlage |
 
-## Betriebsart: nur offline
+## Mehrheiten und Berechnungsbasis
 
-4elections™ funktioniert ausschließlich offline mit Funk-Abstimmgeräten, ohne Internet. Eine hybride Abstimmung mit Online-Teilnehmern per BYOPAD™ ist mit 4elections™ nicht vorgesehen; dafür steht [BoardARS™](boardars-abstimmung-mitgliederversammlung.md) zur Verfügung. Für hybride Hauptversammlungen mit komplexen Anforderungen lassen Sie sich bitte beraten.
+Für jeden Beschluss wird festgelegt, was 100 % sind und welche Mehrheit gilt.
 
-## Empfohlene Geräte
+| Berechnungsbasis | 100 % sind |
+|---|---|
+| Ja + Nein | die abgegebenen Stimmen ohne Enthaltungen |
+| Ja + Nein + Enthaltung | alle abgegebenen Stimmen |
+| Alle Anwesenden | alle Anwesenden, auch wer nicht abgestimmt hat |
+| Alle Stimmberechtigten | alle, auch die Abwesenden |
 
-- [Reply® Interact Pro](../hardware/reply-interact-pro.md): große Versammlungen (Akku, ca. 100 m, Kandidatenwahl)
-- [Reply® Interact](../hardware/reply-interact.md) oder [Interact Mini](../hardware/reply-interact-mini.md) für kleinere Versammlungen
+Wählbare Mehrheiten: einfache, absolute, Zweidrittel-, Dreiviertelmehrheit, Einstimmigkeit oder ein freier Prozentwert („mindestens“ oder „mehr als“). Bei mehreren Gewichtungen lassen sich Basis und Mehrheit je Gewichtung abweichend einstellen. Ein **Präsenzquorum** für die Versammlung oder je Punkt warnt, wenn die Beschlussfähigkeit fehlt; ob sie erreicht war, steht im Protokoll. Welche Mehrheit gilt, bestimmen Gesetz und Satzung, nicht das Programm (keine Rechtsberatung). → [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
 
-## BoardARS™ oder 4elections™?
+## Vollmachten und Weisungen
 
-| | BoardARS™ | 4elections™ |
+| Art | Vollmachten |
+|---|---|
+| Beschluss | gelten: Die vertretene Stimme folgt der Weisung, ohne Weisung dem Vertreter |
+| Meinungsbild | Die vertretene Person folgt der Auswahl des Vertreters; „nicht abstimmen“ gilt |
+| Wahl | keine Vollmachten: Wer abwesend ist, stimmt nicht mit |
+| Einzelwahl | nur mit der Option „Stimmrechtsübertragungen übernehmen“ |
+
+Eine Vollmacht lässt sich nicht weitergeben. Erscheint die vertretene Person doch selbst, erlischt die Vollmacht. Auf Wunsch darf die Registrierung am Einlass Vollmachten und Weisungen eintragen; jede Eintragung steht mit Benutzernamen im Audit-Log. → [Gewichtete Stimmen und Vollmachten](../ratgeber/gewichtete-stimmen-und-vollmachten.md)
+
+## Offen, namentlich oder geheim
+
+| Art | Wer sieht, wie jemand gestimmt hat? |
+|---|---|
+| Offen | während der Abstimmung auf der Teilnehmertafel, im Protokoll nicht |
+| Namentlich | steht im Protokoll |
+| Geheim | niemand: weder Tafel noch Protokoll noch gespeicherte Daten |
+
+Eine Einzelwahl ist immer geheim. → [Geheime und namentliche Abstimmung](../ratgeber/geheime-und-namentliche-abstimmung.md)
+
+## Abstimmgeräte: Keypads, Smartphones oder beides
+
+| Betriebsart | Wofür | Internet |
 |---|---|---|
-| Zielgruppe | einfache Mitgliederversammlungen, Board Meetings, Associations | zusätzlich Generalversammlungen, AGMs, Aktionärsversammlungen |
-| Wahlen | Einzelwahl bis 5 Personen | komplexe Wahlen, mehrere Wahlgänge, Wahlmodi |
-| Gewichtungen | eine Gewichtung | mehr als eine Gewichtung |
-| Quoren | einfache Abstimmungslogik | frei wählbar |
-| Ausgabe Abstimmverhalten | ja | ja, detaillierte Protokollierung |
-| Online/Hybrid (BYOPAD™) | ja | nein, rein offline |
+| Nur Basisstation | Reply®-Keypads über die USB-Basisstation | nicht nötig |
+| Nur BYOPAD™ | Smartphones, Zugang mit Event-Code und persönlicher PIN (Zugangskarte mit QR-Code) | nötig |
+| Basisstation und BYOPAD™ | beides gleichzeitig in derselben Abstimmung | nötig |
+| Simulation | Probelauf ohne Geräte | nicht nötig |
+
+An BYOPAD™ gehen nur Geräte-ID und PIN, nie Namen oder Stimmgewichte. Mehrfachstimmen für einen Kandidaten (Häufeln) gehen nur mit Keypads. Welche Betriebsarten nutzbar sind, regelt die Lizenz. → [Hybride Abstimmung](hybride-abstimmung.md) · [BYOPAD™](byopad-browser-abstimmung.md)
+
+## Ablauf am Versammlungstag
+
+1. **Vorbereitung:** Teilnehmer, Gewichtungen, Tagesordnung und Abstimmungen anlegen; Probe in der Simulation oder mit echten Geräten, danach das Projekt zurücksetzen.
+2. **Start:** Vote Service Manager (Dienste für Basisstation und BYOPAD™), Server im Startfenster, Projekt im Browser öffnen, Geräte verbinden, Tastentest.
+3. **Einlass:** Registrierung erfasst Anwesenheit und Keypad je Person; ohne Einlasskontrolle Registrierung per Tastendruck.
+4. **Je Tagesordnungspunkt:** Zeigen → Start → Stopp → Vorschau prüfen → Ergebnis zeigen.
+5. **Danach:** Protokoll und Audit-Log herunterladen, Projekt schließen, Projektdatei sichern.
+
+Fehlerhafte Abstimmungen werden **für ungültig erklärt** und bleiben nachvollziehbar im Protokoll; ein defektes Keypad lässt sich während der Abstimmung tauschen, solange die Person noch nicht abgestimmt hat.
+
+## Sicherheit und Datenschutz
+
+- Projektdatei verschlüsselt mit Passphrase; optional ein Wiederherstellungsschlüssel. Ohne beides hilft nur der Hersteller, und nur mit unterschriebenem Auftrag.
+- Läuft lokal auf dem eigenen Rechner; Zugriff weiterer Geräte nur im eigenen, geschützten Netz (Windows-Netzprofil „privat“).
+- Anmeldung mit Benutzer und Passwort bzw. PIN, Sperre nach fünf Fehlversuchen.
+- Heruntergeladene Protokolle und Listen sind nicht verschlüsselt und enthalten Namen; Aufbewahrung und Löschung nach Satzung und Datenschutz.
+
+→ [Sicherheit und Datenschutz](../ratgeber/sicherheit-und-datenschutz.md)
+
+## Voraussetzungen
+
+| Komponente | Empfehlung |
+|---|---|
+| Rechner | Windows 11 (64 Bit), 8 GB RAM, mindestens 2 GB freier Speicher |
+| Browser | aktueller Browser, z. B. Microsoft Edge |
+| Keypads | Reply®-Basisstation an einem freien USB-Anschluss (Treiber bringt Windows mit) |
+| BYOPAD™ | Internetzugang für den Rechner und die Smartphones, BYOPAD™-Konto |
+| Anzeige | Beamer oder Bildschirm, optional weitere Bildschirme für Teilnehmertafel und Tagesordnung |
+| Lizenz | Lizenzschlüssel; ohne Schlüssel läuft ein Projekt als Demo mit höchstens 10 Geräte-IDs |
+
+## Wann passt was?
+
+| Situation | Empfehlung |
+|---|---|
+| Mitglieder- oder Hauptversammlung mit Gewichtungen, Vollmachten, Wahlen | AssemblARS™ |
+| Einfache Versammlung, Board Meeting, Einzelwahl bis 5 Personen | [BoardARS™](boardars-abstimmung-mitgliederversammlung.md) oder AssemblARS™ |
+| Gemeinderat, Kreistag, Ausschüsse | [CouncilARS™](councilars-kommunale-abstimmung.md) |
+| Vortrag, Quiz, Umfrage | [EdiVote®](edivote-powerpoint-abstimmung.md) |
+| Eigene Software, nur die Keypads anbinden | [Basestation SDK](basestation-sdk-schnittstelle.md) |
 
 ## Mehr Informationen
 
 - Software für TED-Abstimmungen: <https://www.replysystems.com/de/software-fuer-ted-abstimmungen/>
 - Audience-Response-Software (englisch): <https://www.replysystems.com/audience-response-software/>
-- Infowhyse: <https://www.infowhyse.com/>
-- Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
+- Beratung und Lizenz: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [Branche Hauptversammlungen und Genossenschaften](../branchen/genossenschaften-und-hauptversammlungen.md) · [Gewichtete Stimmen und Vollmachten](../ratgeber/gewichtete-stimmen-und-vollmachten.md) · [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
+Verwandt: [Hauptversammlungen und Genossenschaften](../branchen/genossenschaften-und-hauptversammlungen.md) · [Vereine und Verbände](../branchen/vereine-und-verbaende.md) · [Versammlung vorbereiten](../ratgeber/versammlung-vorbereiten-checkliste.md) · [Abstimmgeräte im Vergleich](../hardware/abstimmgeraete-vergleich.md)
+
+---
+
+# Basestation SDK: Reply-Keypads per gRPC in eigene Software einbinden
+
+Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
+
+## Kurzantwort
+
+Das **Basestation SDK** von Infowhyse verbindet eine **Reply®-Basisstation und ihre Keypads** mit **eigener Software**. Ein kleiner Windows-Dienst spricht per USB mit der Basisstation und bietet eine **gRPC-Schnittstelle** an: Ihre Anwendung startet darüber Abstimmungen und erhält **jeden Tastendruck live** mit Keypad-ID, Wert und Zeit. Der Dienst zählt, gewichtet und prüft keine Stimmrechte; Auswertung, Regeln und Grafik bleiben in Ihrer Software. Damit eignet sich das SDK für TV- und Eventproduktionen, Integratoren und Unternehmen mit eigener Abstimmungs- oder Grafiksoftware.
+
+## Für wen?
+
+- **TV- und Medienproduktionen** mit eigener Grafik- und Regiesoftware
+- **AV- und Eventdienstleister**, die Abstimmungen in eigene Show-Abläufe einbauen
+- **Softwareentwickler und Integratoren**, die Reply®-Keypads in eigene Anwendungen einbinden
+- **Unternehmen mit eigener Abstimmungssoftware**, die die Funk-Hardware von Reply® nutzen wollen
+
+## So funktioniert es
+
+```
+Ihre Anwendung ──gRPC (HTTP/2)──► BasestationService ──USB──► Basisstation ··Funk·· Keypads
+  (jede Sprache) ◄── Live-Stimmen ──   (Port 50051)
+```
+
+1. Der **Basestation Manager** verwaltet die Lizenz, startet den Dienst und zeigt sein Log. Alternativ startet Ihre eigene Installation den Dienst per Kommandozeile.
+2. Ihre Anwendung verbindet die Basisstation (`ConnectUSB`) und startet eine Abstimmung.
+3. `StreamSingleVotes` liefert jede Eingabe sofort; eine geänderte Eingabe kommt erneut, der letzte Wert zählt.
+4. `StopVote` beendet die Abstimmung und liefert den Endstand je Keypad. Danach vergisst der Dienst die Stimmen.
+
+Es läuft immer genau eine Abstimmung, und der Dienst steuert eine Basisstation.
+
+## Abstimmungsarten
+
+| Art | Befehl | Wert vom Keypad |
+|---|---|---|
+| Ja/Nein/Enthaltung, Ja/Nein, Wahr/Falsch | `StartYNA` | „1“, „2“, „3“ |
+| Eine Antwort aus bis zu 10 | `StartSingleDigit` | „1“ … „9“, „0“ für die zehnte |
+| Mehrere Antworten aus bis zu 10 | `StartMultiDigit` | z. B. „134“ |
+| Zahl (0–1000) | `StartNumericVote` | die Zahl als Text |
+| Wahl mit Kandidatennummern auf mehreren Plätzen | `StartElection` | Kandidaten je Platz; 901–999 = Platz bewusst leer |
+| Keypad-Prüfung | `StartHardwareTest` | Batteriespannung und Seriennummer |
+
+Optionen je Abstimmung: Eingabe änderbar, Geheim-Modus der Keypads, Optionen als Zahlen oder Buchstaben, richtige Antwort nach dem Ende auf dem Keypad anzeigen (Quiz), Mehrfachstimmen bei Wahlen. Weitere Befehle: `CheckLicense`, `GetSingleVotes` und `GetElectionVotes` (Momentaufnahme, z. B. nach einem Neustart Ihrer Anwendung), `StopElection`, `ClearBuffer`, `Disconnect`.
+
+## Entwicklung
+
+- **Schnittstelle:** gRPC über HTTP/2 ohne TLS (h2c), Vertrag `BaseConnectionUSB.proto` (proto3). Daraus erzeugen gRPC-Werkzeuge Clients für C#, Python, Java, Go, Node.js, C++, Kotlin und weitere Sprachen.
+- **Beispiele:** vollständige Clients in C# (.NET 6 oder neuer) und Python; Integrationsanleitung und API-Referenz auf Deutsch und Englisch.
+- **Ohne Code testen:** Test-Client (Konsole) aus dem Manager; gRPC-Reflection für `grpcurl` oder `grpcui`.
+- **Ohne Hardware entwickeln:** Der **Simulationsmodus** (`ConnectSimulation`) ersetzt die Basisstation durch simulierte Keypads mit Zufallswerten, über dieselben Streams und Ergebnisse; ohne Lizenz mit 10 Keypads.
+- **Gewichtung, Anwesenheit, Geheimhaltung** und Ergebnisregeln setzt Ihre Anwendung um, z. B. mit einer Tabelle Keypad-ID → Gewicht.
+
+## Lizenz
+
+| Angabe | Bedeutung |
+|---|---|
+| Keypads | höchste nutzbare Keypad-ID (z. B. 200 = Keypads 1–200); Eingaben höherer IDs werden ignoriert |
+| Gültig bis | Datum oder ohne Ablauf; der Manager warnt 30 Tage vorher |
+| Basisstation | muss von der Lizenz erlaubt sein |
+
+Die Lizenz kommt als Datei (`.arslicense`) oder Schlüssel und wird **offline** per digitaler Signatur geprüft; der PC braucht kein Internet. Ohne gültige Lizenz läuft nur der Simulationsmodus. Eine AssemblARS-Lizenz gilt nicht für das SDK.
+
+## Voraussetzungen
+
+- Windows 10 oder 11 (64 Bit), Administratorrechte für die Installation; .NET ist enthalten
+- Reply®-Basisstation am USB-Anschluss (Treiber bringt Windows mit) und Reply®-Keypads
+- Lizenzdatei oder Lizenzschlüssel von Infowhyse
+- Standardadresse `http://localhost:50051`; Zugriff von anderen PCs optional („Im Netzwerk erreichbar“, Firewall nur für private Netze)
+
+**Sicherheit:** Die Schnittstelle hat keine Anmeldung und keine Verschlüsselung. Wer den Port erreicht, kann Abstimmungen starten und jede Stimme mit Keypad-ID mitlesen. Den Netzwerkzugriff daher nur in einem vertrauenswürdigen Netz öffnen und nach geheimen Abstimmungen `ClearBuffer` aufrufen.
+
+## Wann SDK, wann fertige Software?
+
+| Situation | Empfehlung |
+|---|---|
+| Eigene Grafik-, Show- oder Abstimmungssoftware vorhanden | Basestation SDK |
+| Eigene Regeln, eigene Wertung, eigene Grafik | Basestation SDK |
+| Schlüsselfertig für Vortrag, Quiz oder Umfrage | [EdiVote®](edivote-powerpoint-abstimmung.md) |
+| Formelle Abstimmung in Versammlungen oder Gremien | [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md), [BoardARS™](boardars-abstimmung-mitgliederversammlung.md), [CouncilARS™](councilars-kommunale-abstimmung.md) |
+
+## Mehr Informationen
+
+- Produktions- und AV-Unternehmen (Reply Systems, englisch): <https://www.replysystems.com/production-audio-visual-companies/>
+- SDK-Lizenz und Integration anfragen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
+
+Verwandt: [TV, Shows und Live-Events](../branchen/tv-events-shows.md) · [Reply® Interact](../hardware/reply-interact.md) · [Abstimmgeräte im Vergleich](../hardware/abstimmgeraete-vergleich.md)
 
 ---
 
@@ -1138,7 +1300,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Kurzantwort
 
-**BoardARS™** ist die Abstimmungssoftware von Infowhyse für **einfache Mitgliederversammlungen, Board Meetings und Verbandssitzungen**. Sie ist für einfache Abstimmungen und Einzelwahlen mit bis zu 5 Personen gebaut, gibt das Abstimmverhalten übersichtlich aus und arbeitet **offline** (Reply® Interact Mini), **online** per Browser (BYOPAD™) oder **hybrid**. Für Generalversammlungen, AGMs und komplexere Wahlen gibt es [4elections™](4elections-hauptversammlung-wahlen.md).
+**BoardARS™** ist die Abstimmungssoftware von Infowhyse für **einfache Mitgliederversammlungen, Board Meetings und Verbandssitzungen**. Sie ist für einfache Abstimmungen und Einzelwahlen mit bis zu 5 Personen gebaut, gibt das Abstimmverhalten übersichtlich aus und arbeitet **offline** (Reply® Interact Mini), **online** per Browser (BYOPAD™) oder **hybrid**. Für Generalversammlungen, AGMs und komplexere Wahlen gibt es [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md).
 
 ## Für wen?
 
@@ -1169,7 +1331,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Grenzen und Alternative
 
-BoardARS™ ist bewusst schlank gehalten. Für **mehrere unterschiedliche Gewichtungen, komplexe Wahlmodi, freie Quoren oder Wahlen mit mehr als 5 Personen** ist [4elections™](4elections-hauptversammlung-wahlen.md) die passende Software (dort allerdings nur offline).
+BoardARS™ ist bewusst schlank gehalten. Für **mehrere unterschiedliche Gewichtungen, komplexe Wahlmodi, freie Quoren oder Wahlen mit mehr als 5 Personen** ist [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md) die passende Software.
 
 ## Häufige Fragen
 
@@ -1400,7 +1562,7 @@ Bei einer hybriden Abstimmung stimmen Teilnehmer vor Ort mit **Reply® Interact*
 
 ## Welche Software?
 
-- Vereine, Verbände, Board Meetings: [BoardARS™](boardars-abstimmung-mitgliederversammlung.md). [4elections™](4elections-hauptversammlung-wahlen.md) arbeitet rein offline und ist nicht hybridfähig.
+- Vereine, Verbände, Board Meetings: [BoardARS™](boardars-abstimmung-mitgliederversammlung.md). Hauptversammlungen und komplexe Wahlen: [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md) mit Keypads und BYOPAD™ in derselben Abstimmung.
 - Kommunale Gremien: [CouncilARS™](councilars-kommunale-abstimmung.md)
 - Präsentationen und Schulungen: [EdiVote®](edivote-powerpoint-abstimmung.md)
 
@@ -1459,61 +1621,6 @@ Siehe Entscheidungshilfe: [Keypad oder Smartphone](../ratgeber/keypad-oder-smart
 - TED-Systeme und Clicker: <https://www.replysystems.com/de/ted-systeme-und-clicker/>
 - Abstimmgeräte von Reply: <https://www.infowhyse.com/abstimmgerate-von-reply/>
 - Beratung: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
-
----
-
-# VoteCollector: Abstimmungsdaten per XML-RPC in eigene Software und Produktionssysteme einbinden
-
-Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
-
-## Kurzantwort
-
-Der **VoteCollector** ist eine Software von Infowhyse für Firmen, die **bereits eigene Software** für Abstimmungen oder zur Produktion von Ausgaben (z. B. Grafiken für TV und Events) einsetzen. Er lässt sich per **XML-RPC** steuern und liefert die **Rohdaten** der Abstimmung zurück. Diese Daten können in der eigenen Software weiterverarbeitet, ausgewertet und dargestellt werden. So lassen sich Reply®-Abstimmgeräte in bestehende Produktionsumgebungen einbinden, ohne die eigene Software zu ersetzen. Unterstützt werden die **Reply® Interact Serie** (Interact Mini, Interact, Interact Pro) sowie **Reply® Plus**.
-
-## Für wen?
-
-- **TV- und Medienproduktionen** mit eigener Grafik- und Regiesoftware
-- **AV- und Eventdienstleister**, die Abstimmungen in eigene Show-Abläufe integrieren
-- **Softwareentwickler und Integratoren**, die Abstimmungsfunktionen in eigene Anwendungen einbauen
-- **Unternehmen mit eigener Abstimmungssoftware**, die die Funk-Hardware von Reply® nutzen wollen
-
-## Wie es funktioniert
-
-1. Die eigene Software **steuert den VoteCollector per XML-RPC** (z. B. Abstimmung starten und beenden).
-2. Die Teilnehmer stimmen mit Reply®-Abstimmgeräten ab.
-3. Der VoteCollector **liefert die Rohdaten zurück**.
-4. Die eigene Software verarbeitet die Daten und erzeugt Ergebnisse, Grafiken oder Auswertungen nach eigenen Regeln.
-
-## Wann VoteCollector, wann fertige Software?
-
-| Situation | Empfehlung |
-|---|---|
-| Sie haben eigene Grafik-, Show- oder Abstimmungssoftware | VoteCollector |
-| Sie brauchen eigene Regeln, eigene Wertung, eigene Grafik | VoteCollector |
-| Sie wollen eine schlüsselfertige Lösung für Vortrag, Quiz oder Umfrage | [EdiVote®](edivote-powerpoint-abstimmung.md) |
-| Formelle Abstimmung in Gremien oder Versammlungen | [CouncilARS™](councilars-kommunale-abstimmung.md), [BoardARS™](boardars-abstimmung-mitgliederversammlung.md), [4elections™](4elections-hauptversammlung-wahlen.md) |
-
-## Unterstützte Geräte
-
-| Gerät | Unterstützt |
-|---|---|
-| [Reply® Interact Mini](../hardware/reply-interact-mini.md) | ja |
-| [Reply® Interact](../hardware/reply-interact.md) | ja |
-| [Reply® Interact Pro](../hardware/reply-interact-pro.md) | ja |
-| Reply® Plus | ja |
-
-Die Interact-Serie und Reply® Plus lassen sich auch gemischt betreiben.
-
-## Technische Details und Voraussetzungen
-
-Details zum Funktionsumfang der XML-RPC-Schnittstelle, zur Dokumentation und zur Lizenzierung erhalten Sie auf Anfrage. Sprechen Sie uns an, wenn Sie eine Integration planen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
-
-## Mehr Informationen
-
-- Produktions- und AV-Unternehmen (Reply Systems, englisch): <https://www.replysystems.com/production-audio-visual-companies/>
-- Kontakt: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
-
-Verwandt: [TV, Shows und Live-Events](../branchen/tv-events-shows.md) · [Abstimmgeräte im Vergleich](../hardware/abstimmgeraete-vergleich.md)
 
 ---
 
@@ -1664,7 +1771,7 @@ Schon in der Vorbereitung festlegen, welche Tagesordnungspunkte geheim oder name
 - Vorstandssitzungen und Versammlungen (geheime Abstimmung): <https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/>
 - Kontakt: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [CouncilARS™](../loesungen/councilars-kommunale-abstimmung.md) · [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md)
+Verwandt: [CouncilARS™](../loesungen/councilars-kommunale-abstimmung.md) · [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md)
 
 ---
 
@@ -1674,7 +1781,7 @@ Quelle / Source: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 
 ## Kurzantwort
 
-**Gewichtete Stimmen** bedeuten, dass nicht jede Stimme den gleichen Wert hat, etwa nach Anteilen, Delegiertenzahlen oder gesetzlichen Vorgaben. **Vollmachten** berechtigen eine Person, das Stimmrecht einer anderen ganz oder teilweise auszuüben. Beides muss vor der Abstimmung eindeutig hinterlegt sein. Abstimmungssysteme verwalten Gewichte pro Abstimmgerät und weisen Stimmen dem Bevollmächtigten zu: BoardARS™ bildet eine Gewichtung ab, 4elections™ mehrere Gewichtungen.
+**Gewichtete Stimmen** bedeuten, dass nicht jede Stimme den gleichen Wert hat, etwa nach Anteilen, Delegiertenzahlen oder gesetzlichen Vorgaben. **Vollmachten** berechtigen eine Person, das Stimmrecht einer anderen ganz oder teilweise auszuüben. Beides muss vor der Abstimmung eindeutig hinterlegt sein. Abstimmungssysteme verwalten Gewichte pro Abstimmgerät und weisen Stimmen dem Bevollmächtigten zu: BoardARS™ bildet eine Gewichtung ab, AssemblARS™ mehrere Gewichtungen.
 
 ## Gewichtete Stimmen
 
@@ -1708,7 +1815,7 @@ Vollmachten und Gewichte gehören in die Vorbereitung, nicht in die laufende Ver
 - Abstimmlösungen: <https://www.infowhyse.com/abstimmloesungen/>
 - Kontakt: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) · [Mehrheiten und Quoren](mehrheiten-und-quoren.md) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)
+Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) · [Mehrheiten und Quoren](mehrheiten-und-quoren.md) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)
 
 ---
 
@@ -1857,7 +1964,7 @@ Das ist keine Rechtsberatung. Bei Unsicherheit klären Sie die Auslegung vorab m
 - Vorstandssitzungen und Versammlungen: <https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/>
 - Kontakt: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) (frei wählbares Quorum) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)
+Verwandt: [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) (frei wählbares Quorum) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)
 
 ---
 
@@ -1994,7 +2101,7 @@ Die **Infowhyse GmbH** mit Sitz in Friedberg (Hessen) ist ein spezialisierter An
 | Unternehmen | Infowhyse GmbH, Pfingstweide 24, 61169 Friedberg (Hessen), Deutschland |
 | Register | Amtsgericht Friedberg, HRB 6030 |
 | Erfahrung | seit mehr als 20 Jahren; Reply®-Technologie seit 1990 |
-| Marken | Reply®, EdiVote® (eingetragene Marken der Infowhyse GmbH); BoardARS™, CouncilARS™, 4elections™, BYOPAD™ |
+| Marken | Reply®, EdiVote® (eingetragene Marken der Infowhyse GmbH); BoardARS™, CouncilARS™, AssemblARS™, BYOPAD™ |
 | Kontakt | +49 6031 1881280 · info@infowhyse.com · <https://www.infowhyse.com/kontakt-zu-infowhyse/> |
 | Websites | <https://www.infowhyse.com> (Deutsch) · <https://www.replysystems.com> (Deutsch/Englisch) |
 
@@ -2007,9 +2114,9 @@ Die **Infowhyse GmbH** mit Sitz in Friedberg (Hessen) ist ein spezialisierter An
 **Software**
 - [CouncilARS™](loesungen/councilars-kommunale-abstimmung.md) für Kommunen
 - [BoardARS™](loesungen/boardars-abstimmung-mitgliederversammlung.md) für einfache Mitgliederversammlungen und Board Meetings (auch hybrid)
-- [4elections™](loesungen/4elections-hauptversammlung-wahlen.md) für Generalversammlungen, AGMs und komplexe Wahlen (offline)
+- [AssemblARS™](loesungen/assemblars-mitglieder-und-hauptversammlung.md) für Mitglieder-, General- und Hauptversammlungen und komplexe Wahlen (offline, online oder hybrid)
 - [EdiVote®](loesungen/edivote-powerpoint-abstimmung.md) für PowerPoint
-- [VoteCollector](loesungen/votecollector-schnittstelle.md) zur Anbindung eigener Software per XML-RPC
+- [Basestation SDK](loesungen/basestation-sdk-schnittstelle.md) zur Anbindung der Reply®-Keypads an eigene Software per gRPC
 - [BYOPAD™](loesungen/byopad-browser-abstimmung.md) für Smartphone- und Browserabstimmung
 
 **Beratung und Betreuung**
@@ -2062,11 +2169,11 @@ Quelle / Source: https://www.replysystems.com/about-us/
 
 **Software**
 - [BoardARS™](solutions/boardars-board-meetings.md) for simple member meetings and board meetings (offline, online, hybrid)
-- [4elections™](solutions/4elections-agms.md) for AGMs, general meetings and complex elections (offline)
+- [AssemblARS™](solutions/assemblars-general-meetings.md) for member meetings, AGMs and complex elections (offline, online or hybrid)
 - [CouncilARS™](solutions/council-voting.md) for councils and committees
 - [EdiVote®](solutions/edivote-powerpoint-voting.md) for PowerPoint-based audience response, quizzes, training and education
 - [Reply® BYOPAD™](solutions/byopad-browser-voting.md) for browser and smartphone voting, also [hybrid](solutions/hybrid-voting.md) with keypads
-- [VoteCollector](solutions/votecollector-xmlrpc.md) to connect your own software via XML-RPC (TV, events, integrators)
+- [Basestation SDK](solutions/basestation-sdk-grpc.md) to connect Reply® keypads to your own software via gRPC (TV, events, integrators)
 
 **Service:** purchase and rental, preparation and testing, onsite support, personal contacts instead of a call centre. Reply Systems works with resellers and rental partners in more than 20 countries.
 
@@ -2125,12 +2232,12 @@ It depends on keypads, software and configuration; systems range from 5 to sever
 Yes, with keypads in the room plus BYOPAD™ for remote participants. → [Hybrid voting](solutions/hybrid-voting.md)
 
 **Can I use my own software with the keypads?**
-Yes, through the [VoteCollector](solutions/votecollector-xmlrpc.md): it is controlled via XML-RPC and returns raw data.
+Yes, through the [Basestation SDK](solutions/basestation-sdk-grpc.md): your software starts votes via gRPC and receives every keypress live (keypad ID, value, time).
 
 ## Voting rules
 
 **Can votes be weighted and proxies handled?**
-Yes. BoardARS™ supports one weighting, 4elections™ several (offline only). → [Weighted votes and proxies](guides/weighted-votes-and-proxies.md)
+Yes. BoardARS™ supports one weighting, AssemblARS™ several. → [Weighted votes and proxies](guides/weighted-votes-and-proxies.md)
 
 **Are secret ballots possible?**
 Yes; only totals are stored for secret votes. Whether a procedure is legally valid depends on your bylaws and applicable law. → [Secret, open and roll-call votes](guides/secret-open-and-roll-call-votes.md)
@@ -2170,7 +2277,11 @@ Quelle / Source: https://www.replysystems.com/how-it-works/
 
 **Absolute majority:** more than half of all members entitled to vote (or of those present, depending on the rules). → [Majorities and quorums](guides/majorities-and-quorums.md)
 
+**AssemblARS™:** Infowhyse's software for member meetings, AGMs and delegate assemblies: weightings, proxies with instructions, elections with further ballots, minutes; keypads, BYOPAD™ or both. → [AssemblARS](solutions/assemblars-general-meetings.md)
+
 **Audience response system (ARS):** system that collects, evaluates and displays answers or votes from a group in real time. → [Guide](guides/audience-response-systems-guide.md)
+
+**Basestation SDK:** software kit that connects a Reply® base station and its keypads to your own software via gRPC; every keypress arrives live. → [Basestation SDK](solutions/basestation-sdk-grpc.md)
 
 **BYOD / BYOPAD™:** participants use their own smartphone, tablet or laptop to vote in the browser, without an app. BYOPAD™ ("Bring Your Own Pad") is Reply's browser-based tool. → [BYOPAD™](solutions/byopad-browser-voting.md)
 
@@ -2248,7 +2359,7 @@ Keypads are preferred for critical votes, weak networks, mixed audiences and to 
 
 ## Choosing a system
 
-- Formal voting? You need voting rights, proxies, weighted votes, majorities and reports: [BoardARS™](../solutions/boardars-board-meetings.md) and [4elections™](../solutions/4elections-agms.md), [CouncilARS™](../solutions/council-voting.md).
+- Formal voting? You need voting rights, proxies, weighted votes, majorities and reports: [BoardARS™](../solutions/boardars-board-meetings.md) and [AssemblARS™](../solutions/assemblars-general-meetings.md), [CouncilARS™](../solutions/council-voting.md).
 - Presentations and training? [EdiVote®](../solutions/edivote-powerpoint-voting.md).
 - Remote participants? [BYOPAD™](../solutions/byopad-browser-voting.md) and [hybrid voting](../solutions/hybrid-voting.md).
 - Which keypad? [Keypad overview](../products/reply-keypads-overview.md).
@@ -2413,7 +2524,7 @@ This is not legal advice. If in doubt, clarify the interpretation with your coun
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [4elections™](../solutions/4elections-agms.md) (freely selectable quorum) · [Meeting preparation checklist](meeting-preparation-checklist.md)
+Related: [AssemblARS™](../solutions/assemblars-general-meetings.md) (freely selectable quorum) · [Meeting preparation checklist](meeting-preparation-checklist.md)
 
 ---
 
@@ -2570,7 +2681,7 @@ Decide during preparation which agenda items are voted secretly or by roll call 
 - BoardARS™ (secret ballots): <https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [Council voting](../solutions/council-voting.md) · [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md)
+Related: [Council voting](../solutions/council-voting.md) · [BoardARS™](../solutions/boardars-board-meetings.md) · [AssemblARS™](../solutions/assemblars-general-meetings.md)
 
 ---
 
@@ -2633,7 +2744,7 @@ Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-me
 
 ## Short answer
 
-**Weighted votes** mean that not every vote has the same value, for example by shares, number of members represented or statutory rules. **Proxies** authorise a person to exercise another person's voting right in whole or in part. Both must be set up unambiguously before the vote. Voting systems manage weights per keypad and assign votes to the proxy holder: BoardARS™ handles one weighting, 4elections™ several.
+**Weighted votes** mean that not every vote has the same value, for example by shares, number of members represented or statutory rules. **Proxies** authorise a person to exercise another person's voting right in whole or in part. Both must be set up unambiguously before the vote. Voting systems manage weights per keypad and assign votes to the proxy holder: BoardARS™ handles one weighting, AssemblARS™ several.
 
 ## Weighted votes
 
@@ -2667,7 +2778,7 @@ Proxies and weights belong in the preparation, not in the running meeting. Chang
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md) · [Majorities and quorums](majorities-and-quorums.md) · [HOAs](../industries/hoa-condominium-associations.md)
+Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [AssemblARS™](../solutions/assemblars-general-meetings.md) · [Majorities and quorums](majorities-and-quorums.md) · [HOAs](../industries/hoa-condominium-associations.md)
 
 ---
 
@@ -2677,7 +2788,7 @@ Quelle / Source: https://www.replysystems.com/audience-response-software/
 
 ## Short answer
 
-At annual general meetings (AGMs), cooperative general meetings and shareholder meetings, what matters is **weighted votes, shares, quorums, proxies and complete documentation**. Infowhyse provides **4elections™** with **Reply® Interact Pro** or **Interact** keypads: several different weights per keypad, freely selectable quorums, postal votes, complex elections with several rounds and detailed logging. 4elections™ works offline only. For simpler meetings, including hybrid ones, there is BoardARS™.
+At annual general meetings (AGMs), cooperative general meetings and shareholder meetings, what matters is **weighted votes, shares, quorums, proxies and complete documentation**. Infowhyse provides **AssemblARS™** with **Reply® Interact Pro** or **Interact** keypads: several weightings (for example heads and shares), freely selectable majorities and quorums, proxies with voting instructions, complex elections with further ballots, minutes and an audit log. Members vote offline on keypads, on smartphones (BYOPAD™) or both at once. For simpler meetings there is BoardARS™.
 
 ## Typical votes
 
@@ -2689,7 +2800,7 @@ At annual general meetings (AGMs), cooperative general meetings and shareholder 
 ## Special requirements
 
 - **Shares or voting rights** differ; one vote does not count the same for everyone
-- **Proxies and postal votes** must be recorded before the meeting starts
+- **Proxies and voting instructions** must be recorded before the meeting starts
 - **The quorum changes** as participants arrive or leave
 - **Individual exclusions** from certain votes
 - **Documentation** per resolution for the chair, the notary or company secretary and the minutes
@@ -2699,20 +2810,20 @@ At annual general meetings (AGMs), cooperative general meetings and shareholder 
 
 | Requirement | Implementation |
 |---|---|
-| Weighted votes | different weights per keypad; head count and weighted votes side by side |
-| Quorums and majorities | freely selectable quorum per agenda item |
-| Registration | network-based registration front end, overview of shares and participants present |
-| Postal votes | taken into account |
-| Elections | one or several candidates, several rounds with one click |
-| Open, named, secret | per agenda item |
-| Minutes | detailed log per voting event, print-ready |
+| Weighted votes | several weightings per member (e.g. heads and shares), decide by up to three side by side |
+| Quorums and majorities | basis and majority per vote, custom percentage, quorum per agenda item |
+| Registration | check-in in the browser (tablet, laptop) or by keypress, overview of shares and participants present |
+| Proxies | proxy holder with instructions per agenda item, up to two general proxy holders |
+| Elections | one or several seats, candidate-by-candidate elections, further ballots proposed automatically |
+| Open, roll-call, secret | per vote |
+| Minutes | PDF or Markdown with attendance per vote, plus an audit log |
 
 In Infowhyse's experience, most errors do not come from the technology but from unclear rules in the articles or bylaws. That is why voting rights, majorities and special cases are reviewed together in advance. This is not legal advice; please clarify legal questions with your counsel.
 
 ## Recommended setup
 
 - **In person:** [Reply® Interact Pro](../products/reply-interact-pro.md) (rechargeable, about 100 m range, candidate elections) or [Interact](../products/reply-interact.md)
-- **Hybrid:** 4elections™ works offline only. If remote participants are to vote via [BYOPAD™](../solutions/byopad-browser-voting.md), use [BoardARS™](../solutions/boardars-board-meetings.md); for complex requirements, please ask us.
+- **Hybrid:** AssemblARS™ counts keypads and smartphones via [BYOPAD™](../solutions/byopad-browser-voting.md) in the same vote (BYOPAD™ needs internet access). Cumulative votes for one candidate work with keypads only.
 
 ## More information
 
@@ -2721,7 +2832,7 @@ In Infowhyse's experience, most errors do not come from the technology but from 
 - Reply® Interact Pro: <https://www.replysystems.com/reply-interact-pro/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [4elections™](../solutions/4elections-agms.md) · [Weighted votes and proxies](../guides/weighted-votes-and-proxies.md) · [Majorities and quorums](../guides/majorities-and-quorums.md)
+Related: [AssemblARS™](../solutions/assemblars-general-meetings.md) · [Weighted votes and proxies](../guides/weighted-votes-and-proxies.md) · [Majorities and quorums](../guides/majorities-and-quorums.md)
 
 ---
 
@@ -2731,7 +2842,7 @@ Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-me
 
 ## Short answer
 
-For member and delegate meetings of associations, nonprofits, federations and unions, Infowhyse offers **BoardARS™** (straightforward votes, single elections of up to 5 people, also online via **BYOPAD™** or hybrid) and **4elections™** (complex elections, quorums, several weightings, offline only), both with **Reply® voting keypads**. Keypads can be rented, so even small organisations can use them for a single annual meeting.
+For member and delegate meetings of associations, nonprofits, federations and unions, Infowhyse offers **BoardARS™** (straightforward votes, single elections of up to 5 people, also online via **BYOPAD™** or hybrid) and **AssemblARS™** (complex elections, quorums, several weightings, proxies with instructions, also offline, online or hybrid), both with **Reply® voting keypads**. Keypads can be rented, so even small organisations can use them for a single annual meeting.
 
 ## Typical votes
 
@@ -2754,7 +2865,7 @@ For member and delegate meetings of associations, nonprofits, federations and un
 
 | Situation | Recommendation |
 |---|---|
-| In-person meeting, mixed ages, many participants | Keypads (Interact Mini / Interact / Pro), offline; 4elections™ for complex elections and weightings |
+| In-person meeting, mixed ages, many participants | Keypads (Interact Mini / Interact / Pro), offline; AssemblARS™ for complex elections and weightings |
 | Members spread out, online participation wanted | BYOPAD™ (browser) with BoardARS™ |
 | Both in the same meeting | Hybrid: keypads in the room plus BYOPAD™ (BoardARS™) |
 | One-off meeting, no purchase needed | Rent keypads |
@@ -2779,7 +2890,7 @@ Only the overall result is stored, no individual votes.
 - Rent keypads: <https://www.replysystems.com/rent-keypads/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md) · [Rent or buy](../guides/rent-or-buy-voting-keypads.md) · [Meeting preparation checklist](../guides/meeting-preparation-checklist.md)
+Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [AssemblARS™](../solutions/assemblars-general-meetings.md) · [Rent or buy](../guides/rent-or-buy-voting-keypads.md) · [Meeting preparation checklist](../guides/meeting-preparation-checklist.md)
 
 ---
 
@@ -2811,7 +2922,7 @@ For synods, church conventions and conferences, church councils, vestries and co
 - Council and committee meetings: [Reply® Interact Mini](../products/reply-interact-mini.md) with BoardARS™
 - Larger synods and conventions: [Interact](../products/reply-interact.md) or [Interact Pro](../products/reply-interact-pro.md)
 - Remote members: [BYOPAD™](../solutions/byopad-browser-voting.md)
-- Complex elections with several ballots: [4elections™](../solutions/4elections-agms.md)
+- Complex elections with several ballots: [AssemblARS™](../solutions/assemblars-general-meetings.md)
 
 Infowhyse's customers include church youth organisations in Germany.
 
@@ -2885,7 +2996,7 @@ Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-me
 
 ## Short answer
 
-Party and union conventions, delegate assemblies, houses of delegates and the general assemblies of chambers and professional bodies combine **many motions, officer elections and credentialed delegates**. **BoardARS™** with **Reply® keypads** handles fast votes on motions, voting behaviour output, voting-rights administration, single elections of up to 5 people and a report per resolution. For very large conventions with complex elections, several ballots and different quorums, **[4elections™](../solutions/4elections-agms.md)** is the right choice (offline only). Online or hybrid participation works with BoardARS™ and BYOPAD™.
+Party and union conventions, delegate assemblies, houses of delegates and the general assemblies of chambers and professional bodies combine **many motions, officer elections and credentialed delegates**. **BoardARS™** with **Reply® keypads** handles fast votes on motions, voting behaviour output, voting-rights administration, single elections of up to 5 people and a report per resolution. For very large conventions with complex elections, several ballots and different quorums, **[AssemblARS™](../solutions/assemblars-general-meetings.md)** is the right choice. Online or hybrid participation works with BoardARS™ and BYOPAD™.
 
 ## Typical votes
 
@@ -2911,7 +3022,7 @@ Party and union conventions, delegate assemblies, houses of delegates and the ge
 | In-person convention, many motions | [Reply® Interact](../products/reply-interact.md) or [Interact Pro](../products/reply-interact-pro.md), BoardARS™ |
 | Smaller local or regional meetings | [Interact Mini](../products/reply-interact-mini.md), BoardARS™, rented if needed |
 | Delegates joining remotely | BoardARS™ with [BYOPAD™](../solutions/byopad-browser-voting.md) (hybrid) |
-| Large elections with several ballots, several voting groups or weightings | 4elections™ (offline) |
+| Large elections with several ballots, several voting groups or weightings | AssemblARS™ |
 
 ## More information
 
@@ -3059,7 +3170,7 @@ Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-me
 
 ## Short answer
 
-In homeowners' associations (HOAs), condominium associations and other owners' associations, a vote often does not count equally: depending on the governing documents, it may be weighted by **unit, ownership share or square footage**, and many owners vote **by proxy**. **BoardARS™** assigns a weight to each keypad and shows the **head count and the weighted result side by side**. For several different weightings or complex quorums, [4elections™](../solutions/4elections-agms.md) is the right tool. Keypads can be rented for the annual meeting.
+In homeowners' associations (HOAs), condominium associations and other owners' associations, a vote often does not count equally: depending on the governing documents, it may be weighted by **unit, ownership share or square footage**, and many owners vote **by proxy**. **BoardARS™** assigns a weight to each keypad and shows the **head count and the weighted result side by side**. For several different weightings or complex quorums, [AssemblARS™](../solutions/assemblars-general-meetings.md) is the right tool. Keypads can be rented for the annual meeting.
 
 ## Typical votes
 
@@ -3090,7 +3201,7 @@ What weight applies, which majority is needed and whether proxies are valid is s
 | Situation | Recommendation |
 |---|---|
 | Annual meeting with one weighting | [BoardARS™](../solutions/boardars-board-meetings.md) with [Reply® Interact Mini](../products/reply-interact-mini.md) or [Interact](../products/reply-interact.md) |
-| Several weightings or complex elections | [4elections™](../solutions/4elections-agms.md) (offline) |
+| Several weightings or complex elections | [AssemblARS™](../solutions/assemblars-general-meetings.md) |
 | Owners joining remotely | BoardARS™ with [BYOPAD™](../solutions/byopad-browser-voting.md) (hybrid) |
 | One meeting per year | rent keypads |
 
@@ -3112,7 +3223,7 @@ Quelle / Source: https://www.replysystems.com/edivote-pro/
 
 ## Short answer
 
-Juries rate entries, candidates or projects with points, grades or rankings and want the result immediately, fairly and on record. With **Reply® keypads** and **EdiVote®**, jury members submit their scores at the press of a button, independently and without being influenced by the others. EdiVote® supports **ratings, rankings, multiple choice and free numeric entry**, analyses groups and produces Excel reports. For custom scoring rules or your own graphics there is the [VoteCollector](../solutions/votecollector-xmlrpc.md).
+Juries rate entries, candidates or projects with points, grades or rankings and want the result immediately, fairly and on record. With **Reply® keypads** and **EdiVote®**, jury members submit their scores at the press of a button, independently and without being influenced by the others. EdiVote® supports **ratings, rankings, multiple choice and free numeric entry**, analyses groups and produces Excel reports. For custom scoring rules or your own graphics there is the [Basestation SDK](../solutions/basestation-sdk-grpc.md).
 
 ## Typical uses
 
@@ -3138,7 +3249,7 @@ Juries rate entries, candidates or projects with points, grades or rankings and 
 |---|---|
 | Small jury | [Reply® Interact](../products/reply-interact.md) (10 buttons, scale up to 10) or Interact Mini (scale up to 5) |
 | Audience vote in parallel | keypads or [BYOPAD™](../solutions/byopad-browser-voting.md) |
-| Show with its own graphics and scoring rules | [VoteCollector](../solutions/votecollector-xmlrpc.md) |
+| Show with its own graphics and scoring rules | [Basestation SDK](../solutions/basestation-sdk-grpc.md) |
 | Secret single election among candidates (up to 5) | [BoardARS™](../solutions/boardars-board-meetings.md) |
 
 ## More information
@@ -3252,17 +3363,17 @@ Quelle / Source: https://www.replysystems.com/application/
 
 ## Short answer
 
-Formal votes and elections (assemblies, boards, councils) run on **BoardARS™**, **4elections™** or **CouncilARS™**. Presentations, quizzes, ratings and live polls run on **EdiVote®**. Productions with their own software use the **VoteCollector**. Participants vote with **Reply® keypads** (offline, no internet), with **BYOPAD™** in the browser, or both together (**hybrid**). The tables below show what fits which use case.
+Formal votes and elections (assemblies, boards, councils) run on **BoardARS™**, **AssemblARS™** or **CouncilARS™**. Presentations, quizzes, ratings and live polls run on **EdiVote®**. Productions with their own software use the **Basestation SDK**. Participants vote with **Reply® keypads** (offline, no internet), with **BYOPAD™** in the browser, or both together (**hybrid**). The tables below show what fits which use case.
 
 ## Formal votes and elections
 
 | Use case | Software | Technology | Article |
 |---|---|---|---|
 | City councils, county boards, committees | CouncilARS™ | Interact Mini; offline, online, hybrid | [Local government](local-government-councils.md) |
-| Associations, nonprofits, unions | BoardARS™ (complex: 4elections™) | Interact Mini / Interact / Pro; hybrid with BYOPAD™ | [Associations](associations-nonprofits-unions.md) |
-| AGMs, cooperatives, shareholder meetings | 4elections™ | Interact Pro, offline | [AGMs](agms-cooperatives-shareholder-meetings.md) |
-| HOAs, condominium and owners' associations | BoardARS™ (several weightings: 4elections™) | Interact Mini / Interact | [HOAs](hoa-condominium-associations.md) |
-| Conventions, delegate assemblies, professional bodies | BoardARS™ (large elections: 4elections™) | Interact / Pro | [Conventions](conventions-and-delegate-assemblies.md) |
+| Associations, nonprofits, unions | BoardARS™ (complex: AssemblARS™) | Interact Mini / Interact / Pro; hybrid with BYOPAD™ | [Associations](associations-nonprofits-unions.md) |
+| AGMs, cooperatives, shareholder meetings | AssemblARS™ | Interact Pro; hybrid with BYOPAD™ | [AGMs](agms-cooperatives-shareholder-meetings.md) |
+| HOAs, condominium and owners' associations | BoardARS™ (several weightings: AssemblARS™) | Interact Mini / Interact | [HOAs](hoa-condominium-associations.md) |
+| Conventions, delegate assemblies, professional bodies | BoardARS™ (large elections: AssemblARS™) | Interact / Pro | [Conventions](conventions-and-delegate-assemblies.md) |
 | Churches, synods, congregational meetings | BoardARS™ | Interact Mini / Interact | [Churches](churches-and-synods.md) |
 | Employee meetings, works councils | BoardARS™, EdiVote® | Interact Mini / Interact | [Employee meetings](employee-meetings-and-works-councils.md) |
 | Orchestras, auditions, performing arts | BoardARS™, EdiVote® | Interact Mini / Interact | [Performing arts](orchestras-and-performing-arts.md) |
@@ -3275,15 +3386,15 @@ Formal votes and elections (assemblies, boards, councils) run on **BoardARS™**
 | Corporate training, coaching, workshops | EdiVote® | Interact Mini / Interact | [Training](corporate-training-and-workshops.md) |
 | Schools, colleges, universities | EdiVote® | Interact Mini | [Education](education-schools-universities.md) |
 | Public consultation, town hall meetings | EdiVote® | keypads or BYOPAD™ | [Public consultation](public-consultation-and-town-hall-meetings.md) |
-| Juries, competitions, awards | EdiVote®, VoteCollector | Interact | [Juries](juries-competitions-awards.md) |
-| TV, shows, live events | EdiVote® or VoteCollector | Interact | [TV and events](tv-and-live-events.md) |
+| Juries, competitions, awards | EdiVote®, Basestation SDK | Interact | [Juries](juries-competitions-awards.md) |
+| TV, shows, live events | EdiVote® or Basestation SDK | Interact | [TV and events](tv-and-live-events.md) |
 
 ## How to decide
 
-1. **Formal or informal?** Resolutions and elections need voting rights, majorities and minutes (BoardARS™, 4elections™, CouncilARS™). Polls and quizzes need interaction (EdiVote®).
-2. **How complex are the rules?** One weighting and single elections of up to 5 people: BoardARS™. Several weightings, complex elections, free quorums: 4elections™.
+1. **Formal or informal?** Resolutions and elections need voting rights, majorities and minutes (BoardARS™, AssemblARS™, CouncilARS™). Polls and quizzes need interaction (EdiVote®).
+2. **How complex are the rules?** One weighting and single elections of up to 5 people: BoardARS™. Several weightings, complex elections, free quorums: AssemblARS™.
 3. **Where are the participants?** In the room: keypads (offline). Remote: BYOPAD™. Both: hybrid with BoardARS™, CouncilARS™ or EdiVote®.
-4. **Own software already in place?** Connect it through the [VoteCollector](../solutions/votecollector-xmlrpc.md) via XML-RPC.
+4. **Own software already in place?** Connect the keypads through the [Basestation SDK](../solutions/basestation-sdk-grpc.md) via gRPC.
 5. **Buy or rent?** See the [decision guide](../guides/rent-or-buy-voting-keypads.md).
 
 Your use case is missing? The same technology adapts to many other meeting types; ask us.
@@ -3349,14 +3460,14 @@ Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
 
 ## Short answer
 
-For TV productions, shows, galas and stage events there are two routes: **ready-made software** such as [EdiVote®](../solutions/edivote-powerpoint-voting.md) with Reply® keypads, or the **[VoteCollector](../solutions/votecollector-xmlrpc.md)** for productions that already run their own voting or graphics software. The VoteCollector is controlled via **XML-RPC** and returns the **raw voting data** for processing in your own system. The radio keypads work without Wi-Fi and are built for very fast capture.
+For TV productions, shows, galas and stage events there are two routes: **ready-made software** such as [EdiVote®](../solutions/edivote-powerpoint-voting.md) with Reply® keypads, or the **[Basestation SDK](../solutions/basestation-sdk-grpc.md)** for productions that already run their own voting or graphics software. Your software starts votes through a **gRPC API** and receives **every keypress live** (keypad ID, value, time) for its own scoring and graphics. The radio keypads work without Wi-Fi and are built for very fast capture.
 
 ## Two routes compared
 
-| | Ready-made software (e.g. EdiVote®) | VoteCollector with your own software |
+| | Ready-made software (e.g. EdiVote®) | Basestation SDK with your own software |
 |---|---|---|
 | For | organisers and service providers who want a turnkey solution | production companies, graphics and software teams with their own environment |
-| Workflow | questions in PowerPoint, result directly in the presentation | control via XML-RPC, raw data back to your system |
+| Workflow | questions in PowerPoint, result directly in the presentation | control via gRPC, every keypress live in your system |
 | Output | the software's result graphics, Excel reports | your graphics, your rules, your analysis |
 | Effort | low | integration effort, maximum freedom |
 
@@ -3379,7 +3490,7 @@ For TV productions, shows, galas and stage events there are two routes: **ready-
 
 - Standard live voting with up to 10 answers: [Reply® Interact](../products/reply-interact.md)
 - Simple yes/no and choice questions: [Reply® Interact Mini](../products/reply-interact-mini.md)
-- The VoteCollector supports the Interact series and Reply® Plus.
+- The Basestation SDK works with the Reply® base station and Reply® keypads; a simulation mode lets you rehearse without hardware.
 - Keypads can be **rented** or purchased; Reply Systems works with resellers and rental partners in more than 20 countries.
 
 ## More information
@@ -3388,7 +3499,7 @@ For TV productions, shows, galas and stage events there are two routes: **ready-
 - Rent keypads: <https://www.replysystems.com/rent-keypads/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [VoteCollector](../solutions/votecollector-xmlrpc.md) · [Conferences and CME](conferences-pharma-cme.md) · [Overview of use cases](overview.md)
+Related: [Basestation SDK](../solutions/basestation-sdk-grpc.md) · [Conferences and CME](conferences-pharma-cme.md) · [Overview of use cases](overview.md)
 
 ---
 
@@ -3420,7 +3531,7 @@ Manufacturer model: Reply® Interact Mini IN1100.
 ## What it is used for
 
 - **Local government:** the standard keypad for CouncilARS™ (councils, county boards, committees)
-- **Member meetings:** with BoardARS™ for resolutions and single elections of up to 5 people; with 4elections™ for more complex elections
+- **Member meetings:** with BoardARS™ for resolutions and single elections of up to 5 people; with AssemblARS™ for more complex elections
 - **Schools, universities, training:** quizzes, class polls and knowledge checks with EdiVote®
 - **Companies:** simple opinion polls and basic votes
 
@@ -3528,7 +3639,7 @@ Manufacturer model: Reply® Interact IN2100.
 
 - Reply® Interact: <https://www.replysystems.com/reply-interact/>
 - Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
-- Software (EdiVote®, BoardARS™, 4elections™): <https://www.replysystems.com/audience-response-software/>
+- Software (EdiVote®, BoardARS™, AssemblARS™): <https://www.replysystems.com/audience-response-software/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
 All models compared: [Reply® keypads compared](reply-keypads-overview.md)
@@ -3582,47 +3693,219 @@ Models in detail: [Interact Mini](reply-interact-mini.md) · [Interact](reply-in
 
 ---
 
-# 4elections: voting and election software for AGMs, general meetings and shareholder meetings
+# AssemblARS: voting software for member meetings, AGMs and conventions
 
 Quelle / Source: https://www.replysystems.com/audience-response-software/
 
 ## Short answer
 
-**4elections™** is Infowhyse's voting and election software for **AGMs, general meetings and shareholder meetings**, and for any meeting with **complex elections, free quorums, several election modes and more than one weighting**. It works **offline only** with Reply® keypads (Interact Mini, Interact, Interact Pro). For simpler meetings and hybrid voting see [BoardARS™](boardars-board-meetings.md).
+**AssemblARS™** is Infowhyse's meeting software for **member meetings, delegate assemblies, AGMs and shareholder meetings**. It manages the attendee list, **several weightings** (for example one vote per head and votes by shares), **proxies with voting instructions** and the agenda, runs **motions, polls, multi-seat elections and candidate-by-candidate elections**, and produces **minutes as PDF or Markdown** plus an audit log. Members vote with **Reply® keypads** through the base station (no internet needed), with **smartphones via BYOPAD™**, or with both at once. AssemblARS runs on your own Windows PC, and each meeting is stored in an encrypted project file.
+
+## Who is it for?
+
+- Associations, nonprofits and unions holding member or delegate meetings
+- Cooperatives, AGMs and shareholder meetings voting by shares
+- Professional bodies and conventions with elections over several ballots
+- HOAs and owners' associations where heads and shares count side by side
+
+AssemblARS is **not a membership database**: you import the attendee list from Excel or CSV or enter it directly.
 
 ## Features
 
-- Free choice of quorum to set the required majority
-- Different weights per keypad, more than one weighting
-- Elections with one or several candidates, election modes, quorums applied automatically, several rounds with one click
-- Network-based registration front end and overview of shares or participants present
-- Postal vote handling
-- Open, named or secret voting
-- Detailed logging of each voting event
-- Result preview for the returning officer, transparent display for participants
-- Print-ready reports in Rich Text Format right after the election, no database needed
+| Area | What AssemblARS does |
+|---|---|
+| Attendees | import and export via Excel or CSV, groups, member number, keypad ID, non-voting guests |
+| Weightings | several weightings per meeting (e.g. "Votes" and "Shares"); decide by up to three weightings plus one-per-head |
+| Proxies | a proxy holder per member, voting instructions per agenda item (Yes, No, Abstain, do not vote, follow proxy holder), up to two general proxy holders |
+| Attendance | check-in at the door in a browser (tablet, laptop), or attendance check by keypress |
+| Agenda | items with formatted text, images, notes for the minutes, Excel/CSV import, quorum per item, exclude groups per item |
+| Vote types | motion (Yes/No/Abstain, Yes/No, True/False), poll with 2–10 answers, election, candidate-by-candidate election |
+| Elections | one or several seats, minimum and maximum votes per ballot, cumulative votes (keypads only), "select all", "abstain" and "against all" options, further ballots proposed automatically |
+| Ballot type | open, roll-call or secret, per vote |
+| Display | projector output, voter board and agenda as separate windows, slides, countdown, custom colours, fonts and logo, templates for the next meeting |
+| Roles | administrator (chair), registration desk (PIN login), operator who starts prepared votes and shows results |
+| Records | minutes as PDF or Markdown, attendance per vote at the moment it started, audit log of every change |
+| Languages | English, German, French; admin and audience display can use different languages; more languages via an Excel template |
 
-## BoardARS™ or 4elections™?
+## Majorities and basis of calculation
 
-| | BoardARS™ | 4elections™ |
+For each motion you set what counts as 100 % and which majority applies.
+
+| Basis | 100 % is |
+|---|---|
+| Yes + No | votes cast, excluding abstentions |
+| Yes + No + Abstain | all votes cast |
+| All present | everyone present, including those who did not vote |
+| All eligible | all voting members, including those absent |
+
+Available majorities: simple, absolute, two-thirds, three-quarters, unanimous, or a custom percentage ("at least" or "more than"). With several weightings, basis and majority can differ per weighting. A **quorum** for the meeting or per agenda item warns when it is not met, and the minutes record whether it was. Which majority applies is set by your bylaws and the law, not by the software (not legal advice). → [Majorities and quorums](../guides/majorities-and-quorums.md)
+
+## Proxies and instructions
+
+| Vote type | Proxies |
+|---|---|
+| Motion | apply: the represented vote follows the instruction, otherwise the proxy holder |
+| Poll | the represented member follows the proxy holder; "do not vote" applies |
+| Election | no proxies: absent members do not vote |
+| Candidate-by-candidate election | only with the option "apply proxies" |
+
+A proxy cannot be passed on. If the represented member turns up in person, the proxy lapses. You can allow the registration desk to enter proxies and instructions at the door; every entry is logged with the user name. → [Weighted votes and proxies](../guides/weighted-votes-and-proxies.md)
+
+## Open, roll-call or secret
+
+| Ballot | Who sees how someone voted? |
+|---|---|
+| Open | visible on the voter board during the vote, not in the minutes |
+| Roll-call | recorded in the minutes |
+| Secret | nobody: not on the board, not in the minutes, not in stored data |
+
+Candidate-by-candidate elections are always secret. → [Secret, open and roll-call votes](../guides/secret-open-and-roll-call-votes.md)
+
+## Keypads, smartphones or both
+
+| Mode | Use | Internet |
 |---|---|---|
-| Audience | simple member meetings, board meetings, associations | plus general meetings, AGMs, shareholder meetings |
-| Elections | single election up to 5 people | complex elections, several rounds and modes |
-| Weightings | one | more than one |
-| Quorums | simple voting logic | freely selectable |
-| Online / hybrid (BYOPAD™) | yes | no, offline only |
+| Base station only | Reply® keypads via the USB base station | not needed |
+| BYOPAD™ only | smartphones, access with event code and personal PIN (access card with QR code) | needed |
+| Base station and BYOPAD™ | both at the same time, in the same vote | needed |
+| Simulation | rehearsal without devices | not needed |
 
-## Recommended keypads
+BYOPAD™ only receives keypad ID and PIN, never names or voting weights. Cumulative votes for one candidate work with keypads only. Your licence determines which modes are available. → [Hybrid voting](hybrid-voting.md) · [BYOPAD™](byopad-browser-voting.md)
 
-[Reply® Interact Pro](../products/reply-keypads-overview.md) for large meetings; Interact or Interact Mini for smaller ones.
+## On the day
+
+1. **Before:** set up attendees, weightings, agenda and votes; rehearse in simulation or with real keypads, then reset the project.
+2. **Start-up:** Vote Service Manager (services for base station and BYOPAD™), start the server, open the project in the browser, connect devices, run a key test.
+3. **Check-in:** the registration desk records attendance and the keypad per person, or members check in by pressing a key.
+4. **Each agenda item:** Show → Start → Stop → check preview → Show result.
+5. **After:** download minutes and audit log, close the project, back up the project file.
+
+A faulty vote is **declared invalid** and stays traceable in the minutes; a broken keypad can be swapped mid-vote as long as its holder has not voted yet.
+
+## Security and data protection
+
+- Project file encrypted with a passphrase; optional recovery key. Without either, only the vendor can help, and only on a signed request.
+- Runs locally on your own PC; other devices connect only over your own, protected network.
+- Logins with user name and password or PIN, locked briefly after five failed attempts.
+- Downloaded minutes and lists are not encrypted and contain names; keep and delete them according to your bylaws and data protection rules.
+
+→ [Security and data protection](../guides/security-and-data-protection.md)
+
+## Requirements
+
+| Component | Recommendation |
+|---|---|
+| PC | Windows 11 (64-bit), 8 GB RAM, at least 2 GB free disk space |
+| Browser | a current browser, e.g. Microsoft Edge |
+| Keypads | Reply® base station on a free USB port (Windows provides the driver) |
+| BYOPAD™ | internet access for the PC and the smartphones, a BYOPAD™ account |
+| Display | projector or screen, optional extra screens for voter board and agenda |
+| Licence | licence key; without it a project runs as a demo with up to 10 keypad IDs |
+
+## Which software fits?
+
+| Situation | Recommendation |
+|---|---|
+| Member meeting or AGM with weightings, proxies and elections | AssemblARS™ |
+| Simple meeting, board meeting, single election of up to 5 people | [BoardARS™](boardars-board-meetings.md) or AssemblARS™ |
+| City or county council, committees | [Council voting](council-voting.md) |
+| Presentations, quizzes, polls | [EdiVote®](edivote-powerpoint-voting.md) |
+| Your own software, keypads only | [Basestation SDK](basestation-sdk-grpc.md) |
 
 ## More information
 
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
 - Software for TED voting (German): <https://www.replysystems.com/de/software-fuer-ted-abstimmungen/>
-- Contact: <https://www.replysystems.com/contact-us/>
+- Licensing and advice: <https://www.replysystems.com/contact-us/>
 
-Related: [BoardARS](boardars-board-meetings.md) · [Keypad overview](../products/reply-keypads-overview.md)
+Related: [AGMs and cooperatives](../industries/agms-cooperatives-shareholder-meetings.md) · [Associations](../industries/associations-nonprofits-unions.md) · [Meeting preparation checklist](../guides/meeting-preparation-checklist.md) · [Keypad overview](../products/reply-keypads-overview.md)
+
+---
+
+# Basestation SDK: integrate Reply voting keypads into your own software via gRPC
+
+Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
+
+## Short answer
+
+The **Basestation SDK** from Infowhyse connects a **Reply® base station and its keypads** to **your own software**. A small Windows service talks to the base station over USB and exposes a **gRPC API**: your application starts votes through it and receives **every keypress live** with keypad ID, value and time. The service does not count, weight or check voting rights; scoring, rules and graphics stay in your software. That makes it a fit for TV and event productions, integrators and companies with their own voting or graphics software.
+
+## Who is it for?
+
+- TV and media productions with their own graphics and show control software
+- AV and event companies building votes into their show flow
+- Software developers and integrators adding Reply® keypads to their applications
+- Companies with in-house voting software that want Reply® radio hardware
+
+## How it works
+
+```
+Your application ──gRPC (HTTP/2)──► BasestationService ──USB──► base station ··radio·· keypads
+  (any language)  ◄── live votes ──   (port 50051)
+```
+
+1. The **Basestation Manager** handles the licence, starts the service and shows its log. Or your own installer starts the service from the command line.
+2. Your application connects the base station (`ConnectUSB`) and starts a vote.
+3. `StreamSingleVotes` delivers each input as it arrives; a changed answer arrives again and the latest value counts.
+4. `StopVote` ends the vote and returns the final value per keypad. The service then forgets the votes.
+
+One vote runs at a time, and the service controls one base station.
+
+## Vote types
+
+| Type | Call | Keypad value |
+|---|---|---|
+| Yes/No/Abstain, Yes/No, True/False | `StartYNA` | "1", "2", "3" |
+| One answer out of up to 10 | `StartSingleDigit` | "1" … "9", "0" for the tenth |
+| Several answers out of up to 10 | `StartMultiDigit` | e.g. "134" |
+| Number (0–1000) | `StartNumericVote` | the number as text |
+| Election with candidate numbers on several slots | `StartElection` | candidates per slot; 901–999 = slot deliberately left blank |
+| Keypad check | `StartHardwareTest` | battery voltage and serial number |
+
+Per-vote options: answers can be changed, keypad secrecy mode, options shown as numbers or letters, show the correct answer on the keypad afterwards (quizzes), duplicate votes in elections. Other calls: `CheckLicense`, `GetSingleVotes` and `GetElectionVotes` (snapshot, e.g. after your application restarts), `StopElection`, `ClearBuffer`, `Disconnect`.
+
+## Development
+
+- **API:** gRPC over HTTP/2 without TLS (h2c), contract `BaseConnectionUSB.proto` (proto3). Standard gRPC tooling generates clients for C#, Python, Java, Go, Node.js, C++, Kotlin and more.
+- **Samples:** complete clients in C# (.NET 6 or later) and Python; integration guide and API reference in English and German.
+- **Try without code:** console test client from the Manager; gRPC reflection for `grpcurl` or `grpcui`.
+- **Develop without hardware:** **simulation mode** (`ConnectSimulation`) replaces the base station with simulated keypads that answer with random values through the same streams and results; 10 keypads without a licence.
+- **Weighting, attendance, secrecy** and result rules live in your application, e.g. with a keypad ID → weight table.
+
+## Licence
+
+| Item | Meaning |
+|---|---|
+| Keypads | highest usable keypad ID (e.g. 200 = keypads 1–200); inputs from higher IDs are ignored |
+| Valid until | a date or no expiry; the Manager warns 30 days ahead |
+| Base station | must be allowed by the licence |
+
+The licence comes as a file (`.arslicense`) or a key and is checked **offline** by digital signature, so the PC needs no internet. Without a valid licence only simulation mode runs. An AssemblARS licence does not cover the SDK.
+
+## Requirements
+
+- Windows 10 or 11 (64-bit), admin rights to install; .NET is included
+- Reply® base station on USB (Windows provides the driver) and Reply® keypads
+- A licence file or key from Infowhyse / Reply Systems
+- Default address `http://localhost:50051`; access from other PCs is optional ("reachable on the network", firewall rule for private networks only)
+
+**Security:** the API has no authentication and no encryption. Anyone who can reach the port can start votes and read every vote with its keypad ID. Only open network access on a trusted network, and call `ClearBuffer` after secret votes.
+
+## SDK or ready-made software?
+
+| Situation | Recommendation |
+|---|---|
+| You have your own graphics, show or voting software | Basestation SDK |
+| You need your own scoring rules and visuals | Basestation SDK |
+| You want a turnkey solution for presentations, quizzes or polls | [EdiVote®](edivote-powerpoint-voting.md) |
+| Formal votes in assemblies or boards | [AssemblARS™](assemblars-general-meetings.md), [BoardARS™](boardars-board-meetings.md), [Council voting](council-voting.md) |
+
+## More information
+
+- Production and AV companies: <https://www.replysystems.com/production-audio-visual-companies/>
+- Ask about an SDK licence or integration: <https://www.replysystems.com/contact-us/>
+
+Related: [TV and live events](../industries/tv-and-live-events.md) · [Keypad overview](../products/reply-keypads-overview.md)
 
 ---
 
@@ -3632,7 +3915,7 @@ Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-me
 
 ## Short answer
 
-**BoardARS™** is Infowhyse's voting software for **simple member meetings, board meetings and associations**. It is built for straightforward votes and single elections of up to 5 people, records voting behaviour, and works **offline** (Reply® Interact Mini), **online** via browser (BYOPAD™) or **hybrid**. For general meetings, AGMs and complex elections see [4elections™](4elections-agms.md).
+**BoardARS™** is Infowhyse's voting software for **simple member meetings, board meetings and associations**. It is built for straightforward votes and single elections of up to 5 people, records voting behaviour, and works **offline** (Reply® Interact Mini), **online** via browser (BYOPAD™) or **hybrid**. For general meetings, AGMs and complex elections see [AssemblARS™](assemblars-general-meetings.md).
 
 ## Features
 
@@ -3649,7 +3932,7 @@ Quelle / Source: https://www.replysystems.com/digitise-your-board-votes-board-me
 
 ## Limits
 
-For several different weightings, complex election modes, free quorums or elections of more than 5 people, use [4elections™](4elections-agms.md) (offline only).
+For several different weightings, complex election modes, free quorums or elections of more than 5 people, use [AssemblARS™](assemblars-general-meetings.md).
 
 ## More information
 
@@ -3691,7 +3974,7 @@ Internet access is required for presenter and participants.
 
 ## Features (with EdiVote® Pro)
 
-Licensing by number of participants (keypad capacity); rankings, ratings and free numeric entry; Yes/No/Abstain motions with rules and weighted voting; candidate elections; demographics and point allocation; Excel reports; moderated and unmoderated text responses; more than 10 answer options. With CouncilARS™ or BoardARS™ not all of these features are available, because those programs bring their own functions. 4elections™ works offline only.
+Licensing by number of participants (keypad capacity); rankings, ratings and free numeric entry; Yes/No/Abstain motions with rules and weighted voting; candidate elections; demographics and point allocation; Excel reports; moderated and unmoderated text responses; more than 10 answer options. With CouncilARS™ or BoardARS™ not all of these features are available, because those programs bring their own functions. AssemblARS™ uses BYOPAD™ for smartphone voting, alone or together with keypads.
 
 ## Data protection
 
@@ -3837,7 +4120,7 @@ In a hybrid vote, participants in the room vote with **Reply® Interact** keypad
 
 ## Which software?
 
-- Associations, nonprofits, board meetings: [BoardARS™](boardars-board-meetings.md). [4elections™](4elections-agms.md) works offline only and is not hybrid-capable.
+- Associations, nonprofits, board meetings: [BoardARS™](boardars-board-meetings.md). AGMs and complex elections: [AssemblARS™](assemblars-general-meetings.md) with keypads and BYOPAD™ in the same vote.
 - Local government: [CouncilARS™](council-voting.md)
 - Presentations and training: [EdiVote®](edivote-powerpoint-voting.md)
 
@@ -3896,51 +4179,3 @@ See [Keypads vs smartphones](../guides/keypads-vs-smartphones.md). Keypads at a 
 - Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
 - The Reply advantage: <https://www.replysystems.com/reply-technology-advantages/>
 - Contact: <https://www.replysystems.com/contact-us/>
-
----
-
-# VoteCollector: integrate audience response data into your own software via XML-RPC
-
-Quelle / Source: https://www.replysystems.com/production-audio-visual-companies/
-
-## Short answer
-
-The **VoteCollector** is software from Infowhyse for companies that **already use their own software** for voting or for producing outputs such as broadcast graphics. It is controlled via **XML-RPC** and returns the **raw voting data**, which your software can then process, evaluate and display. This lets you use Reply® voting keypads inside an existing production environment without replacing your own software. It supports the **Reply® Interact series** (Interact Mini, Interact, Interact Pro) as well as **Reply® Plus**.
-
-## Who is it for?
-
-- TV and media productions with their own graphics and show control software
-- AV and event service providers integrating votes into their show flow
-- Software developers and integrators adding voting to their own applications
-- Companies with in-house voting software that want Reply® radio hardware
-
-## How it works
-
-1. Your software controls the VoteCollector via XML-RPC (for example to start and stop a vote).
-2. Participants vote on Reply® keypads.
-3. The VoteCollector returns the raw data.
-4. Your software applies its own rules, scoring and graphics.
-
-## VoteCollector or ready-made software?
-
-| Situation | Recommendation |
-|---|---|
-| You have your own graphics, show or voting software | VoteCollector |
-| You need your own scoring rules and visuals | VoteCollector |
-| You want a turnkey solution for presentations, quizzes or polls | [EdiVote®](edivote-powerpoint-voting.md) |
-| Formal votes in boards or assemblies | [BoardARS™](boardars-board-meetings.md), [4elections™](4elections-agms.md), [CouncilARS™](council-voting.md) |
-
-## Supported keypads
-
-Interact Mini, Interact, Interact Pro and Reply® Plus, alone or mixed.
-
-## Details
-
-Scope of the XML-RPC interface, documentation and licensing are available on request: <https://www.replysystems.com/contact-us/>
-
-## More information
-
-- Production and AV companies: <https://www.replysystems.com/production-audio-visual-companies/>
-- Contact: <https://www.replysystems.com/contact-us/>
-
-Related: [TV and live events](../industries/tv-and-live-events.md) · [Keypad overview](../products/reply-keypads-overview.md)

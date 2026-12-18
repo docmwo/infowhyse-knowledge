@@ -8,14 +8,18 @@ website_url: https://www.replysystems.com/how-it-works/
 website_urls:
   - https://www.replysystems.com/reply-keypads-and-clickers/
 translation_of: ../de/begriffe/glossar.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Glossary
 
 **Absolute majority:** more than half of all members entitled to vote (or of those present, depending on the rules). → [Majorities and quorums](guides/majorities-and-quorums.md)
 
+**AssemblARS™:** Infowhyse's software for member meetings, AGMs and delegate assemblies: weightings, proxies with instructions, elections with further ballots, minutes; keypads, BYOPAD™ or both. → [AssemblARS](solutions/assemblars-general-meetings.md)
+
 **Audience response system (ARS):** system that collects, evaluates and displays answers or votes from a group in real time. → [Guide](guides/audience-response-systems-guide.md)
+
+**Basestation SDK:** software kit that connects a Reply® base station and its keypads to your own software via gRPC; every keypress arrives live. → [Basestation SDK](solutions/basestation-sdk-grpc.md)
 
 **BYOD / BYOPAD™:** participants use their own smartphone, tablet or laptop to vote in the browser, without an app. BYOPAD™ ("Bring Your Own Pad") is Reply's browser-based tool. → [BYOPAD™](solutions/byopad-browser-voting.md)
 

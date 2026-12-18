@@ -7,14 +7,14 @@ keywords: ["gewichtete Stimmen", "Vollmacht Abstimmung", "Stimmrechtsübertragun
 website_url: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 website_urls:
   - https://www.infowhyse.com/abstimmloesungen/
-updated: 2026-09-26
+updated: 2026-12-18
 ---
 
 # Gewichtete Stimmen und Vollmachten
 
 ## Kurzantwort
 
-**Gewichtete Stimmen** bedeuten, dass nicht jede Stimme den gleichen Wert hat, etwa nach Anteilen, Delegiertenzahlen oder gesetzlichen Vorgaben. **Vollmachten** berechtigen eine Person, das Stimmrecht einer anderen ganz oder teilweise auszuüben. Beides muss vor der Abstimmung eindeutig hinterlegt sein. Abstimmungssysteme verwalten Gewichte pro Abstimmgerät und weisen Stimmen dem Bevollmächtigten zu: BoardARS™ bildet eine Gewichtung ab, 4elections™ mehrere Gewichtungen.
+**Gewichtete Stimmen** bedeuten, dass nicht jede Stimme den gleichen Wert hat, etwa nach Anteilen, Delegiertenzahlen oder gesetzlichen Vorgaben. **Vollmachten** berechtigen eine Person, das Stimmrecht einer anderen ganz oder teilweise auszuüben. Beides muss vor der Abstimmung eindeutig hinterlegt sein. Abstimmungssysteme verwalten Gewichte pro Abstimmgerät und weisen Stimmen dem Bevollmächtigten zu: BoardARS™ bildet eine Gewichtung ab, AssemblARS™ mehrere Gewichtungen.
 
 ## Gewichtete Stimmen
 
@@ -48,4 +48,4 @@ Vollmachten und Gewichte gehören in die Vorbereitung, nicht in die laufende Ver
 - Abstimmlösungen: <https://www.infowhyse.com/abstimmloesungen/>
 - Kontakt: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) · [Mehrheiten und Quoren](mehrheiten-und-quoren.md) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)
+Verwandt: [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) · [Mehrheiten und Quoren](mehrheiten-und-quoren.md) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)

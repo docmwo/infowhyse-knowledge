@@ -7,7 +7,7 @@ keywords: ["geheime Abstimmung elektronisch", "namentliche Abstimmung", "offene 
 website_url: https://www.infowhyse.com/abstimmsystem-kreistag/
 website_urls:
   - https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
-updated: 2026-09-26
+updated: 2026-12-18
 ---
 
 # Geheime, offene und namentliche Abstimmung
@@ -45,4 +45,4 @@ Schon in der Vorbereitung festlegen, welche Tagesordnungspunkte geheim oder name
 - Vorstandssitzungen und Versammlungen (geheime Abstimmung): <https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/>
 - Kontakt: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [CouncilARS™](../loesungen/councilars-kommunale-abstimmung.md) · [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md)
+Verwandt: [CouncilARS™](../loesungen/councilars-kommunale-abstimmung.md) · [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) · [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md)

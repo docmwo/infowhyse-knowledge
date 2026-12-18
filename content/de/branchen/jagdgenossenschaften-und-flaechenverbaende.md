@@ -7,14 +7,14 @@ keywords: ["Jagdgenossenschaft Abstimmung", "Jagdgenossenschaftsversammlung Abst
 website_url: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 website_urls:
   - https://www.infowhyse.com/abstimmloesungen/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Abstimmungssystem für Jagdgenossenschaften und Flächenverbände
 
 ## Kurzantwort
 
-In Jagdgenossenschaften, Wasser- und Bodenverbänden, Realgemeinden, Teilnehmergemeinschaften und ähnlichen Verbänden zählt häufig nicht nur die Zahl der Anwesenden, sondern auch die **vertretene Fläche**. Dafür ist ein System nötig, das **Kopfstimmen und gewichtete Stimmen parallel** auswertet. **BoardARS™** zeigt beide nebeneinander an und ordnet jedem Abstimmgerät ein Gewicht zu (z. B. Hektar). Bei mehreren Gewichtungen oder komplexen Quoren kommt [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) infrage.
+In Jagdgenossenschaften, Wasser- und Bodenverbänden, Realgemeinden, Teilnehmergemeinschaften und ähnlichen Verbänden zählt häufig nicht nur die Zahl der Anwesenden, sondern auch die **vertretene Fläche**. Dafür ist ein System nötig, das **Kopfstimmen und gewichtete Stimmen parallel** auswertet. **BoardARS™** zeigt beide nebeneinander an und ordnet jedem Abstimmgerät ein Gewicht zu (z. B. Hektar). Bei mehreren Gewichtungen oder komplexen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) infrage.
 
 ## Warum das für diese Verbände wichtig ist
 

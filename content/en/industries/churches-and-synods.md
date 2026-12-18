@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/digitise-your-board-votes-board-meetin
 website_urls:
   - https://www.replysystems.com/rent-keypads/
 translation_of: ../../de/branchen/kirchen-und-religionsgemeinschaften.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Voting system for churches, synods and congregational meetings
@@ -37,7 +37,7 @@ For synods, church conventions and conferences, church councils, vestries and co
 - Council and committee meetings: [Reply® Interact Mini](../products/reply-interact-mini.md) with BoardARS™
 - Larger synods and conventions: [Interact](../products/reply-interact.md) or [Interact Pro](../products/reply-interact-pro.md)
 - Remote members: [BYOPAD™](../solutions/byopad-browser-voting.md)
-- Complex elections with several ballots: [4elections™](../solutions/4elections-agms.md)
+- Complex elections with several ballots: [AssemblARS™](../solutions/assemblars-general-meetings.md)
 
 Infowhyse's customers include church youth organisations in Germany.
 

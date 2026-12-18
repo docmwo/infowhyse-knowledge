@@ -18,7 +18,7 @@ Herausgeber / Publisher: [Infowhyse GmbH](https://www.infowhyse.com) (Deutsch, [
 | Ordner | Inhalt |
 |---|---|
 | [`content/de/branchen`](content/de/branchen) | Für wen: Vereine, Genossenschaften/Hauptversammlungen, Kommunen, Eigentümer, Kongresse, Schulung, Bildung, TV/Events |
-| [`content/de/loesungen`](content/de/loesungen) | Was: CouncilARS, BoardARS/4elections, EdiVote®, BYOPAD™, Hybrid, Offline (TED) |
+| [`content/de/loesungen`](content/de/loesungen) | Was: CouncilARS, BoardARS/AssemblARS, EdiVote®, BYOPAD™, Hybrid, Offline (TED) |
 | [`content/de/hardware`](content/de/hardware) | Reply Interact Mini, Interact, Interact Pro und Vergleich |
 | [`content/de/ratgeber`](content/de/ratgeber) | Keypad oder Smartphone, mieten oder kaufen, Checklisten, Mehrheiten, Vollmachten, Sicherheit |
 | [`content/de/begriffe`](content/de/begriffe) · [`faq.md`](content/de/faq.md) | Glossar und häufige Fragen |

@@ -7,14 +7,14 @@ keywords: ["HOA voting system", "condominium association voting", "owners associ
 website_url: https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
 website_urls:
   - https://www.replysystems.com/rent-keypads/
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Voting system for HOAs, condominium and owners' associations
 
 ## Short answer
 
-In homeowners' associations (HOAs), condominium associations and other owners' associations, a vote often does not count equally: depending on the governing documents, it may be weighted by **unit, ownership share or square footage**, and many owners vote **by proxy**. **BoardARS™** assigns a weight to each keypad and shows the **head count and the weighted result side by side**. For several different weightings or complex quorums, [4elections™](../solutions/4elections-agms.md) is the right tool. Keypads can be rented for the annual meeting.
+In homeowners' associations (HOAs), condominium associations and other owners' associations, a vote often does not count equally: depending on the governing documents, it may be weighted by **unit, ownership share or square footage**, and many owners vote **by proxy**. **BoardARS™** assigns a weight to each keypad and shows the **head count and the weighted result side by side**. For several different weightings or complex quorums, [AssemblARS™](../solutions/assemblars-general-meetings.md) is the right tool. Keypads can be rented for the annual meeting.
 
 ## Typical votes
 
@@ -45,7 +45,7 @@ What weight applies, which majority is needed and whether proxies are valid is s
 | Situation | Recommendation |
 |---|---|
 | Annual meeting with one weighting | [BoardARS™](../solutions/boardars-board-meetings.md) with [Reply® Interact Mini](../products/reply-interact-mini.md) or [Interact](../products/reply-interact.md) |
-| Several weightings or complex elections | [4elections™](../solutions/4elections-agms.md) (offline) |
+| Several weightings or complex elections | [AssemblARS™](../solutions/assemblars-general-meetings.md) |
 | Owners joining remotely | BoardARS™ with [BYOPAD™](../solutions/byopad-browser-voting.md) (hybrid) |
 | One meeting per year | rent keypads |
 
