@@ -1,6 +1,6 @@
 ---
 title: "Voting system for conventions, delegate assemblies and professional bodies"
-description: "Electronic voting at party and union conventions, delegate assemblies, houses of delegates and general assemblies of professional bodies: credentials, motions, amendments, officer elections, several ballots and minutes. With BoardARS, 4elections and Reply keypads."
+description: "Electronic voting at party and union conventions, delegate assemblies, houses of delegates and general assemblies of professional bodies: credentials, motions, amendments, officer elections, several ballots and minutes. With BoardARS, AssemblARS and Reply keypads."
 lang: en
 type: industry
 keywords: ["convention voting system", "delegate assembly voting keypads", "house of delegates electronic voting", "union convention voting", "party convention voting system", "professional association general assembly voting", "officer election keypads"]
@@ -9,14 +9,14 @@ website_urls:
   - https://www.replysystems.com/audience-response-software/
   - https://www.replysystems.com/rent-keypads/
 translation_of: ../../de/branchen/parteien-und-delegiertenversammlungen.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Voting system for conventions, delegate assemblies and professional bodies
 
 ## Short answer
 
-Party and union conventions, delegate assemblies, houses of delegates and the general assemblies of chambers and professional bodies combine **many motions, officer elections and credentialed delegates**. **BoardARS™** with **Reply® keypads** handles fast votes on motions, voting behaviour output, voting-rights administration, single elections of up to 5 people and a report per resolution. For very large conventions with complex elections, several ballots and different quorums, **[4elections™](../solutions/4elections-agms.md)** is the right choice (offline only). Online or hybrid participation works with BoardARS™ and BYOPAD™.
+Party and union conventions, delegate assemblies, houses of delegates and the general assemblies of chambers and professional bodies combine **many motions, officer elections and credentialed delegates**. **BoardARS™** with **Reply® keypads** handles fast votes on motions, voting behaviour output, voting-rights administration, single elections of up to 5 people and a report per resolution. For very large conventions with complex elections, several ballots and different quorums, **[AssemblARS™](../solutions/assemblars-general-meetings.md)** is the right choice. Online or hybrid participation works with BoardARS™ and BYOPAD™.
 
 ## Typical votes
 
@@ -42,7 +42,7 @@ Party and union conventions, delegate assemblies, houses of delegates and the ge
 | In-person convention, many motions | [Reply® Interact](../products/reply-interact.md) or [Interact Pro](../products/reply-interact-pro.md), BoardARS™ |
 | Smaller local or regional meetings | [Interact Mini](../products/reply-interact-mini.md), BoardARS™, rented if needed |
 | Delegates joining remotely | BoardARS™ with [BYOPAD™](../solutions/byopad-browser-voting.md) (hybrid) |
-| Large elections with several ballots, several voting groups or weightings | 4elections™ (offline) |
+| Large elections with several ballots, several voting groups or weightings | AssemblARS™ |
 
 ## More information
 

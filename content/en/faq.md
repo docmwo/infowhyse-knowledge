@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/
 website_urls:
   - https://www.replysystems.com/contact-us/
 translation_of: ../de/faq.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # FAQ
@@ -42,12 +42,12 @@ It depends on keypads, software and configuration; systems range from 5 to sever
 Yes, with keypads in the room plus BYOPAD™ for remote participants. → [Hybrid voting](solutions/hybrid-voting.md)
 
 **Can I use my own software with the keypads?**
-Yes, through the [VoteCollector](solutions/votecollector-xmlrpc.md): it is controlled via XML-RPC and returns raw data.
+Yes, through the [Basestation SDK](solutions/basestation-sdk-grpc.md): your software starts votes via gRPC and receives every keypress live (keypad ID, value, time).
 
 ## Voting rules
 
 **Can votes be weighted and proxies handled?**
-Yes. BoardARS™ supports one weighting, 4elections™ several (offline only). → [Weighted votes and proxies](guides/weighted-votes-and-proxies.md)
+Yes. BoardARS™ supports one weighting, AssemblARS™ several. → [Weighted votes and proxies](guides/weighted-votes-and-proxies.md)
 
 **Are secret ballots possible?**
 Yes; only totals are stored for secret votes. Whether a procedure is legally valid depends on your bylaws and applicable law. → [Secret, open and roll-call votes](guides/secret-open-and-roll-call-votes.md)

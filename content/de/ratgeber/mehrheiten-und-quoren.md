@@ -5,7 +5,7 @@ lang: de
 type: ratgeber
 keywords: ["Mehrheiten Abstimmung", "einfache Mehrheit absolute Mehrheit", "qualifizierte Mehrheit", "Zweidrittelmehrheit", "Quorum", "Beschlussfähigkeit", "Satzungsmehrheit"]
 website_url: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
-updated: 2026-09-26
+updated: 2026-12-18
 ---
 
 # Mehrheiten, Quoren und Beschlussfähigkeit
@@ -48,4 +48,4 @@ Das ist keine Rechtsberatung. Bei Unsicherheit klären Sie die Auslegung vorab m
 - Vorstandssitzungen und Versammlungen: <https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/>
 - Kontakt: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
-Verwandt: [4elections™](../loesungen/4elections-hauptversammlung-wahlen.md) (frei wählbares Quorum) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)
+Verwandt: [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) (frei wählbares Quorum) · [Checkliste Vorbereitung](versammlung-vorbereiten-checkliste.md)

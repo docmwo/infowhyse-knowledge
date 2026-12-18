@@ -7,7 +7,7 @@ keywords: ["Reply Interact Mini", "Abstimmgerät 5 Tasten", "Keypad Gemeinderat"
 website_url: https://www.replysystems.com/de/reply-interact-mini-de/
 website_urls:
   - https://www.infowhyse.com/abstimmgerate-von-reply/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Reply® Interact Mini
@@ -36,7 +36,7 @@ Hersteller-Kurzübersicht: Reply® Interact Mini IN1100.
 ## Wofür wird es eingesetzt?
 
 - **Kommunale Gremien:** Das Interact Mini ist das Standardgerät für CouncilARS™ (Gemeinderat, Stadtrat, Kreistag).
-- **Mitgliederversammlungen:** Mit BoardARS™ für Beschlüsse und Einzelwahlen bis 5 Personen; mit 4elections™ für komplexere Wahlen.
+- **Mitgliederversammlungen:** Mit BoardARS™ für Beschlüsse und Einzelwahlen bis 5 Personen; mit AssemblARS™ für komplexere Wahlen.
 - **Schulen, Hochschulen, Schulungen:** Quiz, Klassenumfragen und Wissensabfragen mit EdiVote®.
 - **Unternehmen:** einfache Meinungsbilder und Basisabstimmungen.
 

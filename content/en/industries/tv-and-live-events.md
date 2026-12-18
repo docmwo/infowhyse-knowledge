@@ -1,29 +1,29 @@
 ---
 title: "Audience voting for TV productions, shows and live events"
-description: "Live audience voting and quizzes for TV shows, galas and stage events: Reply keypads for live voting, ready-made software such as EdiVote®, or the VoteCollector that is controlled via XML-RPC and returns raw data to your own graphics and voting software."
+description: "Live audience voting and quizzes for TV shows, galas and stage events: Reply keypads for live voting, ready-made software such as EdiVote®, or the Basestation SDK that streams every keypress via gRPC to your own graphics and voting software."
 lang: en
 type: industry
-keywords: ["TV audience voting", "game show keypads", "live event voting system", "VoteCollector", "XML-RPC voting", "studio audience voting", "rent voting keypads events"]
+keywords: ["TV audience voting", "game show keypads", "live event voting system", "Basestation SDK", "gRPC voting", "studio audience voting", "rent voting keypads events"]
 website_url: https://www.replysystems.com/production-audio-visual-companies/
 website_urls:
   - https://www.replysystems.com/rent-keypads/
   - https://www.replysystems.com/contact-us/
 translation_of: ../../de/branchen/tv-events-shows.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Audience voting for TV, shows and live events
 
 ## Short answer
 
-For TV productions, shows, galas and stage events there are two routes: **ready-made software** such as [EdiVote®](../solutions/edivote-powerpoint-voting.md) with Reply® keypads, or the **[VoteCollector](../solutions/votecollector-xmlrpc.md)** for productions that already run their own voting or graphics software. The VoteCollector is controlled via **XML-RPC** and returns the **raw voting data** for processing in your own system. The radio keypads work without Wi-Fi and are built for very fast capture.
+For TV productions, shows, galas and stage events there are two routes: **ready-made software** such as [EdiVote®](../solutions/edivote-powerpoint-voting.md) with Reply® keypads, or the **[Basestation SDK](../solutions/basestation-sdk-grpc.md)** for productions that already run their own voting or graphics software. Your software starts votes through a **gRPC API** and receives **every keypress live** (keypad ID, value, time) for its own scoring and graphics. The radio keypads work without Wi-Fi and are built for very fast capture.
 
 ## Two routes compared
 
-| | Ready-made software (e.g. EdiVote®) | VoteCollector with your own software |
+| | Ready-made software (e.g. EdiVote®) | Basestation SDK with your own software |
 |---|---|---|
 | For | organisers and service providers who want a turnkey solution | production companies, graphics and software teams with their own environment |
-| Workflow | questions in PowerPoint, result directly in the presentation | control via XML-RPC, raw data back to your system |
+| Workflow | questions in PowerPoint, result directly in the presentation | control via gRPC, every keypress live in your system |
 | Output | the software's result graphics, Excel reports | your graphics, your rules, your analysis |
 | Effort | low | integration effort, maximum freedom |
 
@@ -46,7 +46,7 @@ For TV productions, shows, galas and stage events there are two routes: **ready-
 
 - Standard live voting with up to 10 answers: [Reply® Interact](../products/reply-interact.md)
 - Simple yes/no and choice questions: [Reply® Interact Mini](../products/reply-interact-mini.md)
-- The VoteCollector supports the Interact series and Reply® Plus.
+- The Basestation SDK works with the Reply® base station and Reply® keypads; a simulation mode lets you rehearse without hardware.
 - Keypads can be **rented** or purchased; Reply Systems works with resellers and rental partners in more than 20 countries.
 
 ## More information
@@ -55,4 +55,4 @@ For TV productions, shows, galas and stage events there are two routes: **ready-
 - Rent keypads: <https://www.replysystems.com/rent-keypads/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [VoteCollector](../solutions/votecollector-xmlrpc.md) · [Conferences and CME](conferences-pharma-cme.md) · [Overview of use cases](overview.md)
+Related: [Basestation SDK](../solutions/basestation-sdk-grpc.md) · [Conferences and CME](conferences-pharma-cme.md) · [Overview of use cases](overview.md)

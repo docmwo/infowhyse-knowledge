@@ -7,7 +7,7 @@ keywords: ["Reply Interact", "Abstimmgerät 10 Tasten", "Keypad Versammlung", "C
 website_url: https://www.replysystems.com/de/reply-interact-de/
 website_urls:
   - https://www.infowhyse.com/abstimmgerate-von-reply/
-updated: 2026-09-26
+updated: 2026-12-18
 ---
 
 # Reply® Interact
@@ -43,7 +43,7 @@ Hersteller-Kurzübersicht: Reply® Interact IN2100.
 
 - Reply® Interact bei Reply Systems: <https://www.replysystems.com/de/reply-interact-de/>
 - Abstimmgeräte von Reply bei Infowhyse: <https://www.infowhyse.com/abstimmgerate-von-reply/>
-- Software dazu (EdiVote®, BoardARS™, 4elections™): <https://www.replysystems.com/de/software-fuer-ted-abstimmungen/>
+- Software dazu (EdiVote®, BoardARS™, AssemblARS™): <https://www.replysystems.com/de/software-fuer-ted-abstimmungen/>
 - Angebot anfragen: <https://www.infowhyse.com/kontakt-zu-infowhyse/>
 
 Vergleich aller Modelle: [Abstimmgeräte im Vergleich](abstimmgeraete-vergleich.md)

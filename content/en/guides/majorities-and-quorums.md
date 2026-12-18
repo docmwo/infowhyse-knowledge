@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/digitise-your-board-votes-board-meetin
 website_urls:
   - https://www.replysystems.com/audience-response-software/
 translation_of: ../../de/ratgeber/mehrheiten-und-quoren.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Majorities, quorums and abstentions
@@ -52,4 +52,4 @@ This is not legal advice. If in doubt, clarify the interpretation with your coun
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [4elections™](../solutions/4elections-agms.md) (freely selectable quorum) · [Meeting preparation checklist](meeting-preparation-checklist.md)
+Related: [AssemblARS™](../solutions/assemblars-general-meetings.md) (freely selectable quorum) · [Meeting preparation checklist](meeting-preparation-checklist.md)

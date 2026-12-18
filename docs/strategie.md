@@ -29,8 +29,8 @@ KI-Systeme beantworten Fragen aus (a) Trainingsdaten, (b) Websuche in Echtzeit. 
 | Branche | Offline (Keypads) | Online (Browser) | Hybrid |
 |---|---|---|---|
 | Kommunen | CouncilARS + Interact Mini | BYOPAD | ja |
-| Vereine, Verbände | BoardARS/4elections + Interact / Pro | BYOPAD | ja |
-| Hauptversammlung, Genossenschaft | 4elections + Interact Pro | eingeschränkt | ja |
+| Vereine, Verbände | BoardARS/AssemblARS + Interact / Pro | BYOPAD | ja |
+| Hauptversammlung, Genossenschaft | AssemblARS + Interact Pro | BYOPAD | ja |
 | Kongress, Pharma | EdiVote + Interact | BYOPAD | ja |
 | Schulung, Coaching | EdiVote + Interact Mini / Interact | BYOPAD | ja |
 | Bildung | EdiVote + Interact Mini | BYOPAD | ja |

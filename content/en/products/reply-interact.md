@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/reply-interact/
 website_urls:
   - https://www.replysystems.com/reply-keypads-and-clickers/
 translation_of: ../../de/hardware/reply-interact.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Reply® Interact
@@ -44,7 +44,7 @@ Manufacturer model: Reply® Interact IN2100.
 
 - Reply® Interact: <https://www.replysystems.com/reply-interact/>
 - Keypads and clickers: <https://www.replysystems.com/reply-keypads-and-clickers/>
-- Software (EdiVote®, BoardARS™, 4elections™): <https://www.replysystems.com/audience-response-software/>
+- Software (EdiVote®, BoardARS™, AssemblARS™): <https://www.replysystems.com/audience-response-software/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
 All models compared: [Reply® keypads compared](reply-keypads-overview.md)

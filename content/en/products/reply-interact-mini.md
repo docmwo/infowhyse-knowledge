@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/reply-interact-mini/
 website_urls:
   - https://www.replysystems.com/reply-keypads-and-clickers/
 translation_of: ../../de/hardware/reply-interact-mini.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Reply® Interact Mini
@@ -37,7 +37,7 @@ Manufacturer model: Reply® Interact Mini IN1100.
 ## What it is used for
 
 - **Local government:** the standard keypad for CouncilARS™ (councils, county boards, committees)
-- **Member meetings:** with BoardARS™ for resolutions and single elections of up to 5 people; with 4elections™ for more complex elections
+- **Member meetings:** with BoardARS™ for resolutions and single elections of up to 5 people; with AssemblARS™ for more complex elections
 - **Schools, universities, training:** quizzes, class polls and knowledge checks with EdiVote®
 - **Companies:** simple opinion polls and basic votes
 

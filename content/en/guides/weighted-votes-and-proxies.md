@@ -8,14 +8,14 @@ website_url: https://www.replysystems.com/digitise-your-board-votes-board-meetin
 website_urls:
   - https://www.replysystems.com/audience-response-software/
 translation_of: ../../de/ratgeber/gewichtete-stimmen-und-vollmachten.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Weighted votes and proxies
 
 ## Short answer
 
-**Weighted votes** mean that not every vote has the same value, for example by shares, number of members represented or statutory rules. **Proxies** authorise a person to exercise another person's voting right in whole or in part. Both must be set up unambiguously before the vote. Voting systems manage weights per keypad and assign votes to the proxy holder: BoardARS™ handles one weighting, 4elections™ several.
+**Weighted votes** mean that not every vote has the same value, for example by shares, number of members represented or statutory rules. **Proxies** authorise a person to exercise another person's voting right in whole or in part. Both must be set up unambiguously before the vote. Voting systems manage weights per keypad and assign votes to the proxy holder: BoardARS™ handles one weighting, AssemblARS™ several.
 
 ## Weighted votes
 
@@ -49,4 +49,4 @@ Proxies and weights belong in the preparation, not in the running meeting. Chang
 - Audience response software: <https://www.replysystems.com/audience-response-software/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md) · [Majorities and quorums](majorities-and-quorums.md) · [HOAs](../industries/hoa-condominium-associations.md)
+Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [AssemblARS™](../solutions/assemblars-general-meetings.md) · [Majorities and quorums](majorities-and-quorums.md) · [HOAs](../industries/hoa-condominium-associations.md)

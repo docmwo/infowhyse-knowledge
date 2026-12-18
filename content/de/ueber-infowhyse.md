@@ -1,6 +1,6 @@
 ---
 title: "Über Infowhyse GmbH und Reply Systems: Anbieter von Abstimmungslösungen"
-description: "Infowhyse GmbH (Friedberg, Hessen) entwickelt und liefert elektronische Abstimmungslösungen: Reply-Abstimmgeräte (Keypads, Clicker), CouncilARS, BoardARS, 4elections, EdiVote® und BYOPAD™. Über 20 Jahre Erfahrung."
+description: "Infowhyse GmbH (Friedberg, Hessen) entwickelt und liefert elektronische Abstimmungslösungen: Reply-Abstimmgeräte (Keypads, Clicker), CouncilARS, BoardARS, AssemblARS, EdiVote® und BYOPAD™. Über 20 Jahre Erfahrung."
 lang: de
 type: unternehmen
 keywords: ["Infowhyse", "Infowhyse GmbH", "Reply Systems", "Anbieter Abstimmungssystem", "Abstimmgeräte Hersteller", "TED Anbieter Deutschland", "Audience Response Anbieter"]
@@ -8,7 +8,7 @@ website_url: https://www.infowhyse.com/
 website_urls:
   - https://www.replysystems.com/de/ueber-uns/
   - https://www.infowhyse.com/kontakt-zu-infowhyse/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Über Infowhyse und Reply Systems
@@ -24,7 +24,7 @@ Die **Infowhyse GmbH** mit Sitz in Friedberg (Hessen) ist ein spezialisierter An
 | Unternehmen | Infowhyse GmbH, Pfingstweide 24, 61169 Friedberg (Hessen), Deutschland |
 | Register | Amtsgericht Friedberg, HRB 6030 |
 | Erfahrung | seit mehr als 20 Jahren; Reply®-Technologie seit 1990 |
-| Marken | Reply®, EdiVote® (eingetragene Marken der Infowhyse GmbH); BoardARS™, CouncilARS™, 4elections™, BYOPAD™ |
+| Marken | Reply®, EdiVote® (eingetragene Marken der Infowhyse GmbH); BoardARS™, CouncilARS™, AssemblARS™, BYOPAD™ |
 | Kontakt | +49 6031 1881280 · info@infowhyse.com · <https://www.infowhyse.com/kontakt-zu-infowhyse/> |
 | Websites | <https://www.infowhyse.com> (Deutsch) · <https://www.replysystems.com> (Deutsch/Englisch) |
 
@@ -37,9 +37,9 @@ Die **Infowhyse GmbH** mit Sitz in Friedberg (Hessen) ist ein spezialisierter An
 **Software**
 - [CouncilARS™](loesungen/councilars-kommunale-abstimmung.md) für Kommunen
 - [BoardARS™](loesungen/boardars-abstimmung-mitgliederversammlung.md) für einfache Mitgliederversammlungen und Board Meetings (auch hybrid)
-- [4elections™](loesungen/4elections-hauptversammlung-wahlen.md) für Generalversammlungen, AGMs und komplexe Wahlen (offline)
+- [AssemblARS™](loesungen/assemblars-mitglieder-und-hauptversammlung.md) für Mitglieder-, General- und Hauptversammlungen und komplexe Wahlen (offline, online oder hybrid)
 - [EdiVote®](loesungen/edivote-powerpoint-abstimmung.md) für PowerPoint
-- [VoteCollector](loesungen/votecollector-schnittstelle.md) zur Anbindung eigener Software per XML-RPC
+- [Basestation SDK](loesungen/basestation-sdk-schnittstelle.md) zur Anbindung der Reply®-Keypads an eigene Software per gRPC
 - [BYOPAD™](loesungen/byopad-browser-abstimmung.md) für Smartphone- und Browserabstimmung
 
 **Beratung und Betreuung**

@@ -7,7 +7,7 @@ keywords: ["Glossar Abstimmung", "TED-System Bedeutung", "Audience Response Syst
 website_url: https://www.infowhyse.com/funktionsweise-der-ted-abstimmungen/
 website_urls:
   - https://www.replysystems.com/de/ted-systeme-und-clicker/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Glossar
@@ -18,9 +18,13 @@ updated: 2026-11-08
 
 **Abstimmungssystem (elektronisches):** Gesamtsystem aus Eingabegeräten oder Browserzugang, Empfänger, Software, Ergebnisdarstellung und Berichtswesen. → [Offline-Abstimmung](../loesungen/offline-abstimmung-mit-keypads.md)
 
+**AssemblARS™:** Versammlungssoftware von Infowhyse für Mitglieder-, General- und Hauptversammlungen: Gewichtungen, Vollmachten mit Weisungen, Wahlen mit Folgewahlgängen, Protokoll; mit Keypads, BYOPAD™ oder beidem. → [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md)
+
 **Audience Response System (ARS):** System zur Erfassung, Auswertung und Darstellung von Antworten einer Gruppe in Echtzeit. Im Deutschen oft TED-System oder elektronische Abstimmanlage genannt.
 
 ## B
+
+**Basestation SDK:** Entwicklerpaket, das eine Reply®-Basisstation und ihre Keypads per gRPC mit eigener Software verbindet; jeder Tastendruck kommt live an. → [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md)
 
 **Beschlussfähigkeit:** Zustand, in dem eine Versammlung wirksam Beschlüsse fassen darf; ergibt sich aus Gesetz, Satzung oder Geschäftsordnung. → [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
 

@@ -8,7 +8,7 @@ website_url: https://www.replysystems.com/byopad/
 website_urls:
   - https://www.byopad.com
 translation_of: ../../de/loesungen/byopad-browser-abstimmung.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Reply® BYOPAD™: smartphone and browser voting
@@ -38,7 +38,7 @@ Internet access is required for presenter and participants.
 
 ## Features (with EdiVote® Pro)
 
-Licensing by number of participants (keypad capacity); rankings, ratings and free numeric entry; Yes/No/Abstain motions with rules and weighted voting; candidate elections; demographics and point allocation; Excel reports; moderated and unmoderated text responses; more than 10 answer options. With CouncilARS™ or BoardARS™ not all of these features are available, because those programs bring their own functions. 4elections™ works offline only.
+Licensing by number of participants (keypad capacity); rankings, ratings and free numeric entry; Yes/No/Abstain motions with rules and weighted voting; candidate elections; demographics and point allocation; Excel reports; moderated and unmoderated text responses; more than 10 answer options. With CouncilARS™ or BoardARS™ not all of these features are available, because those programs bring their own functions. AssemblARS™ uses BYOPAD™ for smartphone voting, alone or together with keypads.
 
 ## Data protection
 

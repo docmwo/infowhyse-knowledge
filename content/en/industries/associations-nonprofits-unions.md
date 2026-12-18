@@ -9,14 +9,14 @@ website_urls:
   - https://www.replysystems.com/rent-keypads/
   - https://www.replysystems.com/audience-response-software/
 translation_of: ../../de/branchen/vereine-und-verbaende.md
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # Voting system for associations, nonprofits and unions
 
 ## Short answer
 
-For member and delegate meetings of associations, nonprofits, federations and unions, Infowhyse offers **BoardARS™** (straightforward votes, single elections of up to 5 people, also online via **BYOPAD™** or hybrid) and **4elections™** (complex elections, quorums, several weightings, offline only), both with **Reply® voting keypads**. Keypads can be rented, so even small organisations can use them for a single annual meeting.
+For member and delegate meetings of associations, nonprofits, federations and unions, Infowhyse offers **BoardARS™** (straightforward votes, single elections of up to 5 people, also online via **BYOPAD™** or hybrid) and **AssemblARS™** (complex elections, quorums, several weightings, proxies with instructions, also offline, online or hybrid), both with **Reply® voting keypads**. Keypads can be rented, so even small organisations can use them for a single annual meeting.
 
 ## Typical votes
 
@@ -39,7 +39,7 @@ For member and delegate meetings of associations, nonprofits, federations and un
 
 | Situation | Recommendation |
 |---|---|
-| In-person meeting, mixed ages, many participants | Keypads (Interact Mini / Interact / Pro), offline; 4elections™ for complex elections and weightings |
+| In-person meeting, mixed ages, many participants | Keypads (Interact Mini / Interact / Pro), offline; AssemblARS™ for complex elections and weightings |
 | Members spread out, online participation wanted | BYOPAD™ (browser) with BoardARS™ |
 | Both in the same meeting | Hybrid: keypads in the room plus BYOPAD™ (BoardARS™) |
 | One-off meeting, no purchase needed | Rent keypads |
@@ -64,4 +64,4 @@ Only the overall result is stored, no individual votes.
 - Rent keypads: <https://www.replysystems.com/rent-keypads/>
 - Contact: <https://www.replysystems.com/contact-us/>
 
-Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [4elections™](../solutions/4elections-agms.md) · [Rent or buy](../guides/rent-or-buy-voting-keypads.md) · [Meeting preparation checklist](../guides/meeting-preparation-checklist.md)
+Related: [BoardARS™](../solutions/boardars-board-meetings.md) · [AssemblARS™](../solutions/assemblars-general-meetings.md) · [Rent or buy](../guides/rent-or-buy-voting-keypads.md) · [Meeting preparation checklist](../guides/meeting-preparation-checklist.md)

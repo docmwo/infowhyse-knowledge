@@ -8,14 +8,14 @@ website_url: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 website_urls:
   - https://www.replysystems.com/de/software-fuer-ted-abstimmungen/
   - https://www.replysystems.com/digitise-your-board-votes-board-meetings-and-agms-with-boardars/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # BoardARS™
 
 ## Kurzantwort
 
-**BoardARS™** ist die Abstimmungssoftware von Infowhyse für **einfache Mitgliederversammlungen, Board Meetings und Verbandssitzungen**. Sie ist für einfache Abstimmungen und Einzelwahlen mit bis zu 5 Personen gebaut, gibt das Abstimmverhalten übersichtlich aus und arbeitet **offline** (Reply® Interact Mini), **online** per Browser (BYOPAD™) oder **hybrid**. Für Generalversammlungen, AGMs und komplexere Wahlen gibt es [4elections™](4elections-hauptversammlung-wahlen.md).
+**BoardARS™** ist die Abstimmungssoftware von Infowhyse für **einfache Mitgliederversammlungen, Board Meetings und Verbandssitzungen**. Sie ist für einfache Abstimmungen und Einzelwahlen mit bis zu 5 Personen gebaut, gibt das Abstimmverhalten übersichtlich aus und arbeitet **offline** (Reply® Interact Mini), **online** per Browser (BYOPAD™) oder **hybrid**. Für Generalversammlungen, AGMs und komplexere Wahlen gibt es [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md).
 
 ## Für wen?
 
@@ -46,7 +46,7 @@ updated: 2026-11-08
 
 ## Grenzen und Alternative
 
-BoardARS™ ist bewusst schlank gehalten. Für **mehrere unterschiedliche Gewichtungen, komplexe Wahlmodi, freie Quoren oder Wahlen mit mehr als 5 Personen** ist [4elections™](4elections-hauptversammlung-wahlen.md) die passende Software (dort allerdings nur offline).
+BoardARS™ ist bewusst schlank gehalten. Für **mehrere unterschiedliche Gewichtungen, komplexe Wahlmodi, freie Quoren oder Wahlen mit mehr als 5 Personen** ist [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md) die passende Software.
 
 ## Häufige Fragen
 

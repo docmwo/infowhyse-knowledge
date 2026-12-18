@@ -8,14 +8,14 @@ website_url: https://www.infowhyse.com/abstimmsystem-powerpoint/
 website_urls:
   - https://www.infowhyse.com/abstimmloesungen/
   - https://www.replysystems.com/de/edivote-pro-software/
-updated: 2026-11-08
+updated: 2026-12-18
 ---
 
 # Abstimmungssystem für Jurys, Wettbewerbe und Preisgerichte
 
 ## Kurzantwort
 
-Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder Rangfolgen und wollen das Ergebnis sofort, fair und dokumentiert. Mit **Reply®-Abstimmgeräten** und **EdiVote®** geben Jurymitglieder ihre Bewertung per Tastendruck ab, unabhängig voneinander und ohne Beeinflussung durch die anderen. EdiVote® unterstützt **Bewertungen, Rankings, Multiple Choice und freie numerische Eingabe**, wertet Gruppen aus und erzeugt Excel-Berichte. Für individuelle Wertungsregeln oder eigene Grafik gibt es den [VoteCollector](../loesungen/votecollector-schnittstelle.md).
+Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder Rangfolgen und wollen das Ergebnis sofort, fair und dokumentiert. Mit **Reply®-Abstimmgeräten** und **EdiVote®** geben Jurymitglieder ihre Bewertung per Tastendruck ab, unabhängig voneinander und ohne Beeinflussung durch die anderen. EdiVote® unterstützt **Bewertungen, Rankings, Multiple Choice und freie numerische Eingabe**, wertet Gruppen aus und erzeugt Excel-Berichte. Für individuelle Wertungsregeln oder eigene Grafik gibt es das [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md).
 
 ## Typische Einsatzfälle
 
@@ -41,7 +41,7 @@ Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder R
 |---|---|
 | Jury von wenigen Personen | [Reply® Interact](../hardware/reply-interact.md) (10 Tasten, bis 10er-Skala) oder Interact Mini (5er-Skala) |
 | Publikumsvoting parallel | Keypads oder [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) |
-| Show mit eigener Grafik und Wertungsregeln | [VoteCollector](../loesungen/votecollector-schnittstelle.md) |
+| Show mit eigener Grafik und Wertungsregeln | [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md) |
 | Geheime Einzelwahl unter Kandidaten (bis 5) | [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md) |
 
 ## Mehr Informationen
