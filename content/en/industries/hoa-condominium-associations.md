@@ -14,7 +14,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-In homeowners' associations (HOAs), condominium associations and other owners' associations, a vote often does not count equally: depending on the governing documents, it may be weighted by **unit, ownership share or square footage**, and many owners vote **by proxy**. **BoardARS™** assigns a weight to each keypad and shows the **head count and the weighted result side by side**. For several different weightings or complex quorums, [AssemblARS™](../solutions/assemblars-general-meetings.md) is the right tool. Keypads can be rented for the annual meeting.
+In homeowners' associations (HOAs), condominium associations and other owners' associations, a vote often does not count equally: depending on the governing documents, it may be weighted by unit, ownership share or square footage, and many owners vote by proxy. BoardARS™ assigns a weight to each keypad and shows the head count and the weighted result side by side. For several different weightings or complex quorums, [AssemblARS™](../solutions/assemblars-general-meetings.md) is the right tool. Keypads can be rented for the annual meeting.
 
 ## Typical votes
 
@@ -26,10 +26,10 @@ In homeowners' associations (HOAs), condominium associations and other owners' a
 
 ## Why electronic voting helps here
 
-- **Weighted counts** by hand are slow and error-prone, especially with proxies.
-- **Quorum** must be known before each vote; it changes as owners arrive or leave.
-- **Secret ballots** for board elections protect neighbours from pressure.
-- **Instant, documented results** reduce disputes after the meeting.
+- Weighted counts by hand are slow and error-prone, especially with proxies.
+- Quorum must be known before each vote; it changes as owners arrive or leave.
+- Secret ballots for board elections protect neighbours from pressure.
+- Instant, documented results reduce disputes after the meeting.
 
 ## How it works
 

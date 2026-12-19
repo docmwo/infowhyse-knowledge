@@ -15,23 +15,23 @@ updated: 2026-12-11
 
 ## Short answer
 
-For works council and staff council meetings, employee assemblies and all-hands town halls, use **BoardARS™** with **Reply® keypads** for resolutions and motions, and **EdiVote®** for anonymous pulse checks and live polls inside a presentation. Both work without internet, which helps on industrial sites and in corporate networks with restrictions. Other locations can join via BYOPAD™.
+For works council and staff council meetings, employee assemblies and all-hands town halls, use BoardARS™ with Reply® keypads for resolutions and motions, and EdiVote® for anonymous pulse checks and live polls inside a presentation. Both work without internet, which helps on industrial sites and in corporate networks with restrictions. Other locations can join via BYOPAD™.
 
 ## Typical uses
 
-- **Resolutions in works council or staff representative meetings:** result and attendance documented
-- **Employee assemblies:** votes on motions, opinion polls
-- **All-hands meetings and town halls:** anonymous questions about mood and priorities
-- **Union local meetings** and youth or trainee representatives
-- **Multi-site meetings** with remote members
+- Resolutions in works council or staff representative meetings: result and attendance documented
+- Employee assemblies: votes on motions, opinion polls
+- All-hands meetings and town halls: anonymous questions about mood and priorities
+- Union local meetings and youth or trainee representatives
+- Multi-site meetings with remote members
 
 ## Requirements
 
-- **Anonymity** for pulse checks and secret votes
-- **Traceability** for resolutions
-- **Independence from company IT policies and Wi-Fi**
-- **Easy to use** without training
-- **Data protection:** results stay local; secret votes store totals only
+- Anonymity for pulse checks and secret votes
+- Traceability for resolutions
+- Independence from company IT policies and Wi-Fi
+- Easy to use without training
+- Data protection: results stay local; secret votes store totals only
 
 ## Recommended setup
 

@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-The **Basestation SDK** from Infowhyse connects a **Reply® base station and its keypads** to **your own software**. A small Windows service talks to the base station over USB and exposes a **gRPC API**: your application starts votes through it and receives **every keypress live** with keypad ID, value and time. The service does not count, weight or check voting rights; scoring, rules and graphics stay in your software. That makes it a fit for TV and event productions, integrators and companies with their own voting or graphics software.
+The Basestation SDK from Infowhyse connects a Reply® base station and its keypads to your own software. A small Windows service talks to the base station over USB and exposes a gRPC API: your application starts votes through it and receives every keypress live with keypad ID, value and time. The service does not count, weight or check voting rights; scoring, rules and graphics stay in your software.
 
 ## Who is it for?
 
@@ -31,7 +31,7 @@ Your application ──gRPC (HTTP/2)──► BasestationService ──USB──
   (any language)  ◄── live votes ──   (port 50051)
 ```
 
-1. The **Basestation Manager** handles the licence, starts the service and shows its log. Or your own installer starts the service from the command line.
+1. The Basestation Manager handles the licence, starts the service and shows its log. Or your own installer starts the service from the command line.
 2. Your application connects the base station (`ConnectUSB`) and starts a vote.
 3. `StreamSingleVotes` delivers each input as it arrives; a changed answer arrives again and the latest value counts.
 4. `StopVote` ends the vote and returns the final value per keypad. The service then forgets the votes.
@@ -53,11 +53,11 @@ Per-vote options: answers can be changed, keypad secrecy mode, options shown as 
 
 ## Development
 
-- **API:** gRPC over HTTP/2 without TLS (h2c), contract `BaseConnectionUSB.proto` (proto3). Standard gRPC tooling generates clients for C#, Python, Java, Go, Node.js, C++, Kotlin and more.
-- **Samples:** complete clients in C# (.NET 6 or later) and Python; integration guide and API reference in English and German.
-- **Try without code:** console test client from the Manager; gRPC reflection for `grpcurl` or `grpcui`.
-- **Develop without hardware:** **simulation mode** (`ConnectSimulation`) replaces the base station with simulated keypads that answer with random values through the same streams and results; 10 keypads without a licence.
-- **Weighting, attendance, secrecy** and result rules live in your application, e.g. with a keypad ID → weight table.
+- API: gRPC over HTTP/2 without TLS (h2c), contract `BaseConnectionUSB.proto` (proto3). Standard gRPC tooling generates clients for C#, Python, Java, Go, Node.js, C++, Kotlin and more.
+- Samples: complete clients in C# (.NET 6 or later) and Python; integration guide and API reference in English and German.
+- Try without code: console test client from the Manager; gRPC reflection for `grpcurl` or `grpcui`.
+- Develop without hardware: simulation mode (`ConnectSimulation`) replaces the base station with simulated keypads that answer with random values through the same streams and results; 10 keypads without a licence.
+- Weighting, attendance, secrecy and result rules live in your application, e.g. with a keypad ID → weight table.
 
 ## Licence
 
@@ -67,7 +67,7 @@ Per-vote options: answers can be changed, keypad secrecy mode, options shown as 
 | Valid until | a date or no expiry; the Manager warns 30 days ahead |
 | Base station | must be allowed by the licence |
 
-The licence comes as a file (`.arslicense`) or a key and is checked **offline** by digital signature, so the PC needs no internet. Without a valid licence only simulation mode runs. An AssemblARS licence does not cover the SDK.
+The licence comes as a file (`.arslicense`) or a key and is checked offline by digital signature, so the PC needs no internet. Without a valid licence only simulation mode runs. An AssemblARS licence does not cover the SDK.
 
 ## Requirements
 

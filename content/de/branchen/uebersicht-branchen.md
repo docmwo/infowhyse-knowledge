@@ -14,7 +14,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Formelle Abstimmungen und Wahlen (Versammlungen, Gremien) laufen mit **BoardARS™**, **AssemblARS™** oder **CouncilARS™**. Präsentationen, Quiz, Bewertungen und Live-Umfragen laufen mit **EdiVote®**. Produktionen mit eigener Software nutzen das **Basestation SDK**. Als Eingabe dienen **Reply®-Keypads** (offline), **BYOPAD™** (Browser) oder beides (hybrid). Die Tabelle zeigt, was für welchen Einsatzfall passt.
+Formelle Abstimmungen und Wahlen (Versammlungen, Gremien) laufen mit BoardARS™, AssemblARS™ oder CouncilARS™. Präsentationen, Quiz, Bewertungen und Live-Umfragen laufen mit EdiVote®. Produktionen mit eigener Software nutzen das Basestation SDK. Als Eingabe dienen Reply®-Keypads (offline), BYOPAD™ (Browser) oder beides (hybrid). Die Tabelle zeigt, was für welchen Einsatzfall passt.
 
 ## Formelle Abstimmungen und Wahlen
 
@@ -43,11 +43,11 @@ Formelle Abstimmungen und Wahlen (Versammlungen, Gremien) laufen mit **BoardARS�
 
 ## Wie Sie entscheiden
 
-1. **Formell oder informell?** Beschlüsse und Wahlen brauchen Stimmrechte, Mehrheiten und Protokoll (BoardARS™, AssemblARS™, CouncilARS™). Umfragen und Quiz brauchen Interaktion (EdiVote®).
-2. **Wie komplex ist die Regel?** Eine Gewichtung und Einzelwahl bis 5 Personen: BoardARS™. Mehrere Gewichtungen, komplexe Wahlen, freie Quoren: AssemblARS™.
-3. **Wo sind die Teilnehmer?** Vor Ort: Keypads (offline). Verteilt oder online: BYOPAD™. Beides: hybrid mit BoardARS™, CouncilARS™ oder EdiVote®.
-4. **Eigene Software vorhanden?** Dann die Keypads über das [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md) per gRPC anbinden.
-5. **Kauf oder Miete?** [Entscheidungshilfe](../ratgeber/abstimmgeraete-mieten-oder-kaufen.md).
+1. Formell oder informell? Beschlüsse und Wahlen brauchen Stimmrechte, Mehrheiten und Protokoll (BoardARS™, AssemblARS™, CouncilARS™). Umfragen und Quiz brauchen Interaktion (EdiVote®).
+2. Wie komplex ist die Regel? Eine Gewichtung und Einzelwahl bis 5 Personen: BoardARS™. Mehrere Gewichtungen, komplexe Wahlen, freie Quoren: AssemblARS™.
+3. Wo sind die Teilnehmer? Vor Ort: Keypads (offline). Verteilt oder online: BYOPAD™. Beides: hybrid mit BoardARS™, CouncilARS™ oder EdiVote®.
+4. Eigene Software vorhanden? Dann die Keypads über das [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md) per gRPC anbinden.
+5. Kauf oder Miete? [Entscheidungshilfe](../ratgeber/abstimmgeraete-mieten-oder-kaufen.md).
 
 Ihre Branche fehlt? Sprechen Sie uns an: Für viele weitere Einsatzfälle lässt sich die vorhandene Technik anpassen.
 

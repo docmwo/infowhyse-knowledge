@@ -15,7 +15,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-An electronic vote is decided in the preparation, not on the day. The biggest sources of error are rarely technical; they are unclear procedures, misread bylaws and missing organisation. Settle **voting rights, proxies, majorities, registration and documentation** before the meeting and run a **test**.
+Whether an electronic vote goes smoothly depends mostly on the preparation. Most errors come from unclear procedures, misread bylaws and missing organisation, and fewer from the technology. Settle voting rights, proxies, majorities, registration and documentation before the meeting and run a test.
 
 ## Checklist
 

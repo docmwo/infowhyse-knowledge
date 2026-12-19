@@ -14,7 +14,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Das Reply® Interact Mini ist ein kreditkartengroßes Funk-Abstimmgerät mit **5 Eingabetasten** und LCD-Display. Es eignet sich für alle Sitzungen und Versammlungen, bei denen höchstens 5 Antwortmöglichkeiten benötigt werden (z. B. Ja / Nein / Enthaltung, A–E, Quiz). Auf dem Display sieht jeder Teilnehmer, ob seine Stimme erfolgreich übertragen wurde und was er eingegeben hat.
+Das Reply® Interact Mini ist ein kreditkartengroßes Funk-Abstimmgerät mit 5 Eingabetasten und LCD-Display. Es passt zu Sitzungen und Versammlungen, in denen höchstens 5 Antwortmöglichkeiten gebraucht werden, etwa Ja / Nein / Enthaltung, A bis E oder ein Quiz. Das Display zeigt jedem Teilnehmer, was er eingegeben hat und ob die Stimme angekommen ist.
 
 ## Technische Daten
 
@@ -35,10 +35,10 @@ Hersteller-Kurzübersicht: Reply® Interact Mini IN1100.
 
 ## Wofür wird es eingesetzt?
 
-- **Kommunale Gremien:** Das Interact Mini ist das Standardgerät für CouncilARS™ (Gemeinderat, Stadtrat, Kreistag).
-- **Mitgliederversammlungen:** Mit BoardARS™ für Beschlüsse und Einzelwahlen bis 5 Personen; mit AssemblARS™ für komplexere Wahlen.
-- **Schulen, Hochschulen, Schulungen:** Quiz, Klassenumfragen und Wissensabfragen mit EdiVote®.
-- **Unternehmen:** einfache Meinungsbilder und Basisabstimmungen.
+- Kommunale Gremien: Das Interact Mini ist das Standardgerät für CouncilARS™ (Gemeinderat, Stadtrat, Kreistag).
+- Mitgliederversammlungen: Mit BoardARS™ für Beschlüsse und Einzelwahlen bis 5 Personen; mit AssemblARS™ für komplexere Wahlen.
+- Schulen, Hochschulen, Schulungen: Quiz, Klassenumfragen und Wissensabfragen mit EdiVote®.
+- Unternehmen: einfache Meinungsbilder und Basisabstimmungen.
 
 Wenn mehr als 5 Antwortoptionen nötig sind, siehe [Reply® Interact](reply-interact.md) mit 10 Tasten.
 

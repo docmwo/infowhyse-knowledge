@@ -14,22 +14,22 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Sinfonieorchester, Opernhäuser, Theater und andere Kulturbetriebe entscheiden regelmäßig in Gremien: bei **Probespielen** (Jurys bewerten Kandidaten), in der **Orchesterversammlung** (Wahl von Orchestervorstand und Vertretern, Beschlüsse) und in Ensembleversammlungen. Mit **Reply®-Abstimmgeräten** und **BoardARS™** lässt sich das **diskret, schnell und dokumentiert** erledigen: Jeder stimmt für sich per Tastendruck, geheime Abstimmungen speichern nur das Gesamtergebnis, und das Protokoll entsteht automatisch.
+Sinfonieorchester, Opernhäuser, Theater und andere Kulturbetriebe entscheiden regelmäßig in Gremien: bei Probespielen (Jurys bewerten Kandidaten), in der Orchesterversammlung (Wahl von Orchestervorstand und Vertretern, Beschlüsse) und in Ensembleversammlungen. Mit Reply®-Abstimmgeräten und BoardARS™ stimmt jeder für sich per Tastendruck ab. Geheime Abstimmungen speichern nur das Gesamtergebnis, und das Protokoll entsteht automatisch.
 
 ## Typische Einsatzfälle
 
-- **Probespiel:** Die Jury gibt nach jeder Runde ihr Votum ab (Weiterkommen, Ablehnung, Bewertung), unabhängig voneinander und ohne Beeinflussung durch andere Jurymitglieder.
-- **Orchesterversammlung:** Wahl des Orchestervorstands, von Vertretern und Delegierten; Beschlüsse zu Anträgen
-- **Ensemble- und Betriebsversammlungen** in Theatern und Opernhäusern
-- **Auswahlverfahren** für Stellen, Stipendien und Preise ([Jurys und Wettbewerbe](jurys-wettbewerbe-preisgerichte.md))
-- **Vereinsversammlungen** von Fördervereinen und Chören ([Vereine und Verbände](vereine-und-verbaende.md))
+- Probespiel: Die Jury gibt nach jeder Runde ihr Votum ab (Weiterkommen, Ablehnung, Bewertung), unabhängig voneinander und ohne Beeinflussung durch andere Jurymitglieder.
+- Orchesterversammlung: Wahl des Orchestervorstands, von Vertretern und Delegierten; Beschlüsse zu Anträgen
+- Ensemble- und Betriebsversammlungen in Theatern und Opernhäusern
+- Auswahlverfahren für Stellen, Stipendien und Preise ([Jurys und Wettbewerbe](jurys-wettbewerbe-preisgerichte.md))
+- Vereinsversammlungen von Fördervereinen und Chören ([Vereine und Verbände](vereine-und-verbaende.md))
 
 ## Warum Keypads hier passen
 
-- **Diskretion:** Keine Zurufe, kein Handzeichen, keine Beeinflussung
-- **Unabhängig von WLAN und Netz** in Probesälen, Foyers und Konzerthäusern
-- **Sofortiges Ergebnis** für Jurysprecher oder Versammlungsleitung
-- **Kein Smartphone-Lärm oder Bildschirmlicht** im Probespielraum
+- Diskretion: Keine Zurufe, kein Handzeichen, keine Beeinflussung
+- Unabhängig von WLAN und Netz in Probesälen, Foyers und Konzerthäusern
+- Sofortiges Ergebnis für Jurysprecher oder Versammlungsleitung
+- Kein Smartphone-Lärm oder Bildschirmlicht im Probespielraum
 - Geräte lassen sich mieten, wenn nur wenige Probespiele oder Versammlungen im Jahr anstehen
 
 ## Empfohlene Technik

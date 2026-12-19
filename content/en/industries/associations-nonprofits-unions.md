@@ -16,7 +16,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-For member and delegate meetings of associations, nonprofits, federations and unions, Infowhyse offers **BoardARS™** (straightforward votes, single elections of up to 5 people, also online via **BYOPAD™** or hybrid) and **AssemblARS™** (complex elections, quorums, several weightings, proxies with instructions, also offline, online or hybrid), both with **Reply® voting keypads**. Keypads can be rented, so even small organisations can use them for a single annual meeting.
+For member and delegate meetings of associations, nonprofits, federations and unions, Infowhyse offers BoardARS™ (straightforward votes, single elections of up to 5 people, also online via BYOPAD™ or hybrid) and AssemblARS™ (complex elections, quorums, several weightings, proxies with instructions, also offline, online or hybrid), both with Reply® voting keypads. Keypads can be rented, so even small organisations can use them for a single annual meeting.
 
 ## Typical votes
 
@@ -28,12 +28,12 @@ For member and delegate meetings of associations, nonprofits, federations and un
 
 ## What associations expect from a system
 
-- **Clear voting rights:** who may vote and who is excluded on certain items (for example board members when their own actions are approved)
-- **Proxies and delegate votes**, sometimes weighted by the number of members represented
-- **Secret ballots** for elections, open votes on motions
-- **Fast, accurate counting** instead of hands and paper ballots
-- **Documentation** for the minutes
-- **Usable by all ages**, also without smartphone experience
+- Clear voting rights: who may vote and who is excluded on certain items (for example board members when their own actions are approved)
+- Proxies and delegate votes, sometimes weighted by the number of members represented
+- Secret ballots for elections, open votes on motions
+- Fast, accurate counting instead of hands and paper ballots
+- Documentation for the minutes
+- Usable by all ages, also without smartphone experience
 
 ## Recommended setup
 

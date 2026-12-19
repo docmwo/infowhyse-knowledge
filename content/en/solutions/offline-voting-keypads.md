@@ -16,19 +16,19 @@ updated: 2026-12-11
 
 ## Short answer
 
-A wireless voting system (also called an audience response system, clicker system or, in German-speaking countries, a TED system) consists of radio keypads, a base station (receiver) and software on a PC. It works **without internet and without Wi-Fi**: votes travel by radio to the base station and on to the PC, which shows the result immediately.
+A wireless voting system (also called an audience response system, clicker system or, in German-speaking countries, a TED system) consists of radio keypads, a base station (receiver) and software on a PC. It works without internet and without Wi-Fi: votes travel by radio to the base station and on to the PC, which shows the result immediately.
 
 ## How it works
 
-1. **Participants vote** on their Reply® keypad. One button press is enough; the last button pressed counts, and pressing the same button again changes nothing.
-2. **The data is sent encrypted by radio** to the Reply® base station. The keypad receives a confirmation that the input arrived.
-3. **The base station passes the answers to the software** on the PC, which shows the result at once to the presenter or the group (projector, screen).
+1. Participants vote on their Reply® keypad. One button press is enough; the last button pressed counts, and pressing the same button again changes nothing.
+2. The data is sent encrypted by radio to the Reply® base station. The keypad receives a confirmation that the input arrived.
+3. The base station passes the answers to the software on the PC, which shows the result at once to the presenter or the group (projector, screen).
 
 Results can be shown as the group total, individual answers, demographic breakdowns, scores or team rankings.
 
 ## Why offline?
 
-For legally relevant or time-critical votes, reliability, data protection and availability matter most:
+For legally relevant or time-critical votes, offline voting has these advantages:
 
 - independent of Wi-Fi, mobile networks and the venue's IT policies
 - no smartphone distraction (email, messaging)

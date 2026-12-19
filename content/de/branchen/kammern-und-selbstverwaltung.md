@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Kammern (Industrie-, Handwerks-, Ärzte-, Apotheker-, Rechtsanwaltskammern u. a.), Versorgungswerke, Kassenvereinigungen und ähnliche Organisationen der Selbstverwaltung tagen in **Vollversammlungen, Delegierten- und Vertreterversammlungen** mit Anträgen, Wahlen und Haushaltsbeschlüssen. Dafür eignen sich **BoardARS™** (Standardversammlungen) oder **[AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md)** (komplexe Wahlen, freie Quoren, mehrere Gewichtungen) mit **Reply®-Abstimmgeräten**. Bei zugeschalteten Mitgliedern hilft BYOPAD™ (mit BoardARS™ oder AssemblARS™).
+Kammern (Industrie-, Handwerks-, Ärzte-, Apotheker-, Rechtsanwaltskammern u. a.), Versorgungswerke, Kassenvereinigungen und ähnliche Organisationen der Selbstverwaltung tagen in Vollversammlungen, Delegierten- und Vertreterversammlungen mit Anträgen, Wahlen und Haushaltsbeschlüssen. Dafür eignen sich BoardARS™ (Standardversammlungen) oder [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) (komplexe Wahlen, freie Quoren, mehrere Gewichtungen) mit Reply®-Abstimmgeräten. Bei zugeschalteten Mitgliedern hilft BYOPAD™ (mit BoardARS™ oder AssemblARS™).
 
 ## Typische Abstimmungen
 
@@ -26,11 +26,11 @@ Kammern (Industrie-, Handwerks-, Ärzte-, Apotheker-, Rechtsanwaltskammern u. a.
 
 ## Anforderungen
 
-- **Wahlberechtigte und Stimmrechte** nach Wahlgruppen, teils mit Gewichtung
-- **Geheime Wahlen** mit mehreren Wahlgängen, freie Quoren
-- **Große Versammlungen** mit mehreren hundert Teilnehmern
-- **Nachweis und Protokoll** für Rechtsaufsicht und Mitglieder
-- **Zuverlässigkeit** unabhängig vom Netz im Tagungshaus
+- Wahlberechtigte und Stimmrechte nach Wahlgruppen, teils mit Gewichtung
+- Geheime Wahlen mit mehreren Wahlgängen, freie Quoren
+- Große Versammlungen mit mehreren hundert Teilnehmern
+- Nachweis und Protokoll für Rechtsaufsicht und Mitglieder
+- Betrieb unabhängig vom Netz im Tagungshaus
 
 ## Empfohlene Technik
 

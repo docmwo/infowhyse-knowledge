@@ -15,27 +15,27 @@ updated: 2026-12-11
 
 ## Short answer
 
-**EdiVote®** is a PowerPoint add-in that turns slides into live votes, quizzes and polls. Participants answer with **Reply® keypads** or **smartphones (BYOPAD™)**, and results appear in the presentation immediately. It works with Microsoft PowerPoint for Windows from version 2016 up to Office 365 (not the browser-only version and not Office for Mac).
+EdiVote® is a PowerPoint add-in that turns slides into live votes, quizzes and polls. Participants answer with Reply® keypads or smartphones (BYOPAD™), and results appear in the presentation immediately. It works with Microsoft PowerPoint for Windows from version 2016 up to Office 365 (not the browser-only version and not Office for Mac).
 
 ## Features
 
 - Voting types: participant answers, multiple choice, ranking, ratings, free numeric entry
 - Quizzes for individuals or teams
 - Participant groups and demographics
-- Advanced Microsoft Excel reports
-- Full PowerPoint integration; a demo (authoring) mode supports up to 5 keypads
+- Reports as Microsoft Excel files
+- Questions are ordinary slides; a demo (authoring) mode supports up to 5 keypads
 - Compatible with all Reply® Interact keypads and BYOPAD™
 
 ## Typical uses
 
-- **Classrooms and universities:** quizzes, learning games, quick class polls; reports show what students know and what needs revision
-- **Corporate training, coaching and consulting:** live polls, knowledge checks, anonymous feedback, strategy workshops
-- **Conferences and medical education (CME):** audience questions, knowledge checks, opinion polls
-- **Decision support at meetings and shareholder resolutions**
+- Classrooms and universities: quizzes, learning games, quick class polls; reports show what students know and what needs revision
+- Corporate training, coaching and consulting: live polls, knowledge checks, anonymous feedback, strategy workshops
+- Conferences and medical education (CME): audience questions, knowledge checks, opinion polls
+- Decision support at meetings and shareholder resolutions
 
 ## Why keypads in training?
 
-No distraction from email or messengers, no dependence on internet or Wi-Fi, instant and precise results, simple to use.
+Keypads don't distract with email or messengers and don't depend on internet or Wi-Fi. Results appear as soon as the vote closes, and the keypads are simple to use.
 
 ## Recommended keypads
 

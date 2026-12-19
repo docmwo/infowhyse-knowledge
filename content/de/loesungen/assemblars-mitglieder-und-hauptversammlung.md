@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-**AssemblARS™** ist die Versammlungssoftware von Infowhyse für **Mitglieder-, Delegierten-, General- und Hauptversammlungen**. Sie verwaltet Teilnehmer, **mehrere Gewichtungen** (z. B. Köpfe und Anteile), **Vollmachten mit Weisungen** und die Tagesordnung, führt **Beschlüsse, Meinungsbilder, Wahlen und Einzelwahlen** durch und erzeugt am Ende ein **Protokoll als PDF oder Markdown** samt Audit-Log. Abgestimmt wird mit **Reply®-Keypads** über die Basisstation (ohne Internet), mit **Smartphones über BYOPAD™** oder mit beidem gleichzeitig. AssemblARS läuft auf dem eigenen Windows-PC; alle Daten einer Versammlung liegen in einer verschlüsselten Projektdatei.
+AssemblARS™ ist die Versammlungssoftware von Infowhyse für Mitglieder-, Delegierten-, General- und Hauptversammlungen. Sie verwaltet Teilnehmer, mehrere Gewichtungen (z. B. Köpfe und Anteile), Vollmachten mit Weisungen und die Tagesordnung, führt Beschlüsse, Meinungsbilder, Wahlen und Einzelwahlen durch und erzeugt am Ende ein Protokoll als PDF oder Markdown samt Audit-Log. Abgestimmt wird mit Reply®-Keypads über die Basisstation (ohne Internet), mit Smartphones über BYOPAD™ oder mit beidem gleichzeitig. AssemblARS läuft auf dem eigenen Windows-PC; alle Daten einer Versammlung liegen in einer verschlüsselten Projektdatei.
 
 ## Für wen?
 
@@ -24,7 +24,7 @@ updated: 2026-12-18
 - Kammern, Versorgungswerke und Vertreterversammlungen mit Wahlen über mehrere Wahlgänge
 - Eigentümer- und Flächenverbände, bei denen Köpfe und Anteile parallel zählen
 
-AssemblARS ist **keine Mitgliederverwaltung**: Die Teilnehmerliste wird aus Excel oder CSV übernommen oder direkt erfasst.
+AssemblARS ist keine Mitgliederverwaltung: Die Teilnehmerliste wird aus Excel oder CSV übernommen oder direkt erfasst.
 
 ## Funktionen
 
@@ -54,7 +54,7 @@ Für jeden Beschluss wird festgelegt, was 100 % sind und welche Mehrheit gilt.
 | Alle Anwesenden | alle Anwesenden, auch wer nicht abgestimmt hat |
 | Alle Stimmberechtigten | alle, auch die Abwesenden |
 
-Wählbare Mehrheiten: einfache, absolute, Zweidrittel-, Dreiviertelmehrheit, Einstimmigkeit oder ein freier Prozentwert („mindestens“ oder „mehr als“). Bei mehreren Gewichtungen lassen sich Basis und Mehrheit je Gewichtung abweichend einstellen. Ein **Präsenzquorum** für die Versammlung oder je Punkt warnt, wenn die Beschlussfähigkeit fehlt; ob sie erreicht war, steht im Protokoll. Welche Mehrheit gilt, bestimmen Gesetz und Satzung, nicht das Programm (keine Rechtsberatung). → [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
+Wählbare Mehrheiten: einfache, absolute, Zweidrittel-, Dreiviertelmehrheit, Einstimmigkeit oder ein freier Prozentwert („mindestens“ oder „mehr als“). Bei mehreren Gewichtungen lassen sich Basis und Mehrheit je Gewichtung abweichend einstellen. Ein Präsenzquorum für die Versammlung oder je Punkt warnt, wenn die Beschlussfähigkeit fehlt; ob sie erreicht war, steht im Protokoll. Welche Mehrheit gilt, bestimmen Gesetz und Satzung, nicht das Programm (keine Rechtsberatung). → [Mehrheiten und Quoren](../ratgeber/mehrheiten-und-quoren.md)
 
 ## Vollmachten und Weisungen
 
@@ -90,13 +90,13 @@ An BYOPAD™ gehen nur Geräte-ID und PIN, nie Namen oder Stimmgewichte. Mehrfac
 
 ## Ablauf am Versammlungstag
 
-1. **Vorbereitung:** Teilnehmer, Gewichtungen, Tagesordnung und Abstimmungen anlegen; Probe in der Simulation oder mit echten Geräten, danach das Projekt zurücksetzen.
-2. **Start:** Vote Service Manager (Dienste für Basisstation und BYOPAD™), Server im Startfenster, Projekt im Browser öffnen, Geräte verbinden, Tastentest.
-3. **Einlass:** Registrierung erfasst Anwesenheit und Keypad je Person; ohne Einlasskontrolle Registrierung per Tastendruck.
-4. **Je Tagesordnungspunkt:** Zeigen → Start → Stopp → Vorschau prüfen → Ergebnis zeigen.
-5. **Danach:** Protokoll und Audit-Log herunterladen, Projekt schließen, Projektdatei sichern.
+1. Vorbereitung: Teilnehmer, Gewichtungen, Tagesordnung und Abstimmungen anlegen; Probe in der Simulation oder mit echten Geräten, danach das Projekt zurücksetzen.
+2. Start: Vote Service Manager (Dienste für Basisstation und BYOPAD™), Server im Startfenster, Projekt im Browser öffnen, Geräte verbinden, Tastentest.
+3. Einlass: Registrierung erfasst Anwesenheit und Keypad je Person; ohne Einlasskontrolle Registrierung per Tastendruck.
+4. Je Tagesordnungspunkt: Zeigen → Start → Stopp → Vorschau prüfen → Ergebnis zeigen.
+5. Danach: Protokoll und Audit-Log herunterladen, Projekt schließen, Projektdatei sichern.
 
-Fehlerhafte Abstimmungen werden **für ungültig erklärt** und bleiben nachvollziehbar im Protokoll; ein defektes Keypad lässt sich während der Abstimmung tauschen, solange die Person noch nicht abgestimmt hat.
+Fehlerhafte Abstimmungen werden für ungültig erklärt und bleiben nachvollziehbar im Protokoll; ein defektes Keypad lässt sich während der Abstimmung tauschen, solange die Person noch nicht abgestimmt hat.
 
 ## Sicherheit und Datenschutz
 

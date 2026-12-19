@@ -14,7 +14,7 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Dieser Vergleich stellt drei Reply® Interact-Abstimmgeräte gegenüber. Für **kommunale Gremien und einfache Abstimmungen** genügt das *Interact Mini* (5 Tasten). Für **Versammlungen, Schulungen und Quiz** mit mehr Antwortoptionen ist das *Interact* (10 Tasten) passend. Für **große Hauptversammlungen und Wahlen** empfiehlt sich das *Interact Pro* (Akku, ca. 100 m).
+Für kommunale Gremien und einfache Abstimmungen genügt das Reply® Interact Mini mit 5 Tasten. Wer in Versammlungen, Schulungen oder beim Quiz mehr Antwortoptionen braucht, nimmt das Interact mit 10 Tasten. Für große Hauptversammlungen und Wahlen ist das Interact Pro gedacht, mit Akku und rund 100 m Reichweite.
 
 ## Vergleichstabelle
 

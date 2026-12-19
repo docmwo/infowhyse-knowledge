@@ -15,21 +15,21 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Für Kongresse, Fachkonferenzen, Pharma-Veranstaltungen und CME-Fortbildungen (Continuing Medical Education) verbindet **EdiVote®** Live-Abfragen mit PowerPoint. Das Publikum antwortet per **Reply®-Keypad** oder **Smartphone (BYOPAD™)**. Ergebnisse erscheinen sofort in der Präsentation und lassen sich als Excel-Bericht auswerten.
+Für Kongresse, Fachkonferenzen, Pharma-Veranstaltungen und CME-Fortbildungen (Continuing Medical Education) verbindet EdiVote® Live-Abfragen mit PowerPoint. Das Publikum antwortet per Reply®-Keypad oder Smartphone (BYOPAD™). Ergebnisse erscheinen sofort in der Präsentation und lassen sich als Excel-Bericht auswerten.
 
 ## Typische Einsatzzwecke
 
-- **Wissenschecks vor und nach einem Vortrag:** Lernerfolg sichtbar machen
-- **Fallabstimmungen** in Symposien und Workshops
-- **Meinungsbilder** und Publikumsfragen ohne Mikrofonlogistik
-- **Anonymes Feedback** zu Sessions und Referenten
-- **Quiz** und Gamification für Teilnehmerbindung
-- **Auswertung nach Gruppen**, z. B. nach Fachrichtung (demografische Auswertung)
+- Wissenschecks vor und nach einem Vortrag: Lernerfolg sichtbar machen
+- Fallabstimmungen in Symposien und Workshops
+- Meinungsbilder und Publikumsfragen ohne Mikrofonlogistik
+- Anonymes Feedback zu Sessions und Referenten
+- Quiz und Gamification für Teilnehmerbindung
+- Auswertung nach Gruppen, z. B. nach Fachrichtung (demografische Auswertung)
 
 ## Anforderungen
 
 - Antwort in Sekunden, auch bei hunderten Teilnehmern
-- Zuverlässig auch bei überlastetem Hotel-WLAN
+- Funktioniert auch, wenn das Hotel-WLAN überlastet ist
 - Anonymität der Antworten, wo nötig
 - Einbindung in bestehende Foliensätze der Referenten
 - Berichte für Veranstalter und Sponsoren
@@ -49,7 +49,7 @@ Empfehlung: bei Fachkongressen oft gemischt (Keypads im Saal, BYOPAD™ für Onl
 ## Praktische Hinweise
 
 - EdiVote® läuft mit PowerPoint für Windows (ab 2016 bis Office 365, keine Browser-Version, nicht Mac); bei Referenten mit Mac-Rechnern rechtzeitig klären.
-- Geräte können für Kongresse **gemietet** werden.
+- Geräte können für Kongresse gemietet werden.
 - Ein Testlauf vor der Veranstaltung reduziert Risiko; wir bereiten Präsentationen und Abläufe gemeinsam mit dem Veranstalter vor.
 
 ## Mehr Informationen

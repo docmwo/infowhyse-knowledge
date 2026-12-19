@@ -15,11 +15,11 @@ updated: 2026-12-18
 
 ## Short answer
 
-**Reply® BYOPAD™** ("Bring Your Own Pad") is Infowhyse's browser-based voting tool: participants vote on a smartphone, tablet or laptop **without an app, download or installation**. It works on site, online or **hybrid** together with Reply® keypads, so in-person and remote participants vote into **one result**.
+Reply® BYOPAD™ ("Bring Your Own Pad") is Infowhyse's browser-based voting tool: participants vote on a smartphone, tablet or laptop without an app, download or installation. It works on site, online or hybrid together with Reply® keypads, so in-person and remote participants vote into one result.
 
 ## How it works
 
-1. The presenter starts a BYOPAD™ session in EdiVote® and sets an **event code**.
+1. The presenter starts a BYOPAD™ session in EdiVote® and sets an event code.
 2. Participants open the voting page (`byopad.online`) and enter the code, or scan a QR code.
 3. Questions appear on their device; votes are captured and displayed in the presentation instantly.
 
@@ -27,14 +27,14 @@ Internet access is required for presenter and participants.
 
 ## Session types
 
-- **Anonymous**, without password
-- **Anonymous with session password**
-- **Identified login** with an individual password per participant (password list as CSV)
+- Anonymous, without password
+- Anonymous with session password
+- Identified login with an individual password per participant (password list as CSV)
 
 ## Display modes
 
-- **Virtual keypad** (full, like a Reply® Interact) or as a Yes/No/Abstain keypad
-- **Live mode:** question and answer options are shown on the phone
+- Virtual keypad (full, like a Reply® Interact) or as a Yes/No/Abstain keypad
+- Live mode: question and answer options are shown on the phone
 
 ## Features (with EdiVote® Pro)
 

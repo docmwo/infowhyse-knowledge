@@ -16,21 +16,21 @@ updated: 2026-09-26
 
 ## Kurzantwort
 
-**CouncilARS™** ist die Abstimmungssoftware von Infowhyse für Gemeinderäte, Stadträte, Kreistage und Ausschüsse. Sie unterstützt **offene, namentliche, nicht namentliche und geheime Abstimmungen**, arbeitet **ohne Internet und ohne Cloud** lokal auf einem Windows-PC und ist in über **80 Kommunen** im Einsatz. Die Stimmabgabe erfolgt per Funk mit Reply®-Abstimmgeräten (Standard: [Reply® Interact Mini](../hardware/reply-interact-mini.md)), online per Browser oder hybrid.
+CouncilARS™ ist die Abstimmungssoftware von Infowhyse für Gemeinderäte, Stadträte, Kreistage und Ausschüsse. Sie unterstützt offene, namentliche, nicht namentliche und geheime Abstimmungen, arbeitet ohne Internet und ohne Cloud lokal auf einem Windows-PC und ist in über 80 Kommunen im Einsatz. Die Stimmabgabe erfolgt per Funk mit Reply®-Abstimmgeräten (Standard: [Reply® Interact Mini](../hardware/reply-interact-mini.md)), online per Browser oder hybrid.
 
-## Das Problem, das CouncilARS löst
+## Warum Kommunen elektronisch abstimmen
 
-In größeren Sitzungssälen ist das Abstimmungsergebnis per Handzeichen schwer festzustellen: Mitglieder verlassen unbemerkt den Saal, heben die Hand nicht sichtbar oder vergessen abzustimmen. Am Ende passt die Zahl der Anwesenden nicht zur Summe der Stimmen. Bei Livestreams kommt hinzu, dass für Zuschauer kaum nachvollziehbar ist, wie einzelne Mitglieder abgestimmt haben. CouncilARS macht das Ergebnis für Ratsmitglieder, Zuhörer und Livestream-Zuschauer transparent sichtbar.
+In größeren Sitzungssälen ist das Abstimmungsergebnis per Handzeichen schwer festzustellen: Mitglieder verlassen unbemerkt den Saal, heben die Hand nicht sichtbar oder vergessen abzustimmen. Am Ende passt die Zahl der Anwesenden nicht zur Summe der Stimmen. Bei Livestreams kommt hinzu, dass für Zuschauer kaum nachvollziehbar ist, wie einzelne Mitglieder abgestimmt haben. Mit CouncilARS sehen Ratsmitglieder, Zuhörer und Livestream-Zuschauer das Ergebnis direkt auf Beamer oder Bildschirm.
 
 ## Funktionen
 
-- **Abstimmungsarten:** offen, namentlich, nicht namentlich, geheim
-- **Betriebsarten:** Präsenz (Funk-Abstimmgeräte), online (Browser, [BYOPAD™](byopad-browser-abstimmung.md)), hybrid
-- **Import der Tagesordnung:** Beschlussvorlagen-Überschriften aus Somacos und SD.NET; Import per Word-Dokument für Allris und More-Rubin (weitere Systeme laut Website: SessionNet)
-- **Wortmeldungen und Anträge** lassen sich über die Abstimmgeräte erfassen
-- **Berichte:** Screenshot, PDF und Textdatei; das Gesamtergebnis wird immer protokolliert. Optional werden Fraktionsverhalten (nicht bei geheimen Abstimmungen) und individuelles Abstimmverhalten (nur bei namentlichen Abstimmungen) festgehalten.
-- **Stimmänderung** während der laufenden Abstimmung möglich, optional mit Bestätigung per SEND-Taste
-- **Visualisierung:** Ergebnisse in Echtzeit auf Beamer oder Bildschirm, auch für den Livestream
+- Abstimmungsarten: offen, namentlich, nicht namentlich, geheim
+- Betriebsarten: Präsenz (Funk-Abstimmgeräte), online (Browser, [BYOPAD™](byopad-browser-abstimmung.md)), hybrid
+- Import der Tagesordnung: Beschlussvorlagen-Überschriften aus Somacos und SD.NET; Import per Word-Dokument für Allris und More-Rubin (weitere Systeme laut Website: SessionNet)
+- Wortmeldungen und Anträge lassen sich über die Abstimmgeräte erfassen
+- Berichte: Screenshot, PDF und Textdatei; das Gesamtergebnis wird immer protokolliert. Optional werden Fraktionsverhalten (nicht bei geheimen Abstimmungen) und individuelles Abstimmverhalten (nur bei namentlichen Abstimmungen) festgehalten.
+- Stimmänderung während der laufenden Abstimmung möglich, optional mit Bestätigung per SEND-Taste
+- Visualisierung: Ergebnisse in Echtzeit auf Beamer oder Bildschirm, auch für den Livestream
 
 ## Datenschutz und Technik
 

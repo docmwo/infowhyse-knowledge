@@ -16,7 +16,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-At annual general meetings (AGMs), cooperative general meetings and shareholder meetings, what matters is **weighted votes, shares, quorums, proxies and complete documentation**. Infowhyse provides **AssemblARS™** with **Reply® Interact Pro** or **Interact** keypads: several weightings (for example heads and shares), freely selectable majorities and quorums, proxies with voting instructions, complex elections with further ballots, minutes and an audit log. Members vote offline on keypads, on smartphones (BYOPAD™) or both at once. For simpler meetings there is BoardARS™.
+At annual general meetings (AGMs), cooperative general meetings and shareholder meetings, what matters is weighted votes, shares, quorums, proxies and complete documentation. Infowhyse provides AssemblARS™ with Reply® Interact Pro or Interact keypads: several weightings (for example heads and shares), freely selectable majorities and quorums, proxies with voting instructions, complex elections with further ballots, minutes and an audit log. Members vote offline on keypads, on smartphones (BYOPAD™) or both at once. For simpler meetings there is BoardARS™.
 
 ## Typical votes
 
@@ -27,12 +27,12 @@ At annual general meetings (AGMs), cooperative general meetings and shareholder 
 
 ## Special requirements
 
-- **Shares or voting rights** differ; one vote does not count the same for everyone
-- **Proxies and voting instructions** must be recorded before the meeting starts
-- **The quorum changes** as participants arrive or leave
-- **Individual exclusions** from certain votes
-- **Documentation** per resolution for the chair, the notary or company secretary and the minutes
-- **Large attendance** and big halls: range and channel planning
+- Shares or voting rights differ; one vote does not count the same for everyone
+- Proxies and voting instructions must be recorded before the meeting starts
+- The quorum changes as participants arrive or leave
+- Individual exclusions from certain votes
+- Documentation per resolution for the chair, the notary or company secretary and the minutes
+- Large attendance and big halls: range and channel planning
 
 ## What the system does
 
@@ -50,8 +50,8 @@ In Infowhyse's experience, most errors do not come from the technology but from 
 
 ## Recommended setup
 
-- **In person:** [Reply® Interact Pro](../products/reply-interact-pro.md) (rechargeable, about 100 m range, candidate elections) or [Interact](../products/reply-interact.md)
-- **Hybrid:** AssemblARS™ counts keypads and smartphones via [BYOPAD™](../solutions/byopad-browser-voting.md) in the same vote (BYOPAD™ needs internet access). Cumulative votes for one candidate work with keypads only.
+- In person: [Reply® Interact Pro](../products/reply-interact-pro.md) (rechargeable, about 100 m range, candidate elections) or [Interact](../products/reply-interact.md)
+- Hybrid: AssemblARS™ counts keypads and smartphones via [BYOPAD™](../solutions/byopad-browser-voting.md) in the same vote (BYOPAD™ needs internet access). Cumulative votes for one candidate work with keypads only.
 
 ## More information
 

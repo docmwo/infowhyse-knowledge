@@ -14,17 +14,17 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-**EdiVote®** ist ein PowerPoint-Add-In von Infowhyse für interaktive Präsentationen. Fragen werden direkt in die Folien eingebaut; das Publikum antwortet per Reply®-Abstimmgerät oder Smartphone ([BYOPAD™](byopad-browser-abstimmung.md)), und die Ergebnisse erscheinen live in der Präsentation. Unterstützt wird Microsoft PowerPoint für Windows ab Version 2016 bis Office 365 (nicht die reine Browser-Variante und nicht Office für Mac).
+EdiVote® ist ein PowerPoint-Add-In von Infowhyse für interaktive Präsentationen. Fragen werden direkt in die Folien eingebaut; das Publikum antwortet per Reply®-Abstimmgerät oder Smartphone ([BYOPAD™](byopad-browser-abstimmung.md)), und die Ergebnisse erscheinen live in der Präsentation. Unterstützt wird Microsoft PowerPoint für Windows ab Version 2016 bis Office 365 (nicht die reine Browser-Variante und nicht Office für Mac).
 
 ## Funktionen
 
-- **Abstimmungsarten:** Teilnehmerantworten, Multiple Choice, Ranking, Bewertungen, freie numerische Eingabe
-- **Quiz** für einzelne Teilnehmer oder Teams, mit Punktevergabe und Team-Rangliste
-- **Teilnehmergruppen** und demografische Auswertung
-- **Erweiterte Microsoft-Excel-Berichte** mit Einblicken und Analysen
-- **Nahtlose Integration:** Fragen sind Folien; die Präsentation läuft wie gewohnt, ein Farbpunkt zeigt, ob die Abstimmung offen (grün) oder geschlossen (blau) ist
+- Abstimmungsarten: Teilnehmerantworten, Multiple Choice, Ranking, Bewertungen, freie numerische Eingabe
+- Quiz für einzelne Teilnehmer oder Teams, mit Punktevergabe und Team-Rangliste
+- Teilnehmergruppen und demografische Auswertung
+- Berichte als Microsoft-Excel-Datei
+- Fragen sind normale Folien: Die Präsentation läuft wie gewohnt, ein Farbpunkt zeigt, ob die Abstimmung offen (grün) oder geschlossen (blau) ist
 - Kompatibel mit allen Reply® Interact-Geräten sowie [BYOPAD™](byopad-browser-abstimmung.md)
-- **Demo-Modus** (Authoring) mit bis zu 5 Keypads zum Ausprobieren
+- Demo-Modus (Authoring) mit bis zu 5 Keypads zum Ausprobieren
 
 ## Typische Einsatzfälle
 

@@ -15,7 +15,7 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Bei Bürgerversammlungen, Einwohnerversammlungen, Bürgerräten, Planungsworkshops und Bürgerdialogen machen **Live-Umfragen** Meinungen sofort sichtbar, ohne dass sich einzelne Personen exponieren müssen. Mit **EdiVote®** in PowerPoint stellen Moderatoren Fragen, die Anwesenden antworten anonym per **Reply®-Keypad** oder **Smartphone (BYOPAD™)**. Die Ergebnisse erscheinen live und lassen sich **nach Gruppen** (z. B. Altersklasse oder Ortsteil) auswerten.
+Bei Bürgerversammlungen, Einwohnerversammlungen, Bürgerräten, Planungsworkshops und Bürgerdialogen machen Live-Umfragen Meinungen sofort sichtbar, ohne dass sich einzelne Personen exponieren müssen. Mit EdiVote® in PowerPoint stellen Moderatoren Fragen, die Anwesenden antworten anonym per Reply®-Keypad oder Smartphone (BYOPAD™). Die Ergebnisse erscheinen live und lassen sich nach Gruppen (z. B. Altersklasse oder Ortsteil) auswerten.
 
 ## Typische Einsatzfälle
 
@@ -27,11 +27,11 @@ Bei Bürgerversammlungen, Einwohnerversammlungen, Bürgerräten, Planungsworksho
 
 ## Anforderungen
 
-- **Anonymität und niedrige Hemmschwelle:** jeder kann ehrlich antworten
-- **Sofortige Sichtbarkeit** der Ergebnisse für das Plenum
-- **Auswertung nach Gruppen**, z. B. demografische Merkmale (Cross-Tab)
-- **Einfache Bedienung** für alle Altersgruppen
-- **Hybrid:** Zuschaltung von Menschen, die nicht vor Ort sein können
+- Anonymität und niedrige Hemmschwelle: jeder kann ehrlich antworten
+- Sofortige Sichtbarkeit der Ergebnisse für das Plenum
+- Auswertung nach Gruppen, z. B. demografische Merkmale (Cross-Tab)
+- Einfache Bedienung für alle Altersgruppen
+- Hybrid: Zuschaltung von Menschen, die nicht vor Ort sein können
 
 ## Empfohlene Technik
 

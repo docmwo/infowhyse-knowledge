@@ -17,7 +17,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-This overview compares three Reply® Interact keypads. **Interact Mini** (5 buttons) suits councils, schools and simple votes. **Interact** (10 buttons) covers meetings, training, quizzes and elections. **Interact Pro** (rechargeable, about 100 m range) is made for large AGMs and elections.
+The Reply® Interact Mini with 5 buttons suits councils, schools and simple votes. The Interact with 10 buttons is used for meetings, training, quizzes and elections. For large AGMs and elections there is the Interact Pro, which is rechargeable and has a range of about 100 m.
 
 ## Comparison
 

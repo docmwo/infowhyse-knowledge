@@ -15,22 +15,22 @@ updated: 2026-12-11
 
 ## Short answer
 
-Trainers, coaches and consultants use **EdiVote®**, a PowerPoint add-in, together with **Reply® keypads** for live polls, knowledge checks, quizzes, and team and group results. Excel reports are created automatically.
+Trainers, coaches and consultants use EdiVote®, a PowerPoint add-in, together with Reply® keypads for live polls, knowledge checks, quizzes, and team and group results. Excel reports are created automatically.
 
 ## Typical uses
 
-- **Employee training:** check what has been learned and build consensus
-- **Coaching and feedback rounds:** anonymous ratings and pulse checks for honest feedback
-- **Strategy and leadership workshops:** team decisions
-- **Conferences and client presentations:** direct audience participation
-- **Knowledge checks:** quizzes for individuals or teams
+- Employee training: check what has been learned and build consensus
+- Coaching and feedback rounds: anonymous ratings and pulse checks for honest feedback
+- Strategy and leadership workshops: team decisions
+- Conferences and client presentations: direct audience participation
+- Knowledge checks: quizzes for individuals or teams
 
 ## Why keypads instead of smartphones?
 
-- **Less distraction:** no email, messaging or social media during the vote
-- **No internet or Wi-Fi needed:** no risk from unstable networks or a client's IT restrictions
-- **Instant, precise results** without delays
-- **Simple to use** without apps or menus
+- Less distraction: no email, messaging or social media during the vote
+- No internet or Wi-Fi needed: no risk from unstable networks or a client's IT restrictions
+- Results as soon as the vote closes
+- Simple to use without apps or menus
 
 If smartphones are preferred, for example in a webinar, [BYOPAD™](../solutions/byopad-browser-voting.md) is available.
 

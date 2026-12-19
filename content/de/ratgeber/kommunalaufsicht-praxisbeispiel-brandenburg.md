@@ -29,20 +29,20 @@ Die Verwaltung stellte der Kommunalaufsicht des Landkreises dazu mehrere Fragen.
 
 ## Antworten der Kommunalaufsicht (Zusammenfassung)
 
-1. **Grundsätzlich zulässig:** Der Einsatz elektronischer Abstimmungsgeräte könne zugestimmt werden, wenn die genannten Rahmenbedingungen eingehalten werden.
-2. **Offene Abstimmung:** Die Anzeige des Ergebnisses sei aus Sicht der Aufsicht zwingend erforderlich, um dem Grundsatz der offenen Abstimmung zu entsprechen.
-3. **Geheime Wahlen:** Für geheime Wahlen würde diese Visualisierung gegen die Geheimheit der Wahl verstoßen. Bei geheimen Wahlen sei daher das übliche Verfahren mit Stimmzetteln anzuwenden, oder es sei eine Briefwahl im Nachgang durchzuführen.
-4. **Speicherung:** Nach dem Wortlaut der Kommunalverfassung seien nur Tonaufzeichnungen zur Erleichterung der Niederschrift gestattet. Eine Speicherung der Abstimmungsergebnisse sei nicht zulässig und nicht erforderlich, wenn die Vorsitzende das Ergebnis verkündet und dies auf der Tonaufzeichnung festgehalten wird.
-5. **Livestream:** Ein ungespeicherter Livestream sei zulässig, wenn die Geschäftsordnung dies regelt oder alle anwesenden Mitglieder zustimmen. Die kurzfristige Übertragung des Abstimmungsergebnisses sei zulässig; im Interesse der Transparenz (und für gehörlose Nutzer) werde empfohlen, das Ergebnis auch im Livestream zu zeigen. Für Beschäftigte der Verwaltung, die mit erfasst werden, seien schriftliche Einwilligungen ratsam, ebenso für Einwohner, deren Wortbeitrag übertragen wird.
-6. **Hybride Teilnahme:** Der Grundsatz der Präsenzsitzung bleibe bestehen; die Teilnahme per Video sei auf begründeten Antrag möglich. Eine Höchstzahl per Quorum könne nicht festgesetzt werden; Näheres kann die Geschäftsordnung regeln.
+1. Grundsätzlich zulässig: Der Einsatz elektronischer Abstimmungsgeräte könne zugestimmt werden, wenn die genannten Rahmenbedingungen eingehalten werden.
+2. Offene Abstimmung: Die Anzeige des Ergebnisses sei aus Sicht der Aufsicht zwingend erforderlich, um dem Grundsatz der offenen Abstimmung zu entsprechen.
+3. Geheime Wahlen: Für geheime Wahlen würde diese Visualisierung gegen die Geheimheit der Wahl verstoßen. Bei geheimen Wahlen sei daher das übliche Verfahren mit Stimmzetteln anzuwenden, oder es sei eine Briefwahl im Nachgang durchzuführen.
+4. Speicherung: Nach dem Wortlaut der Kommunalverfassung seien nur Tonaufzeichnungen zur Erleichterung der Niederschrift gestattet. Eine Speicherung der Abstimmungsergebnisse sei nicht zulässig und nicht erforderlich, wenn die Vorsitzende das Ergebnis verkündet und dies auf der Tonaufzeichnung festgehalten wird.
+5. Livestream: Ein ungespeicherter Livestream sei zulässig, wenn die Geschäftsordnung dies regelt oder alle anwesenden Mitglieder zustimmen. Die kurzfristige Übertragung des Abstimmungsergebnisses sei zulässig; im Interesse der Transparenz (und für gehörlose Nutzer) werde empfohlen, das Ergebnis auch im Livestream zu zeigen. Für Beschäftigte der Verwaltung, die mit erfasst werden, seien schriftliche Einwilligungen ratsam, ebenso für Einwohner, deren Wortbeitrag übertragen wird.
+6. Hybride Teilnahme: Der Grundsatz der Präsenzsitzung bleibe bestehen; die Teilnahme per Video sei auf begründeten Antrag möglich. Eine Höchstzahl per Quorum könne nicht festgesetzt werden; Näheres kann die Geschäftsordnung regeln.
 
 ## Was Gremien daraus mitnehmen können
 
-- **Rechtsgrundlage vorab klären:** Kommunalverfassung und Geschäftsordnung des Landes und des Gremiums prüfen, bevor ein System eingeführt wird.
-- **Datenspeicherung:** Vorab festlegen, welche Daten die Software speichert und wie lange; die Einstellung der Software an die Rechtslage anpassen.
-- **Geheime Wahlen** getrennt von offenen Abstimmungen planen.
-- **Livestream und Datenschutz** mit Einwilligungen absichern.
-- **Hybride Teilnahme** über die Geschäftsordnung regeln.
+- Rechtsgrundlage vorab klären: Kommunalverfassung und Geschäftsordnung des Landes und des Gremiums prüfen, bevor ein System eingeführt wird.
+- Datenspeicherung: Vorab festlegen, welche Daten die Software speichert und wie lange; die Einstellung der Software an die Rechtslage anpassen.
+- Geheime Wahlen getrennt von offenen Abstimmungen planen.
+- Livestream und Datenschutz mit Einwilligungen absichern.
+- Hybride Teilnahme über die Geschäftsordnung regeln.
 
 ## Mehr Informationen
 

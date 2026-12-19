@@ -15,14 +15,14 @@ updated: 2026-09-26
 
 ## Kurzantwort
 
-Kommunale Gremien (Gemeinderat, Stadtrat, Stadtverordnetenversammlung, Kreistag, Ausschüsse) nutzen **CouncilARS™** mit **Reply® Interact Mini**: offene, namentliche, nicht namentliche und geheime Abstimmungen, Import der Tagesordnung aus dem Ratsinformationssystem, Protokoll als PDF, kein Internet und keine Cloud. Über 80 Kommunen setzen es ein.
+Kommunale Gremien (Gemeinderat, Stadtrat, Stadtverordnetenversammlung, Kreistag, Ausschüsse) nutzen CouncilARS™ mit Reply® Interact Mini: offene, namentliche, nicht namentliche und geheime Abstimmungen, Import der Tagesordnung aus dem Ratsinformationssystem, Protokoll als PDF, kein Internet und keine Cloud. Über 80 Kommunen setzen es ein.
 
 ## Warum Kommunen elektronisch abstimmen
 
 - In großen Sälen ist das Zählen von Handzeichen fehleranfällig; die Zahl der Anwesenden passt nicht zur Zahl der Stimmen.
-- Bei **Livestreams** ist für Zuschauer kaum ersichtlich, wie abgestimmt wurde.
-- Bei **namentlichen Abstimmungen** und Fraktionsauswertungen spart die Software viel Protokollaufwand.
-- **Hybride Teilnahme** (Video) erfordert, dass zugeschaltete Mitglieder mitstimmen können.
+- Bei Livestreams ist für Zuschauer kaum ersichtlich, wie abgestimmt wurde.
+- Bei namentlichen Abstimmungen und Fraktionsauswertungen spart die Software viel Protokollaufwand.
+- Hybride Teilnahme (Video) erfordert, dass zugeschaltete Mitglieder mitstimmen können.
 
 ## Rechtliche Rahmenbedingungen: was Kommunen klären sollten
 

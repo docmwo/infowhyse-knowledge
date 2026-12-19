@@ -14,16 +14,16 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Mit **EdiVote®** (PowerPoint-Add-In) und **Reply® Interact Mini** (5 Tasten) stellen Lehrende Quizfragen, Klassenumfragen und Lernspiele, die die Klasse sofort per Tastendruck beantwortet. Die Ergebnisse erscheinen direkt, und Berichte zeigen, welche Themen wiederholt werden sollten. Alternativ stimmen Lernende per Smartphone mit BYOPAD™ ab (Online- und Präsenzunterricht).
+Mit EdiVote® (PowerPoint-Add-In) und Reply® Interact Mini (5 Tasten) stellen Lehrende Quizfragen, Klassenumfragen und Lernspiele, die die Klasse sofort per Tastendruck beantwortet. Die Ergebnisse erscheinen direkt, und Berichte zeigen, welche Themen wiederholt werden sollten. Alternativ stimmen Lernende per Smartphone mit BYOPAD™ ab (Online- und Präsenzunterricht).
 
 ## Einsatzmöglichkeiten
 
-- **Quiz und Lernspiele** einzeln oder in Teams
-- **Kurz-Abfragen** am Stundenanfang oder -ende
-- **Lernfortschritt sichtbar machen:** Haben die meisten die richtige Antwort gewählt? Gibt es Wiederholungsbedarf?
-- **Anonyme Meinungsbilder**, damit sich auch zurückhaltende Lernende beteiligen
-- **Vorlesungen und Seminare** in der Hochschule
-- **Gremienarbeit** in Hochschulen (z. B. Senat, Fachschaften): [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md)
+- Quiz und Lernspiele einzeln oder in Teams
+- Kurz-Abfragen am Stundenanfang oder -ende
+- Lernfortschritt sichtbar machen: Haben die meisten die richtige Antwort gewählt? Gibt es Wiederholungsbedarf?
+- Anonyme Meinungsbilder, damit sich auch zurückhaltende Lernende beteiligen
+- Vorlesungen und Seminare in der Hochschule
+- Gremienarbeit in Hochschulen (z. B. Senat, Fachschaften): [BoardARS™](../loesungen/boardars-abstimmung-mitgliederversammlung.md)
 
 ## Warum Keypads im Klassenzimmer?
 

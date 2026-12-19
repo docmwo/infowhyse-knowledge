@@ -12,7 +12,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Welche **Mehrheit** für einen Antrag nötig ist und ab wann eine Versammlung **beschlussfähig** ist, ergibt sich aus Gesetz, Satzung oder Geschäftsordnung, nicht aus der Software. Ein gutes Abstimmungssystem lässt Mehrheiten und Quoren **je Tagesordnungspunkt** einstellen und zeigt die Beschlussfähigkeit laufend an.
+Welche Mehrheit für einen Antrag nötig ist und ab wann eine Versammlung beschlussfähig ist, ergibt sich aus Gesetz, Satzung oder Geschäftsordnung, nicht aus der Software. Ein gutes Abstimmungssystem lässt Mehrheiten und Quoren je Tagesordnungspunkt einstellen und zeigt die Beschlussfähigkeit laufend an.
 
 ## Begriffe
 
@@ -29,9 +29,9 @@ Ob Enthaltungen mitgezählt werden, ist einer der häufigsten Streitpunkte und m
 
 ## Worauf Sie achten sollten
 
-- Für **jeden Antrag** kann eine andere Mehrheit gelten; nicht pauschal „einfache Mehrheit“ einstellen.
-- Beschlussfähigkeit **vor jeder relevanten Abstimmung** prüfen, besonders wenn Teilnehmer kommen oder gehen.
-- Mehrheiten und Quoren **in der Vorbereitung** hinterlegen; Änderungen in der laufenden Versammlung erhöhen das Fehlerrisiko.
+- Für jeden Antrag kann eine andere Mehrheit gelten; nicht pauschal „einfache Mehrheit“ einstellen.
+- Beschlussfähigkeit vor jeder relevanten Abstimmung prüfen, besonders wenn Teilnehmer kommen oder gehen.
+- Mehrheiten und Quoren in der Vorbereitung hinterlegen; Änderungen in der laufenden Versammlung erhöhen das Fehlerrisiko.
 - Gewichtungen und Vollmachten fließen in die Mehrheitsberechnung ein ([Gewichtete Stimmen](gewichtete-stimmen-und-vollmachten.md)).
 
 ## Typische Fehler

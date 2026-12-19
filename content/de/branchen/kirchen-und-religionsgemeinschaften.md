@@ -15,7 +15,7 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Für Kirchengemeinderat, Pfarrgemeinderat, Kirchenvorstand, Gemeindeversammlung, Dekanats- und Kirchenkreisversammlungen sowie Synoden eignet sich **BoardARS™** mit **Reply®-Abstimmgeräten**. Die Geräte sind ohne App und ohne Technikkenntnisse bedienbar, was bei Gremien mit sehr unterschiedlichem Alter wichtig ist. Geheime Abstimmungen, Einzelwahlen bis 5 Personen, Stimmrechtsverwaltung und Protokolle werden unterstützt; Online-Teilnehmer lassen sich per BYOPAD™ zuschalten.
+Für Kirchengemeinderat, Pfarrgemeinderat, Kirchenvorstand, Gemeindeversammlung, Dekanats- und Kirchenkreisversammlungen sowie Synoden eignet sich BoardARS™ mit Reply®-Abstimmgeräten. Die Geräte sind ohne App und ohne Technikkenntnisse bedienbar, was bei Gremien mit sehr unterschiedlichem Alter wichtig ist. Geheime Abstimmungen, Einzelwahlen bis 5 Personen, Stimmrechtsverwaltung und Protokolle werden unterstützt; Online-Teilnehmer lassen sich per BYOPAD™ zuschalten.
 
 ## Typische Abstimmungen
 
@@ -26,11 +26,11 @@ Für Kirchengemeinderat, Pfarrgemeinderat, Kirchenvorstand, Gemeindeversammlung,
 
 ## Anforderungen
 
-- **Einfachste Bedienung** für alle Altersgruppen, große Tasten, Bestätigung der Stimme
-- **Geheime Abstimmung** bei Personenwahlen
-- **Unabhängigkeit vom Netz** in Gemeindehäusern und Kirchen mit schwacher Verbindung
-- **Beschlussfähigkeit und Anwesenheit** nachvollziehbar
-- **Kosten im Blick:** Geräte können für einzelne Versammlungen gemietet werden
+- Einfache Bedienung für alle Altersgruppen, große Tasten, Bestätigung der Stimme
+- Geheime Abstimmung bei Personenwahlen
+- Unabhängigkeit vom Netz in Gemeindehäusern und Kirchen mit schwacher Verbindung
+- Beschlussfähigkeit und Anwesenheit nachvollziehbar
+- Miete möglich: Geräte können für einzelne Versammlungen gemietet werden
 
 ## Empfohlene Technik
 

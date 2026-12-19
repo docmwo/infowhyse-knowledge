@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-The Reply® Interact is a compact, lightweight wireless voting keypad with **10 buttons** and a **5-character display**. It covers most applications: meetings, training, group discussions, class tests, quizzes and elections. It offers more functions than the Interact Mini, such as login with a unique ID, free numeric entry and an election mode.
+The Reply® Interact is a compact, lightweight wireless voting keypad with 10 buttons and a 5-character display. It is used in meetings, training, group discussions, class tests, quizzes and elections. Compared with the Interact Mini it adds functions such as login with a unique ID, free numeric entry and an election mode.
 
 ## Specifications
 
@@ -37,8 +37,7 @@ Manufacturer model: Reply® Interact IN2100.
 
 ## When to choose Interact instead of Mini or Pro
 
-- **More than 5 answer options** or free numeric entry → Interact instead of Interact Mini.
-- **Very large events, candidate elections, rechargeable battery wanted** → [Reply® Interact Pro](reply-interact-pro.md).
+Choose the Interact over the Interact Mini when you need more than 5 answer options or free numeric entry. For very large events, candidate elections or if you want a rechargeable battery, the [Reply® Interact Pro](reply-interact-pro.md) is the better fit.
 
 ## More information
 

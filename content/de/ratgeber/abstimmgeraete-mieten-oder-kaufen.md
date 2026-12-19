@@ -15,7 +15,7 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-**Mieten** lohnt sich bei einzelnen oder seltenen Veranstaltungen (z. B. eine Jahreshauptversammlung, ein Kongress, eine TV-Produktion). **Kaufen** lohnt sich, wenn die Geräte regelmäßig gebraucht werden (z. B. Gremiensitzungen, laufende Schulungen). Infowhyse bietet Reply®-Abstimmgeräte zur Miete und zum Kauf an; Preise werden je nach Anzahl und Zeitraum angeboten.
+Mieten lohnt sich bei einzelnen oder seltenen Veranstaltungen (z. B. eine Jahreshauptversammlung, ein Kongress, eine TV-Produktion). Kaufen lohnt sich, wenn die Geräte regelmäßig gebraucht werden (z. B. Gremiensitzungen, laufende Schulungen). Infowhyse bietet Reply®-Abstimmgeräte zur Miete und zum Kauf an; Preise werden je nach Anzahl und Zeitraum angeboten.
 
 ## Kriterien
 

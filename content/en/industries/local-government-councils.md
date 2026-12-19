@@ -15,14 +15,14 @@ updated: 2026-12-11
 
 ## Short answer
 
-Local government bodies (city and town councils, county boards, district and parish councils, committees) use **CouncilARS™** with **Reply® Interact Mini** keypads: open, named (roll-call), unnamed and secret votes, agenda import, minutes as PDF, no internet and no cloud. More than 80 municipalities use it, including Cheshire East Council in the UK.
+Local government bodies (city and town councils, county boards, district and parish councils, committees) use CouncilARS™ with Reply® Interact Mini keypads: open, named (roll-call), unnamed and secret votes, agenda import, minutes as PDF, no internet and no cloud. More than 80 municipalities use it, including Cheshire East Council in the UK.
 
 ## Why councils vote electronically
 
 - In large chambers, counting raised hands is error-prone; the number of members present does not match the number of votes.
-- On **livestreams**, viewers can hardly see how members voted.
-- For **roll-call votes** and party-group breakdowns, the software saves a lot of minute-taking.
-- **Remote attendance** (video) requires that members joining online can vote too.
+- On livestreams, viewers can hardly see how members voted.
+- For roll-call votes and party-group breakdowns, the software saves a lot of minute-taking.
+- Remote attendance (video) requires that members joining online can vote too.
 
 ## What councils should check first
 

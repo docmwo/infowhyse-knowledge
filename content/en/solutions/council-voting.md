@@ -15,7 +15,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-**CouncilARS™** is Infowhyse's voting software for city councils, district councils and municipal committees. It supports **open, named, unnamed and secret votes**, runs **locally on a Windows PC without internet or cloud**, and is used by more than **80 municipalities**. Councillors vote with **Reply® Interact Mini** keypads, via browser or in hybrid mode.
+CouncilARS™ is Infowhyse's voting software for city councils, district councils and municipal committees. It supports open, named, unnamed and secret votes, runs locally on a Windows PC without internet or cloud, and is used by more than 80 municipalities. Councillors vote with Reply® Interact Mini keypads, via browser or in hybrid mode.
 
 ## Why councils vote electronically
 

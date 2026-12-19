@@ -16,7 +16,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-**AssemblARS™** is Infowhyse's meeting software for **member meetings, delegate assemblies, AGMs and shareholder meetings**. It manages the attendee list, **several weightings** (for example one vote per head and votes by shares), **proxies with voting instructions** and the agenda, runs **motions, polls, multi-seat elections and candidate-by-candidate elections**, and produces **minutes as PDF or Markdown** plus an audit log. Members vote with **Reply® keypads** through the base station (no internet needed), with **smartphones via BYOPAD™**, or with both at once. AssemblARS runs on your own Windows PC, and each meeting is stored in an encrypted project file.
+AssemblARS™ is Infowhyse's meeting software for member meetings, delegate assemblies, AGMs and shareholder meetings. It manages the attendee list, several weightings (for example one vote per head and votes by shares), proxies with voting instructions and the agenda, runs motions, polls, multi-seat elections and candidate-by-candidate elections, and produces minutes as PDF or Markdown plus an audit log. Members vote with Reply® keypads through the base station (no internet needed), with smartphones via BYOPAD™, or with both at once. AssemblARS runs on your own Windows PC, and each meeting is stored in an encrypted project file.
 
 ## Who is it for?
 
@@ -25,7 +25,7 @@ updated: 2026-12-18
 - Professional bodies and conventions with elections over several ballots
 - HOAs and owners' associations where heads and shares count side by side
 
-AssemblARS is **not a membership database**: you import the attendee list from Excel or CSV or enter it directly.
+AssemblARS is not a membership database: you import the attendee list from Excel or CSV or enter it directly.
 
 ## Features
 
@@ -55,7 +55,7 @@ For each motion you set what counts as 100 % and which majority applies.
 | All present | everyone present, including those who did not vote |
 | All eligible | all voting members, including those absent |
 
-Available majorities: simple, absolute, two-thirds, three-quarters, unanimous, or a custom percentage ("at least" or "more than"). With several weightings, basis and majority can differ per weighting. A **quorum** for the meeting or per agenda item warns when it is not met, and the minutes record whether it was. Which majority applies is set by your bylaws and the law, not by the software (not legal advice). → [Majorities and quorums](../guides/majorities-and-quorums.md)
+Available majorities: simple, absolute, two-thirds, three-quarters, unanimous, or a custom percentage ("at least" or "more than"). With several weightings, basis and majority can differ per weighting. A quorum for the meeting or per agenda item warns when it is not met, and the minutes record whether it was. Which majority applies is set by your bylaws and the law, not by the software (not legal advice). → [Majorities and quorums](../guides/majorities-and-quorums.md)
 
 ## Proxies and instructions
 
@@ -91,13 +91,13 @@ BYOPAD™ only receives keypad ID and PIN, never names or voting weights. Cumula
 
 ## On the day
 
-1. **Before:** set up attendees, weightings, agenda and votes; rehearse in simulation or with real keypads, then reset the project.
-2. **Start-up:** Vote Service Manager (services for base station and BYOPAD™), start the server, open the project in the browser, connect devices, run a key test.
-3. **Check-in:** the registration desk records attendance and the keypad per person, or members check in by pressing a key.
-4. **Each agenda item:** Show → Start → Stop → check preview → Show result.
-5. **After:** download minutes and audit log, close the project, back up the project file.
+1. Before: set up attendees, weightings, agenda and votes; rehearse in simulation or with real keypads, then reset the project.
+2. Start-up: Vote Service Manager (services for base station and BYOPAD™), start the server, open the project in the browser, connect devices, run a key test.
+3. Check-in: the registration desk records attendance and the keypad per person, or members check in by pressing a key.
+4. Each agenda item: Show → Start → Stop → check preview → Show result.
+5. After: download minutes and audit log, close the project, back up the project file.
 
-A faulty vote is **declared invalid** and stays traceable in the minutes; a broken keypad can be swapped mid-vote as long as its holder has not voted yet.
+A faulty vote is declared invalid and stays traceable in the minutes; a broken keypad can be swapped mid-vote as long as its holder has not voted yet.
 
 ## Security and data protection
 

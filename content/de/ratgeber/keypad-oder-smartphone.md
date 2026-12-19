@@ -15,7 +15,7 @@ updated: 2026-09-26
 
 ## Kurzantwort
 
-**Keypads** (Funk-Abstimmgeräte, Clicker) sind die bessere Wahl bei rechtlich relevanten Abstimmungen, schwachem Netz, heterogenen Teilnehmern und wenn Ablenkung vermieden werden soll. **Smartphone-Abstimmung** (Browser, BYOD) ist die bessere Wahl bei Online-Teilnehmern, kleineren Gruppen und wenn keine Geräte ausgegeben werden sollen. Bei gemischten Veranstaltungen ist die **Kombination** (hybrid) üblich.
+Keypads (Funk-Abstimmgeräte, Clicker) sind die bessere Wahl bei rechtlich relevanten Abstimmungen, schwachem Netz, heterogenen Teilnehmern und wenn Ablenkung vermieden werden soll. Smartphone-Abstimmung (Browser, BYOD) ist die bessere Wahl bei Online-Teilnehmern, kleineren Gruppen und wenn keine Geräte ausgegeben werden sollen. Bei gemischten Veranstaltungen ist die Kombination (hybrid) üblich.
 
 ## Vergleich
 

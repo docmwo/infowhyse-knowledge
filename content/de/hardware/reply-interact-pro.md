@@ -14,7 +14,7 @@ updated: 2026-09-26
 
 ## Kurzantwort
 
-Das Reply® Interact Pro ist ein Abstimmgerät im Kreditkartenformat mit **wiederaufladbarem Akku**, **Matrix-LCD-Display** und rund **100 m Reichweite**. Es ist für große Veranstaltungen ausgelegt, laut Hersteller-Präsentation auch für Meetings mit mehr als 1.000 Teilnehmern, und eignet sich besonders für Aktionärs- und Hauptversammlungen, Gewerkschafts- und Verbandsversammlungen sowie alle Arten von Kandidatenwahlen.
+Das Reply® Interact Pro ist ein Abstimmgerät im Kreditkartenformat mit wiederaufladbarem Akku, Matrix-LCD-Display und rund 100 m Reichweite. Es ist für große Veranstaltungen gebaut, laut Hersteller-Präsentation auch für mehr als 1.000 Teilnehmer. Typische Einsätze sind Aktionärs- und Hauptversammlungen, Gewerkschafts- und Verbandsversammlungen und Kandidatenwahlen.
 
 ## Technische Daten
 
@@ -33,7 +33,7 @@ Das Reply® Interact Pro ist ein Abstimmgerät im Kreditkartenformat mit **wiede
 
 Hersteller-Kurzübersicht: Reply® Interact Pro IN4100.
 
-## Wann ist der Pro die richtige Wahl?
+## Wann passt das Interact Pro?
 
 - Hauptversammlungen und Mitgliederversammlungen mit vielen Teilnehmern
 - Wahlen mit Kandidatenlisten und mehreren Wahlgängen

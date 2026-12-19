@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-**Weighted votes** mean that not every vote has the same value, for example by shares, number of members represented or statutory rules. **Proxies** authorise a person to exercise another person's voting right in whole or in part. Both must be set up unambiguously before the vote. Voting systems manage weights per keypad and assign votes to the proxy holder: BoardARS™ handles one weighting, AssemblARS™ several.
+Weighted votes mean that not every vote has the same value, for example by shares, number of members represented or statutory rules. Proxies authorise a person to exercise another person's voting right in whole or in part. Both must be set up unambiguously before the vote. Voting systems manage weights per keypad and assign votes to the proxy holder: BoardARS™ handles one weighting, AssemblARS™ several.
 
 ## Weighted votes
 
@@ -29,7 +29,7 @@ updated: 2026-12-18
 
 ## Proxies
 
-**Whether proxies are allowed, and how many, is set by law or your bylaws.** The system applies the result of those rules.
+Whether proxies are allowed, and how many, is set by law or your bylaws. The system applies the result of those rules.
 
 **Typical process:**
 1. Record the proxy and check its validity

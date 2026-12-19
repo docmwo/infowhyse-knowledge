@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-For synods, church conventions and conferences, church councils, vestries and congregational meetings, **BoardARS™** with **Reply® keypads** fits well. The keypads need no app and no technical knowledge, which matters for bodies with a wide age range. Secret ballots, single elections of up to 5 people, voting-rights administration and minutes are supported; remote members can join via BYOPAD™.
+For synods, church conventions and conferences, church councils, vestries and congregational meetings, BoardARS™ with Reply® keypads fits well. The keypads need no app and no technical knowledge, which matters for bodies with a wide age range. Secret ballots, single elections of up to 5 people, voting-rights administration and minutes are supported; remote members can join via BYOPAD™.
 
 ## Typical votes
 
@@ -26,11 +26,11 @@ For synods, church conventions and conferences, church councils, vestries and co
 
 ## Requirements
 
-- **Very simple operation** for all ages, clear buttons, confirmation of each vote
-- **Secret ballots** for elections
-- **Independence from the network** in parish halls and churches with weak coverage
-- **Quorum and attendance** documented
-- **Cost control:** keypads can be rented for a single meeting
+- Very simple operation for all ages, clear buttons, confirmation of each vote
+- Secret ballots for elections
+- Independence from the network in parish halls and churches with weak coverage
+- Quorum and attendance documented
+- Rental available: keypads can be rented for a single meeting
 
 ## Recommended setup
 

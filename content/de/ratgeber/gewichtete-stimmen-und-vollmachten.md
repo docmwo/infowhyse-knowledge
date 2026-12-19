@@ -14,7 +14,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-**Gewichtete Stimmen** bedeuten, dass nicht jede Stimme den gleichen Wert hat, etwa nach Anteilen, Delegiertenzahlen oder gesetzlichen Vorgaben. **Vollmachten** berechtigen eine Person, das Stimmrecht einer anderen ganz oder teilweise auszuüben. Beides muss vor der Abstimmung eindeutig hinterlegt sein. Abstimmungssysteme verwalten Gewichte pro Abstimmgerät und weisen Stimmen dem Bevollmächtigten zu: BoardARS™ bildet eine Gewichtung ab, AssemblARS™ mehrere Gewichtungen.
+Gewichtete Stimmen bedeuten, dass nicht jede Stimme den gleichen Wert hat, etwa nach Anteilen, Delegiertenzahlen oder gesetzlichen Vorgaben. Vollmachten berechtigen eine Person, das Stimmrecht einer anderen ganz oder teilweise auszuüben. Beides muss vor der Abstimmung eindeutig hinterlegt sein. Abstimmungssysteme verwalten Gewichte pro Abstimmgerät und weisen Stimmen dem Bevollmächtigten zu: BoardARS™ bildet eine Gewichtung ab, AssemblARS™ mehrere Gewichtungen.
 
 ## Gewichtete Stimmen
 
@@ -28,7 +28,7 @@ updated: 2026-12-18
 
 ## Vollmachten
 
-**Ob und wie viele Vollmachten zulässig sind, regelt Gesetz oder Satzung.** Das System bildet das Ergebnis dieser Regelung ab.
+Ob und wie viele Vollmachten zulässig sind, regelt Gesetz oder Satzung. Das System bildet das Ergebnis dieser Regelung ab.
 
 **Typischer Ablauf:**
 1. Vollmacht erfassen und Gültigkeit prüfen

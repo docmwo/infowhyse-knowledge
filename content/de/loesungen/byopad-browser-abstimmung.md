@@ -15,11 +15,11 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-**Reply® BYOPAD™** („Bring Your Own Pad“) ist die browserbasierte Abstimmungslösung von Infowhyse: Teilnehmer stimmen mit Smartphone, Tablet oder Notebook ab, **ohne App, ohne Download und ohne Installation**. Sie funktioniert bei Präsenz-, Online- und hybriden Veranstaltungen, alleine oder zusammen mit Reply®-Keypads.
+Reply® BYOPAD™ („Bring Your Own Pad“) ist die browserbasierte Abstimmungslösung von Infowhyse: Teilnehmer stimmen mit Smartphone, Tablet oder Notebook ab, ohne App und ohne Installation. Sie funktioniert bei Präsenz-, Online- und hybriden Veranstaltungen, alleine oder zusammen mit Reply®-Keypads.
 
 ## So funktioniert es
 
-1. Der Moderator startet in EdiVote® eine BYOPAD™-Session mit einem **Event-Code**.
+1. Der Moderator startet in EdiVote® eine BYOPAD™-Session mit einem Event-Code.
 2. Teilnehmer rufen die Abstimmungsseite (`byopad.online`) auf und geben den Event-Code ein, alternativ per QR-Code.
 3. Fragen erscheinen auf dem Gerät, die Stimmen werden sofort erfasst und in der Präsentation visualisiert.
 
@@ -27,14 +27,14 @@ Der Betrieb setzt eine Internetverbindung von Moderator und Teilnehmern voraus.
 
 ## Session-Typen
 
-- **Anonym** ohne Passwort
-- **Anonym mit Session-Passwort**
-- **Identifizierte Anmeldung** mit individuellem Passwort je Teilnehmer (Passwortliste als CSV)
+- Anonym ohne Passwort
+- Anonym mit Session-Passwort
+- Identifizierte Anmeldung mit individuellem Passwort je Teilnehmer (Passwortliste als CSV)
 
 ## Anzeigemodi
 
-- **Virtuelles Tastenfeld** (vollständig, entspricht dem Reply® Interact) oder als Ja/Nein/Enthaltung-Tastenfeld
-- **Live-Modus:** Frage und Antwortoptionen werden auf dem Smartphone angezeigt
+- Virtuelles Tastenfeld (vollständig, entspricht dem Reply® Interact) oder als Ja/Nein/Enthaltung-Tastenfeld
+- Live-Modus: Frage und Antwortoptionen werden auf dem Smartphone angezeigt
 
 ## Funktionen (mit EdiVote® Pro)
 
@@ -46,7 +46,7 @@ Keine Nutzerregistrierung nötig, keine Speicherung unnötiger personenbezogener
 
 ## Hybrid: Keypads plus Smartphones
 
-BYOPAD™ lässt sich mit Reply® Interact Mini, Interact und Interact Pro kombinieren, sodass Präsenzteilnehmer mit Geräten und Online-Teilnehmer per Browser in **einer** Abstimmung stimmen. Siehe [Hybride Abstimmung](hybride-abstimmung.md).
+BYOPAD™ lässt sich mit Reply® Interact Mini, Interact und Interact Pro kombinieren, sodass Präsenzteilnehmer mit Geräten und Online-Teilnehmer per Browser in derselben Abstimmung stimmen. Siehe [Hybride Abstimmung](hybride-abstimmung.md).
 
 ## Wann Keypads, wann BYOPAD™?
 

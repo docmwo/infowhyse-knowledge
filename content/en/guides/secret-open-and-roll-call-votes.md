@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-In a **named (roll-call) vote**, each vote is assigned to a participant and recorded. In a **secret ballot**, only the overall result is stored and individual votes cannot be reconstructed. **Open** means voting behaviour is visible (for example on a traffic-light display) but does not have to be recorded in the minutes. Electronic systems such as CouncilARS™ and BoardARS™ support these variants per agenda item.
+In a named (roll-call) vote, each vote is assigned to a participant and recorded. In a secret ballot, only the overall result is stored and individual votes cannot be reconstructed. Open means voting behaviour is visible (for example on a traffic-light display) but does not have to be recorded in the minutes. Electronic systems such as CouncilARS™ and BoardARS™ support these variants per agenda item.
 
 ## The variants
 
@@ -34,7 +34,7 @@ In a **named (roll-call) vote**, each vote is assigned to a participant and reco
 
 ## Elections need extra care
 
-Whether and how a **secret election** may be held electronically is governed by law, bylaws or standing orders and differs by organisation and country. In councils, for example, a result displayed on a wall screen can conflict with ballot secrecy, and some supervisory authorities require paper ballots for secret elections. This is not legal advice; check your rules before the meeting.
+Whether and how a secret election may be held electronically is governed by law, bylaws or standing orders and differs by organisation and country. In councils, for example, a result displayed on a wall screen can conflict with ballot secrecy, and some supervisory authorities require paper ballots for secret elections. This is not legal advice; check your rules before the meeting.
 
 ## Best practice
 

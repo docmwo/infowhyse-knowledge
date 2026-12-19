@@ -14,7 +14,7 @@ updated: 2026-09-26
 
 ## Kurzantwort
 
-Eine elektronische Abstimmung entscheidet sich nicht am Veranstaltungstag, sondern in der Vorbereitung. Die größten Fehlerquellen sind selten technisch, sondern unklare Abläufe, falsch ausgelegte Satzungen und fehlende Organisation. Klären Sie **Stimmrechte, Vollmachten, Mehrheiten, Registrierung und Dokumentation** vor der Versammlung und führen Sie einen **Testlauf** durch.
+Ob eine elektronische Abstimmung gelingt, hängt vor allem von der Vorbereitung ab. Die meisten Fehler entstehen durch unklare Abläufe, falsch ausgelegte Satzungen und fehlende Organisation, seltener durch die Technik. Klären Sie Stimmrechte, Vollmachten, Mehrheiten, Registrierung und Dokumentation vor der Versammlung und führen Sie einen Testlauf durch.
 
 ## Checkliste
 

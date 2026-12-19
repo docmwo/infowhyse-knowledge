@@ -14,20 +14,20 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-In Jagdgenossenschaften, Wasser- und Bodenverbänden, Realgemeinden, Teilnehmergemeinschaften und ähnlichen Verbänden zählt häufig nicht nur die Zahl der Anwesenden, sondern auch die **vertretene Fläche**. Dafür ist ein System nötig, das **Kopfstimmen und gewichtete Stimmen parallel** auswertet. **BoardARS™** zeigt beide nebeneinander an und ordnet jedem Abstimmgerät ein Gewicht zu (z. B. Hektar). Bei mehreren Gewichtungen oder komplexen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) infrage.
+In Jagdgenossenschaften, Wasser- und Bodenverbänden, Realgemeinden, Teilnehmergemeinschaften und ähnlichen Verbänden zählt häufig neben der Zahl der Anwesenden auch die vertretene Fläche. Dafür ist ein System nötig, das Kopfstimmen und gewichtete Stimmen parallel auswertet. BoardARS™ zeigt beide nebeneinander an und ordnet jedem Abstimmgerät ein Gewicht zu (z. B. Hektar). Bei mehreren Gewichtungen oder komplexen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) infrage.
 
 ## Warum das für diese Verbände wichtig ist
 
-- Beschlüsse hängen oft an einer **doppelten Mehrheit** (Mehrheit der Mitglieder und Mehrheit der Fläche). Was gilt, regeln Gesetz und Satzung.
-- **Vollmachten** sind üblich, weil viele Eigentümer nicht persönlich erscheinen.
-- Die Auszählung per Handzeichen und Stimmzettel mit Flächenberechnung ist **aufwendig und fehleranfällig**.
-- Ergebnisse müssen **nachvollziehbar dokumentiert** werden.
+- Beschlüsse hängen oft an einer doppelten Mehrheit (Mehrheit der Mitglieder und Mehrheit der Fläche). Was gilt, regeln Gesetz und Satzung.
+- Vollmachten sind üblich, weil viele Eigentümer nicht persönlich erscheinen.
+- Die Auszählung per Handzeichen und Stimmzettel mit Flächenberechnung ist aufwendig und fehleranfällig.
+- Ergebnisse müssen nachvollziehbar dokumentiert werden.
 
 ## Wie es funktioniert
 
 1. Vorab: Teilnehmer, Fläche bzw. Gewicht und Vollmachten hinterlegen.
 2. Bei der Registrierung erhält jeder Teilnehmer ein Abstimmgerät, das mit seinem Gewicht verknüpft ist.
-3. Nach der Abstimmung erscheinen **Kopf- und Flächenergebnis** getrennt und nebeneinander.
+3. Nach der Abstimmung erscheinen Kopf- und Flächenergebnis getrennt und nebeneinander.
 4. Das Protokoll wird als Excel-Datei ausgegeben.
 
 Empfohlene Geräte: [Reply® Interact Mini](../hardware/reply-interact-mini.md) oder [Interact](../hardware/reply-interact.md); Geräte lassen sich mieten. Kein Internet nötig, auch in Dorfgemeinschaftshäusern und Gaststätten.

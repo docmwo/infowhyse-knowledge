@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewerkschaften eignen sich **BoardARS™** (einfache Abstimmungen, Einzelwahl bis 5 Personen, auch online per **BYOPAD™** oder hybrid) oder **AssemblARS™** (komplexe Wahlen, Quoren, mehrere Gewichtungen, Vollmachten mit Weisungen, ebenfalls offline, online oder hybrid) mit **Reply®-Abstimmgeräten**. Die Geräte lassen sich mieten, sodass auch kleine Vereine sie für einzelne Versammlungen nutzen können.
+Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewerkschaften eignen sich BoardARS™ (einfache Abstimmungen, Einzelwahl bis 5 Personen, auch online per BYOPAD™ oder hybrid) oder AssemblARS™ (komplexe Wahlen, Quoren, mehrere Gewichtungen, Vollmachten mit Weisungen, ebenfalls offline, online oder hybrid) mit Reply®-Abstimmgeräten. Die Geräte lassen sich mieten, sodass auch kleine Vereine sie für einzelne Versammlungen nutzen können.
 
 ## Typische Abstimmungen
 
@@ -27,12 +27,12 @@ Für Mitglieder- und Delegiertenversammlungen von Vereinen, Verbänden und Gewer
 
 ## Was Verbände und Vereine von einem System erwarten
 
-- **Stimmrechte klar geregelt:** wer darf abstimmen, wer wird ausgeschlossen (z. B. Vorstandsmitglieder bei der Entlastung)
-- **Vollmachten und Delegiertenstimmen**, teils mit Gewichtung nach Mitgliederzahl
-- **Geheime Wahlen** bei Personenwahlen, offene Abstimmung bei Sachbeschlüssen
-- **Schnelle, fehlerfreie Auszählung** statt Handzeichen und Stimmzettel
-- **Dokumentation** für Protokoll und Registergericht
-- **Bedienbar für alle Altersgruppen**, auch ohne Smartphone-Erfahrung
+- Stimmrechte klar geregelt: wer darf abstimmen, wer wird ausgeschlossen (z. B. Vorstandsmitglieder bei der Entlastung)
+- Vollmachten und Delegiertenstimmen, teils mit Gewichtung nach Mitgliederzahl
+- Geheime Wahlen bei Personenwahlen, offene Abstimmung bei Sachbeschlüssen
+- Schnelle Auszählung ohne Handzeichen und Stimmzettel
+- Dokumentation für Protokoll und Registergericht
+- Bedienbar für alle Altersgruppen, auch ohne Smartphone-Erfahrung
 
 ## Empfohlene Technik
 
@@ -47,7 +47,7 @@ Vorteile von Keypads: keine Ablenkung durch Smartphones, kein Internet nötig, e
 
 ## Referenzen (Auszug)
 
-Laut Infowhyse gehören unter anderem Sportverbände (z. B. Deutscher Schachbund), Jugendorganisationen (z. B. Bund der katholischen Jugend, Bayerisches Jugendrotkreuz), Hilfsorganisationen (Malteser Hilfsdienst) und regionale Sportverbände zu den Kunden. Aktuelle Liste: <https://www.infowhyse.com/referenzen-national-und-international-miete/>
+Zu den Kunden gehören unter anderem Sportverbände (z. B. Deutscher Schachbund), Jugendorganisationen (z. B. Bund der katholischen Jugend, Bayerisches Jugendrotkreuz), Hilfsorganisationen (Malteser Hilfsdienst) und regionale Sportverbände. Aktuelle Liste: <https://www.infowhyse.com/referenzen-national-und-international-miete/>
 
 ## Häufige Fragen
 

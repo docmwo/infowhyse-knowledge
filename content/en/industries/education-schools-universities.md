@@ -15,16 +15,16 @@ updated: 2026-12-11
 
 ## Short answer
 
-With **EdiVote®** (a PowerPoint add-in) and **Reply® Interact Mini** keypads (5 buttons), teachers and lecturers ask quiz questions, run class polls and learning games that the whole class answers at the press of a button. Results appear immediately, and reports show which topics need revision. Alternatively, students can vote on their own devices with BYOPAD™, in class or online.
+With EdiVote® (a PowerPoint add-in) and Reply® Interact Mini keypads (5 buttons), teachers and lecturers ask quiz questions, run class polls and learning games that the whole class answers at the press of a button. Results appear immediately, and reports show which topics need revision. Alternatively, students can vote on their own devices with BYOPAD™, in class or online.
 
 ## What you can do
 
-- **Quizzes and learning games**, individually or in teams
-- **Quick checks** at the start or end of a lesson (formative assessment)
-- **Make learning progress visible:** did most students choose the right answer? Is revision needed?
-- **Anonymous opinion polls**, so quieter students take part too
-- **Lectures and seminars** in higher education
-- **Governance bodies** at universities (senate, student councils): [BoardARS™](../solutions/boardars-board-meetings.md)
+- Quizzes and learning games, individually or in teams
+- Quick checks at the start or end of a lesson (formative assessment)
+- Make learning progress visible: did most students choose the right answer? Is revision needed?
+- Anonymous opinion polls, so quieter students take part too
+- Lectures and seminars in higher education
+- Governance bodies at universities (senate, student councils): [BoardARS™](../solutions/boardars-board-meetings.md)
 
 ## Why keypads in the classroom?
 

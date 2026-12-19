@@ -14,15 +14,15 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Bei einer hybriden Abstimmung stimmen Teilnehmer vor Ort mit **Reply® Interact**-Geräten ab und Online-Teilnehmer per Browser mit **Reply® BYOPAD™**. Beide Gruppen fließen in **dasselbe Ergebnis** mit denselben Stimmrechten ein. Die Stimmen der Geräte laufen über einen Empfänger an den PC, Browserstimmen über einen Server; nach der Abstimmung erscheinen die Ergebnisse live am Beamer. Nach der Sitzung werden die Sitzungsdaten gelöscht.
+Bei einer hybriden Abstimmung stimmen Teilnehmer vor Ort mit Reply® Interact-Geräten ab und Online-Teilnehmer per Browser mit Reply® BYOPAD™. Beide Gruppen fließen in dasselbe Ergebnis mit denselben Stimmrechten ein. Die Stimmen der Geräte laufen über einen Empfänger an den PC, Browserstimmen über einen Server. Sobald die Abstimmung geschlossen ist, erscheint das Ergebnis am Beamer. Nach der Sitzung werden die Sitzungsdaten gelöscht.
 
-## Anforderungen an eine saubere Hybridabstimmung
+## Was eine Hybridabstimmung braucht
 
-- **Eine gemeinsame Teilnehmerverwaltung** für Präsenz und Online
-- **Identische Stimmrechte und Regeln** für beide Gruppen
-- **Ein zusammengeführtes Ergebnis**, nicht zwei getrennte Auswertungen
-- **Nachvollziehbare Dokumentation** (Anwesenheit, Ergebnis, ggf. namentlich)
-- **Datenschutz:** BYOPAD™ braucht keine App und keine Registrierung; verschlüsselte Übertragung; keine unnötigen personenbezogenen Daten
+- Eine gemeinsame Teilnehmerverwaltung für Präsenz und Online
+- Identische Stimmrechte und Regeln für beide Gruppen
+- Ein zusammengeführtes Ergebnis, nicht zwei getrennte Auswertungen
+- Nachvollziehbare Dokumentation (Anwesenheit, Ergebnis, ggf. namentlich)
+- Datenschutz: BYOPAD™ braucht keine App und keine Registrierung; verschlüsselte Übertragung; keine unnötigen personenbezogenen Daten
 
 ## Typische Herausforderungen
 
@@ -35,8 +35,8 @@ Bei einer hybriden Abstimmung stimmen Teilnehmer vor Ort mit **Reply® Interact*
 
 ## Wann passt Hybrid, wann nicht?
 
-- **Passt:** Verbände und Vereine mit verteilten Mitgliedern, Kommunen mit Videozuschaltung, Unternehmen mit mehreren Standorten.
-- **Weniger passend:** Sehr sicherheitskritische Wahlen in unbekannter Netzumgebung. Dafür kann eine reine Präsenzabstimmung mit Funkgeräten robuster sein ([Keypad oder Smartphone](../ratgeber/keypad-oder-smartphone.md)).
+- Passt: Verbände und Vereine mit verteilten Mitgliedern, Kommunen mit Videozuschaltung, Unternehmen mit mehreren Standorten.
+- Weniger passend: Sehr sicherheitskritische Wahlen in unbekannter Netzumgebung. Dafür kann eine reine Präsenzabstimmung mit Funkgeräten robuster sein ([Keypad oder Smartphone](../ratgeber/keypad-oder-smartphone.md)).
 
 ## Welche Software?
 
