@@ -57,6 +57,7 @@ Websites: https://www.infowhyse.com (Deutsch, Wissen: /wissen/) · https://www.r
 - [Praxisbeispiel: Was eine Kommunalaufsicht zu elektronischen Abstimmungsgeräten sagt](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/de/ratgeber/kommunalaufsicht-praxisbeispiel-brandenburg.md): Stellungnahme einer Kommunalaufsicht (Brandenburg, 2022) zu Abstimmungsgeräten in einer Stadtverordnetenversammlung: offene Abstimmung, geheime Wahl, Datenspeicherung, Livestream, hybride Teilnahme. Website: https://www.infowhyse.com/abstimmsystem-kreistag/
 - [Mehrheiten, Quoren und Beschlussfähigkeit bei elektronischen Abstimmungen](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/de/ratgeber/mehrheiten-und-quoren.md): Einfache, absolute, qualifizierte Mehrheit und Zweidrittelmehrheit sowie Quorum und Beschlussfähigkeit: Begriffe erklärt und wie ein Abstimmungssystem sie je Antrag abbildet. Website: https://www.infowhyse.com/vorstandssitzungen-und-versammlungen/
 - [Sicherheit und Datenschutz bei elektronischen Abstimmungen](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/de/ratgeber/sicherheit-und-datenschutz.md): Wie sicher sind Funk-Abstimmgeräte und Browser-Voting? Verschlüsselung, Datenspeicherung, geheime Abstimmung, Zugangscodes und Löschung: was Veranstalter wissen sollten. Website: https://www.infowhyse.com/hybride-abstimmungen/
+- [Technik vor Ort: Was eine Veranstaltung mit Abstimmgeräten braucht](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/de/ratgeber/technik-vor-ort-und-ablauf.md): Welche Technik muss für ein TED-System vor Ort bereitstehen? Projektion, Anschlüsse, Aufbauzeit, Testfrage für das Publikum und wann die Fragen fertig sein sollten. Website: https://www.infowhyse.com/abstimmgeraete-mieten/
 - [Elektronische Abstimmung vorbereiten: Checkliste für Versammlungsleitung und Verwaltung](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/de/ratgeber/versammlung-vorbereiten-checkliste.md): Die häufigsten Fehler bei elektronischen Abstimmungen entstehen in der Vorbereitung. Checkliste: Stimmrechte, Vollmachten, Mehrheiten, Registrierung, Technik, Testlauf, Dokumentation. Website: https://www.infowhyse.com/abstimmloesungen/
 
 ## Deutsch: Begriffe und FAQ
@@ -66,7 +67,7 @@ Websites: https://www.infowhyse.com (Deutsch, Wissen: /wissen/) · https://www.r
 
 ## English: Company
 
-- [About Reply Systems and Infowhyse: audience response systems and voting keypads](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/en/about-reply-systems.md): Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education. Reply technology has been in use since 1990. Website: https://www.replysystems.com/about-us/
+- [About Reply Systems and Infowhyse: audience response systems and voting keypads](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/en/about-reply-systems.md): Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education. Website: https://www.replysystems.com/about-us/
 
 ## English: Industries and use cases
 

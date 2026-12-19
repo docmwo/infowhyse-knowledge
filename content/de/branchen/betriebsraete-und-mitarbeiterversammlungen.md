@@ -15,23 +15,23 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Für Betriebsrats- und Personalratssitzungen, Betriebs- und Personalversammlungen sowie Mitarbeiterversammlungen eignet sich **BoardARS™** mit **Reply®-Abstimmgeräten** für Beschlüsse und Anträge, und **EdiVote®** für anonyme Stimmungsbilder und Live-Umfragen in Präsentationen. Beide funktionieren ohne Internet, was auch bei Werksgelände- und Firmennetzen mit Beschränkungen praktisch ist. Standorte lassen sich per BYOPAD™ zuschalten.
+Für Betriebsrats- und Personalratssitzungen, Betriebs- und Personalversammlungen sowie Mitarbeiterversammlungen eignet sich BoardARS™ mit Reply®-Abstimmgeräten für Beschlüsse und Anträge, und EdiVote® für anonyme Stimmungsbilder und Live-Umfragen in Präsentationen. Beide funktionieren ohne Internet, was auch bei Werksgelände- und Firmennetzen mit Beschränkungen praktisch ist. Standorte lassen sich per BYOPAD™ zuschalten.
 
 ## Typische Einsatzfälle
 
-- **Beschlüsse in Betriebs- und Personalratssitzungen:** Ergebnis und Anwesenheit dokumentiert
-- **Betriebsversammlungen und Personalversammlungen:** Abstimmung über Anträge, Meinungsbilder
-- **Mitarbeiterversammlungen und Townhalls:** anonyme Fragen zur Stimmung, Priorisierung von Themen
-- **Mitarbeitervertretungen** (z. B. in kirchlichen und sozialen Einrichtungen) und Jugend- und Auszubildendenvertretungen
-- **Standortübergreifende Sitzungen** mit zugeschalteten Mitgliedern
+- Beschlüsse in Betriebs- und Personalratssitzungen: Ergebnis und Anwesenheit dokumentiert
+- Betriebsversammlungen und Personalversammlungen: Abstimmung über Anträge, Meinungsbilder
+- Mitarbeiterversammlungen und Townhalls: anonyme Fragen zur Stimmung, Priorisierung von Themen
+- Mitarbeitervertretungen (z. B. in kirchlichen und sozialen Einrichtungen) und Jugend- und Auszubildendenvertretungen
+- Standortübergreifende Sitzungen mit zugeschalteten Mitgliedern
 
 ## Anforderungen
 
-- **Anonymität** bei Stimmungsabfragen und geheimen Abstimmungen
-- **Nachvollziehbarkeit** bei Beschlüssen
-- **Unabhängigkeit von IT-Richtlinien und WLAN** des Unternehmens
-- **Einfache Bedienung** ohne Schulungsaufwand
-- **Datenschutz:** Ergebnisse bleiben lokal, bei geheimen Abstimmungen nur Gesamtergebnisse
+- Anonymität bei Stimmungsabfragen und geheimen Abstimmungen
+- Nachvollziehbarkeit bei Beschlüssen
+- Unabhängigkeit von IT-Richtlinien und WLAN des Unternehmens
+- Einfache Bedienung ohne Schulungsaufwand
+- Datenschutz: Ergebnisse bleiben lokal, bei geheimen Abstimmungen nur Gesamtergebnisse
 
 ## Empfohlene Technik
 

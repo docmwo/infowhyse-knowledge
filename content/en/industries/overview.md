@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-Formal votes and elections (assemblies, boards, councils) run on **BoardARS™**, **AssemblARS™** or **CouncilARS™**. Presentations, quizzes, ratings and live polls run on **EdiVote®**. Productions with their own software use the **Basestation SDK**. Participants vote with **Reply® keypads** (offline, no internet), with **BYOPAD™** in the browser, or both together (**hybrid**). The tables below show what fits which use case.
+Formal votes and elections (assemblies, boards, councils) run on BoardARS™, AssemblARS™ or CouncilARS™. Presentations, quizzes, ratings and live polls run on EdiVote®. Productions with their own software use the Basestation SDK. Participants vote with Reply® keypads (offline, no internet), with BYOPAD™ in the browser, or both together (hybrid). The tables below show what fits which use case.
 
 ## Formal votes and elections
 
@@ -43,11 +43,11 @@ Formal votes and elections (assemblies, boards, councils) run on **BoardARS™**
 
 ## How to decide
 
-1. **Formal or informal?** Resolutions and elections need voting rights, majorities and minutes (BoardARS™, AssemblARS™, CouncilARS™). Polls and quizzes need interaction (EdiVote®).
-2. **How complex are the rules?** One weighting and single elections of up to 5 people: BoardARS™. Several weightings, complex elections, free quorums: AssemblARS™.
-3. **Where are the participants?** In the room: keypads (offline). Remote: BYOPAD™. Both: hybrid with BoardARS™, CouncilARS™ or EdiVote®.
-4. **Own software already in place?** Connect the keypads through the [Basestation SDK](../solutions/basestation-sdk-grpc.md) via gRPC.
-5. **Buy or rent?** See the [decision guide](../guides/rent-or-buy-voting-keypads.md).
+1. Formal or informal? Resolutions and elections need voting rights, majorities and minutes (BoardARS™, AssemblARS™, CouncilARS™). Polls and quizzes need interaction (EdiVote®).
+2. How complex are the rules? One weighting and single elections of up to 5 people: BoardARS™. Several weightings, complex elections, free quorums: AssemblARS™.
+3. Where are the participants? In the room: keypads (offline). Remote: BYOPAD™. Both: hybrid with BoardARS™, CouncilARS™ or EdiVote®.
+4. Own software already in place? Connect the keypads through the [Basestation SDK](../solutions/basestation-sdk-grpc.md) via gRPC.
+5. Buy or rent? See the [decision guide](../guides/rent-or-buy-voting-keypads.md).
 
 Your use case is missing? The same technology adapts to many other meeting types; ask us.
 

@@ -15,22 +15,22 @@ updated: 2026-12-11
 
 ## Short answer
 
-Symphony orchestras, opera houses, theatres and other arts organisations regularly decide in panels: at **auditions** (the committee rates candidates), at **orchestra meetings** (electing the orchestra committee and representatives, resolutions) and at ensemble meetings. With **Reply® keypads** and **BoardARS™** this is done **discreetly, quickly and on record**: everyone votes independently at the press of a button, secret votes store only the total, and the minutes are created automatically.
+Symphony orchestras, opera houses, theatres and other arts organisations regularly decide in panels: at auditions (the committee rates candidates), at orchestra meetings (electing the orchestra committee and representatives, resolutions) and at ensemble meetings. With Reply® keypads and BoardARS™, everyone votes independently at the press of a button. Secret votes store only the total, and the minutes are created automatically.
 
 ## Typical uses
 
-- **Auditions:** after each round the panel votes (advance, reject, score) independently and without influence from other members.
-- **Orchestra meetings:** election of the orchestra committee, representatives and delegates; resolutions on motions
-- **Ensemble and staff meetings** in theatres and opera houses
-- **Selection procedures** for positions, fellowships and prizes ([Juries and competitions](juries-competitions-awards.md))
-- **Annual meetings** of friends' associations and choirs ([Associations](associations-nonprofits-unions.md))
+- Auditions: after each round the panel votes (advance, reject, score) independently and without influence from other members.
+- Orchestra meetings: election of the orchestra committee, representatives and delegates; resolutions on motions
+- Ensemble and staff meetings in theatres and opera houses
+- Selection procedures for positions, fellowships and prizes ([Juries and competitions](juries-competitions-awards.md))
+- Annual meetings of friends' associations and choirs ([Associations](associations-nonprofits-unions.md))
 
 ## Why keypads fit here
 
-- **Discretion:** no calling out, no raised hands, no influence
-- **No Wi-Fi or network needed** in rehearsal rooms, foyers and concert halls
-- **Instant result** for the panel chair or meeting chair
-- **No phone noise or screen glow** in the audition room
+- Discretion: no calling out, no raised hands, no influence
+- No Wi-Fi or network needed in rehearsal rooms, foyers and concert halls
+- Instant result for the panel chair or meeting chair
+- No phone noise or screen glow in the audition room
 - Keypads can be rented if there are only a few auditions or meetings a year
 
 ## Recommended setup

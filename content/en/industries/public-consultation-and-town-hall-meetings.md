@@ -16,7 +16,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-At public meetings, community town halls, citizens' assemblies, planning workshops and public dialogues, **live polls** make opinions visible at once, without anyone having to speak up in front of the room. With **EdiVote®** in PowerPoint, facilitators ask questions and participants answer anonymously with **Reply® keypads** or **smartphones (BYOPAD™)**. Results appear live and can be broken down **by group** (for example age group or neighbourhood).
+At public meetings, community town halls, citizens' assemblies, planning workshops and public dialogues, live polls make opinions visible at once, without anyone having to speak up in front of the room. With EdiVote® in PowerPoint, facilitators ask questions and participants answer anonymously with Reply® keypads or smartphones (BYOPAD™). Results appear live and can be broken down by group (for example age group or neighbourhood).
 
 ## Typical uses
 
@@ -28,11 +28,11 @@ At public meetings, community town halls, citizens' assemblies, planning worksho
 
 ## Requirements
 
-- **Anonymity and a low threshold:** everyone can answer honestly
-- **Instant visibility** of results for the whole room
-- **Breakdowns by group**, for example demographics (cross-tabulation)
-- **Simple operation** for all ages
-- **Hybrid:** people who cannot attend can join online
+- Anonymity and a low threshold: everyone can answer honestly
+- Instant visibility of results for the whole room
+- Breakdowns by group, for example demographics (cross-tabulation)
+- Simple operation for all ages
+- Hybrid: people who cannot attend can join online
 
 ## Recommended setup
 

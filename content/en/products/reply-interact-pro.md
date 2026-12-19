@@ -15,7 +15,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-The Reply® Interact Pro is a credit-card-format voting keypad with a **rechargeable battery**, **matrix LCD display** and about **100 m range**. It is built for large events (according to the manufacturer's presentation, also for meetings with more than 1,000 participants) and is especially suited to shareholder meetings and AGMs, union and association conventions and all kinds of candidate elections.
+The Reply® Interact Pro is a credit-card-format voting keypad with a rechargeable battery, matrix LCD display and about 100 m range. It is built for large events, according to the manufacturer's presentation also for more than 1,000 participants. Typical uses are shareholder meetings and AGMs, union and association conventions, and candidate elections.
 
 ## Specifications
 

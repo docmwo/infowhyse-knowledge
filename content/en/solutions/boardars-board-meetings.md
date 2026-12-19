@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-**BoardARS™** is Infowhyse's voting software for **simple member meetings, board meetings and associations**. It is built for straightforward votes and single elections of up to 5 people, records voting behaviour, and works **offline** (Reply® Interact Mini), **online** via browser (BYOPAD™) or **hybrid**. For general meetings, AGMs and complex elections see [AssemblARS™](assemblars-general-meetings.md).
+BoardARS™ is Infowhyse's voting software for simple member meetings, board meetings and associations. It is built for straightforward votes and single elections of up to 5 people, records voting behaviour, and works offline (Reply® Interact Mini), online via browser (BYOPAD™) or hybrid. For general meetings, AGMs and complex elections see [AssemblARS™](assemblars-general-meetings.md).
 
 ## Features
 

@@ -15,25 +15,25 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder Rangfolgen und wollen das Ergebnis sofort, fair und dokumentiert. Mit **Reply®-Abstimmgeräten** und **EdiVote®** geben Jurymitglieder ihre Bewertung per Tastendruck ab, unabhängig voneinander und ohne Beeinflussung durch die anderen. EdiVote® unterstützt **Bewertungen, Rankings, Multiple Choice und freie numerische Eingabe**, wertet Gruppen aus und erzeugt Excel-Berichte. Für individuelle Wertungsregeln oder eigene Grafik gibt es das [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md).
+Jurys bewerten Beiträge, Kandidaten oder Projekte oft mit Punkten, Noten oder Rangfolgen und brauchen ein Ergebnis, das sofort vorliegt und dokumentiert ist. Mit Reply®-Abstimmgeräten und EdiVote® geben Jurymitglieder ihre Bewertung per Tastendruck ab, unabhängig voneinander und ohne Beeinflussung durch die anderen. EdiVote® unterstützt Bewertungen, Rankings, Multiple Choice und freie numerische Eingabe, wertet Gruppen aus und erzeugt Excel-Berichte. Für individuelle Wertungsregeln oder eigene Grafik gibt es das [Basestation SDK](../loesungen/basestation-sdk-schnittstelle.md).
 
 ## Typische Einsatzfälle
 
-- **Fachjurys und Preisgerichte** (Architektur-, Design-, Ideen- und Forschungswettbewerbe)
-- **Awards und Preisverleihungen** mit Jury- und Publikumswertung
-- **Talent- und Gesangswettbewerbe**, Tanz- und Musikwettbewerbe
-- **Pitch-Events und Start-up-Wettbewerbe** mit Bewertungskriterien
-- **Wissenschaftliche Postersessions und Preisvergabe** bei Kongressen
-- **Schul- und Jugendwettbewerbe**
+- Fachjurys und Preisgerichte (Architektur-, Design-, Ideen- und Forschungswettbewerbe)
+- Awards und Preisverleihungen mit Jury- und Publikumswertung
+- Talent- und Gesangswettbewerbe, Tanz- und Musikwettbewerbe
+- Pitch-Events und Start-up-Wettbewerbe mit Bewertungskriterien
+- Wissenschaftliche Postersessions und Preisvergabe bei Kongressen
+- Schul- und Jugendwettbewerbe
 
 ## Anforderungen
 
-- **Unabhängige Einzelbewertung:** Niemand sieht vorab, wie die anderen bewerten.
-- **Mehrere Kriterien** je Beitrag, einheitliche Skala
-- **Sofortiges, nachvollziehbares Ergebnis:** Summen, Durchschnitt, Rangfolge
-- **Anonymität oder namentliche Dokumentation**, je nach Regelwerk
-- **Protokoll** für Veranstalter und Ausschreibung
-- **Jury plus Publikum:** getrennte Wertung und optionale Zusammenführung
+- Unabhängige Einzelbewertung: Niemand sieht vorab, wie die anderen bewerten.
+- Mehrere Kriterien je Beitrag, einheitliche Skala
+- Sofortiges, nachvollziehbares Ergebnis: Summen, Durchschnitt, Rangfolge
+- Anonymität oder namentliche Dokumentation, je nach Regelwerk
+- Protokoll für Veranstalter und Ausschreibung
+- Jury plus Publikum: getrennte Wertung und optionale Zusammenführung
 
 ## Technik
 

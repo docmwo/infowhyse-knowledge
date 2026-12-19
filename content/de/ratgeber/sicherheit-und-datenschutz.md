@@ -15,20 +15,20 @@ updated: 2026-11-08
 
 ## Kurzantwort
 
-Bei Infowhyse laufen Präsenzabstimmungen per **verschlüsseltem Funk ohne Internet**, die Daten liegen **lokal auf dem PC des Veranstalters**, es gibt **keine Cloud-Anbindung** (CouncilARS™). Bei Browserabstimmung (BYOPAD™) laufen die Stimmen über einen Server und werden nach der Sitzung gelöscht. Bei geheimen Abstimmungen wird nur das Gesamtergebnis gespeichert. Absolute Sicherheit gibt es bei keinem Verfahren; entscheidend sind ein passendes Konzept und saubere Organisation.
+Bei Infowhyse laufen Präsenzabstimmungen per verschlüsseltem Funk ohne Internet, die Daten liegen lokal auf dem PC des Veranstalters, es gibt keine Cloud-Anbindung (CouncilARS™). Bei Browserabstimmung (BYOPAD™) laufen die Stimmen über einen Server und werden nach der Sitzung gelöscht. Bei geheimen Abstimmungen wird nur das Gesamtergebnis gespeichert. Absolute Sicherheit gibt es bei keinem Verfahren. Am meisten bringen ein passendes Konzept und eine sorgfältige Organisation.
 
 ## Funk-Abstimmgeräte (Reply® Interact)
 
-- **Proprietäres Funkprotokoll** mit eigener Verschlüsselung und Integritätsprüfung; nur mit den passenden Parametern (Modulation, Adresse, Format) lassen sich Signale lesen oder erzeugen.
-- **Kurze Reichweite:** das Signal wirkt im Wesentlichen nur im Veranstaltungsraum.
-- **Bestätigung an das Gerät:** Teilnehmer sehen, dass ihre Stimme angekommen ist.
-- **Ehrliche Einordnung:** Jede Verschlüsselung kann grundsätzlich mit genügend Aufwand gebrochen werden; das Ziel ist, Abfangen und Fälschen so schwer wie möglich zu machen.
+- Proprietäres Funkprotokoll mit eigener Verschlüsselung und Integritätsprüfung; nur mit den passenden Parametern (Modulation, Adresse, Format) lassen sich Signale lesen oder erzeugen.
+- Kurze Reichweite: das Signal wirkt im Wesentlichen nur im Veranstaltungsraum.
+- Bestätigung an das Gerät: Teilnehmer sehen, dass ihre Stimme angekommen ist.
+- Grenzen: Jede Verschlüsselung kann grundsätzlich mit genügend Aufwand gebrochen werden; das Ziel ist, Abfangen und Fälschen so schwer wie möglich zu machen.
 
 ## Browserabstimmung (BYOPAD™)
 
 - Keine App, keine Nutzerregistrierung
 - Verschlüsselte Übertragung; Stimmen laufen über einen Server; Sitzungsdaten werden nach der Sitzung gelöscht
-- **Event-Codes nicht erratbar wählen** und bei sensiblen Sitzungen ein Session-Passwort oder individuelle Passwörter je Teilnehmer nutzen
+- Event-Codes nicht erratbar wählen und bei sensiblen Sitzungen ein Session-Passwort oder individuelle Passwörter je Teilnehmer nutzen
 - Session-Typen: anonym, anonym mit Passwort, identifiziert mit individuellem Passwort
 
 ## Datenhaltung

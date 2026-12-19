@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-The Reply® Interact Mini is a credit-card-sized wireless voting keypad with **5 input buttons** and an LCD display. It suits all meetings that need no more than 5 answer options (for example Yes / No / Abstain, A–E, quizzes). The display shows each participant that their vote was received and what they entered.
+The Reply® Interact Mini is a credit-card-sized wireless voting keypad with 5 input buttons and an LCD display. It suits meetings that need no more than 5 answer options (for example Yes / No / Abstain, A–E, quizzes). The display shows each participant that their vote was received and what they entered.
 
 ## Specifications
 
@@ -36,10 +36,10 @@ Manufacturer model: Reply® Interact Mini IN1100.
 
 ## What it is used for
 
-- **Local government:** the standard keypad for CouncilARS™ (councils, county boards, committees)
-- **Member meetings:** with BoardARS™ for resolutions and single elections of up to 5 people; with AssemblARS™ for more complex elections
-- **Schools, universities, training:** quizzes, class polls and knowledge checks with EdiVote®
-- **Companies:** simple opinion polls and basic votes
+- Local government: the standard keypad for CouncilARS™ (councils, county boards, committees)
+- Member meetings: with BoardARS™ for resolutions and single elections of up to 5 people; with AssemblARS™ for more complex elections
+- Schools, universities, training: quizzes, class polls and knowledge checks with EdiVote®
+- Companies: simple opinion polls and basic votes
 
 If you need more than 5 answer options, see the [Reply® Interact](reply-interact.md) with 10 buttons.
 

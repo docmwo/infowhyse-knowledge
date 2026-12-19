@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-Which **majority** a motion needs and when a meeting has a **quorum** is determined by law, your bylaws or rules of procedure, not by the software. A good voting system lets you set majorities and quorums **per agenda item** and shows whether a quorum is present throughout the meeting.
+Which majority a motion needs and when a meeting has a quorum is determined by law, your bylaws or rules of procedure, not by the software. A good voting system lets you set majorities and quorums per agenda item and shows whether a quorum is present throughout the meeting.
 
 ## Terms
 
@@ -28,13 +28,13 @@ Which **majority** a motion needs and when a meeting has a **quorum** is determi
 | Qualified majority / two-thirds | a higher threshold, for example for bylaw amendments |
 | Unanimity | all votes cast are yes |
 
-How abstentions are counted is one of the most common points of dispute and must be settled in advance. In the US, many organisations adopt *Robert's Rules of Order* as their parliamentary authority, which counts a majority as more than half of the votes cast, without abstentions, unless the bylaws say otherwise. Other rules, laws and countries may differ.
+How abstentions are counted is one of the most common points of dispute and must be settled in advance. In the US, many organisations adopt Robert's Rules of Order as their parliamentary authority, which counts a majority as more than half of the votes cast, without abstentions, unless the bylaws say otherwise. Other rules, laws and countries may differ.
 
 ## What to watch
 
-- **Each motion** can require a different majority; do not set "simple majority" across the board.
-- Check the quorum **before every relevant vote**, especially when people arrive or leave.
-- Set majorities and quorums **during preparation**; changes in the running meeting increase the risk of error.
+- Each motion can require a different majority; do not set "simple majority" across the board.
+- Check the quorum before every relevant vote, especially when people arrive or leave.
+- Set majorities and quorums during preparation; changes in the running meeting increase the risk of error.
 - Weights and proxies feed into the majority calculation ([Weighted votes and proxies](weighted-votes-and-proxies.md)).
 
 ## Typical errors

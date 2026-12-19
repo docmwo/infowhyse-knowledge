@@ -16,7 +16,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-Use **keypads** for formal or critical votes, weak or restricted networks, mixed-age audiences, and when distraction must be avoided. Use **smartphones** (Reply® BYOPAD™) for remote participants and smaller or informal events. Use **both** (hybrid) when on-site and remote participants vote together.
+Use keypads for formal or critical votes, weak or restricted networks, mixed-age audiences, and when distraction must be avoided. Use smartphones (Reply® BYOPAD™) for remote participants and smaller or informal events. Use both (hybrid) when on-site and remote participants vote together.
 
 ## Comparison
 
@@ -33,11 +33,11 @@ Use **keypads** for formal or critical votes, weak or restricted networks, mixed
 
 ## Recommendations
 
-**Choose keypads when** votes are legally relevant (resolutions, elections, council votes), the network is unreliable or locked down, participants are mixed in age and tech skills, or focus matters (presentations, training).
+Choose keypads when votes are legally relevant (resolutions, elections, council votes), the network is unreliable or locked down, participants are mixed in age and tech skills, or focus matters (presentations, training).
 
-**Choose smartphones when** people join online, groups are small, or handing out devices is impractical.
+Choose smartphones when people join online, groups are small, or handing out devices is impractical.
 
-**Choose hybrid when** presence and remote participants must vote in one result: see [Hybrid voting](../solutions/hybrid-voting.md).
+Choose hybrid when presence and remote participants must vote in one result: see [Hybrid voting](../solutions/hybrid-voting.md).
 
 ## Common mistakes
 

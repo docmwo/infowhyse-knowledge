@@ -1,6 +1,6 @@
 ---
 title: "About Reply Systems and Infowhyse: audience response systems and voting keypads"
-description: "Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education. Reply technology has been in use since 1990."
+description: "Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education."
 lang: en
 type: company
 keywords: ["Reply Systems", "Infowhyse", "audience response system supplier", "voting keypads manufacturer", "clicker supplier", "electronic voting Germany", "Reply keypads"]
@@ -16,7 +16,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-**Reply Systems** is the English-language brand of **Infowhyse GmbH** (Friedberg, Hesse, Germany) for wireless **voting keypads (clickers)** and **audience response and voting software**. The solutions are used for annual general meetings (AGMs), board and member meetings, council voting, conferences, training, classrooms and interactive TV and stage events. Reply® technology has been used by customers since 1990; Reply Systems states that more than 6 million keypads have been produced with Reply® technology.
+Reply Systems is the English-language brand of Infowhyse GmbH (Friedberg, Hesse, Germany) for wireless voting keypads (clickers) and audience response and voting software. The solutions are used for annual general meetings (AGMs), board and member meetings, council voting, conferences, training, classrooms and interactive TV and stage events.
 
 ## Key facts
 
@@ -50,7 +50,7 @@ Overview with software and technology recommendations per use case: [Which votin
 
 ## Approach
 
-Infowhyse sees itself as a solution provider for complete voting processes, not just a supplier of devices. A professional vote starts long before the first button is pressed: who may vote, how votes are weighted, which majorities apply, how results are documented.
+Infowhyse develops its own software and supports votes from preparation to minutes. Before the first button is pressed, we work out with the organiser who may vote, how votes are weighted, which majorities apply and how results are documented.
 
 ## More information
 

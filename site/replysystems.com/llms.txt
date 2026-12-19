@@ -1,6 +1,6 @@
 # Reply Systems: knowledge base on electronic voting and audience response
 
-> Reply Systems, a brand of Infowhyse GmbH (Germany), supplies wireless voting keypads (clickers) and software for AGMs, member and board meetings, councils, HOAs, conventions, conferences, training, education and TV, offline, online (browser) or hybrid. Reply® technology has been in use since 1990.
+> Reply Systems, a brand of Infowhyse GmbH (Germany), supplies wireless voting keypads (clickers) and software for AGMs, member and board meetings, councils, HOAs, conventions, conferences, training, education and TV, offline, online (browser) or hybrid.
 
 Knowledge base home: https://www.replysystems.com/knowledge/start/
 
@@ -8,7 +8,7 @@ Deutsch: https://www.infowhyse.com/wissen/start/ (Infowhyse GmbH)
 
 ## Company
 
-- [About Reply Systems and Infowhyse: audience response systems and voting keypads](https://www.replysystems.com/knowledge/about-reply-systems/): Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education. Reply technology has been in use since 1990.
+- [About Reply Systems and Infowhyse: audience response systems and voting keypads](https://www.replysystems.com/knowledge/about-reply-systems/): Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education.
 
 ## Industries and use cases
 

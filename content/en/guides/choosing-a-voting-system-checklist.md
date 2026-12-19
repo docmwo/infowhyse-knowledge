@@ -15,7 +15,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-Choose a voting system by the **voting process**, not by the device: who may vote, how votes are weighted, which majorities apply, how results are documented and what happens if something fails. The questions below also work for tenders, RFPs and quote comparisons.
+Choose a voting system by your voting process; the device follows from it: who may vote, how votes are weighted, which majorities apply, how results are documented and what happens if something fails. The questions below also work for tenders, RFPs and quote comparisons.
 
 ## Questions to ask
 
@@ -32,7 +32,7 @@ Choose a voting system by the **voting process**, not by the device: who may vot
 - [ ] What happens on power failure, keypad failure or connection loss?
 - [ ] Spare keypads and support on the day?
 - [ ] Range and capacity suited to the room and audience?
-- [ ] In person, online and hybrid in **one** result?
+- [ ] In person, online and hybrid in one result?
 
 **Data protection and security**
 - [ ] Where is the data stored (local, cloud, server)?
@@ -52,11 +52,11 @@ Choose a voting system by the **voting process**, not by the device: who may vot
 
 ## How Reply Systems addresses these points
 
-- **No internet and no cloud** with Reply® radio keypads; browser voting as a complement
-- **Preparation as part of the project:** bylaws, voting rights, majorities, test run, direct contacts
-- **One-off software purchase**, updates and support in the first year, rental available
-- **Documentation:** PDF, Excel, text or screenshot depending on the software
-- Reply® technology in use since 1990; according to Reply Systems more than 6 million keypads produced
+- No internet and no cloud with Reply® radio keypads; browser voting as a complement
+- Preparation as part of the project: bylaws, voting rights, majorities, test run, direct contacts
+- One-off software purchase, updates and support in the first year, rental available
+- Documentation: PDF, Excel, text or screenshot depending on the software
+- More than 20 years of experience with rental and purchase projects of every size
 
 ## More information
 

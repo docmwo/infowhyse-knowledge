@@ -15,15 +15,15 @@ updated: 2026-12-18
 
 ## Short answer
 
-In a hybrid vote, participants in the room vote with **Reply® Interact** keypads and remote participants vote in the browser with **Reply® BYOPAD™**. Both groups feed into **the same result** with the same voting rights. Keypad votes reach the PC through a receiver, browser votes through a server; the combined result appears live on the screen. Session data on the server is deleted after the session.
+In a hybrid vote, participants in the room vote with Reply® Interact keypads and remote participants vote in the browser with Reply® BYOPAD™. Both groups feed into the same result with the same voting rights. Keypad votes reach the PC through a receiver, browser votes through a server. When the vote closes, the combined result appears on the screen. Session data on the server is deleted after the session.
 
-## Requirements for a clean hybrid vote
+## What a hybrid vote needs
 
-- **One participant register** for in-person and remote attendees
-- **Identical voting rights and rules** for both groups
-- **One combined result**, not two separate counts
-- **Traceable documentation** (attendance, result, named votes where required)
-- **Data protection:** BYOPAD™ needs no app and no registration; encrypted transmission; no unnecessary personal data
+- One participant register for in-person and remote attendees
+- Identical voting rights and rules for both groups
+- One combined result, not two separate counts
+- Traceable documentation (attendance, result, named votes where required)
+- Data protection: BYOPAD™ needs no app and no registration; encrypted transmission; no unnecessary personal data
 
 ## Typical challenges
 
@@ -36,8 +36,8 @@ In a hybrid vote, participants in the room vote with **Reply® Interact** keypad
 
 ## When hybrid fits, and when it does not
 
-- **Fits:** associations and nonprofits with members spread out, councils with members joining by video, companies with several sites.
-- **Less suitable:** highly sensitive elections in an unknown network environment. A purely in-person vote with radio keypads can be more robust there ([Keypads vs smartphones](../guides/keypads-vs-smartphones.md)).
+- Fits: associations and nonprofits with members spread out, councils with members joining by video, companies with several sites.
+- Less suitable: highly sensitive elections in an unknown network environment. A purely in-person vote with radio keypads can be more robust there ([Keypads vs smartphones](../guides/keypads-vs-smartphones.md)).
 
 ## Which software?
 

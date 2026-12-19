@@ -16,25 +16,25 @@ updated: 2026-12-18
 
 ## Short answer
 
-Juries rate entries, candidates or projects with points, grades or rankings and want the result immediately, fairly and on record. With **Reply® keypads** and **EdiVote®**, jury members submit their scores at the press of a button, independently and without being influenced by the others. EdiVote® supports **ratings, rankings, multiple choice and free numeric entry**, analyses groups and produces Excel reports. For custom scoring rules or your own graphics there is the [Basestation SDK](../solutions/basestation-sdk-grpc.md).
+Juries rate entries, candidates or projects with points, grades or rankings and need a result that is available immediately and on record. With Reply® keypads and EdiVote®, jury members submit their scores at the press of a button, independently and without being influenced by the others. EdiVote® supports ratings, rankings, multiple choice and free numeric entry, analyses groups and produces Excel reports. For custom scoring rules or your own graphics there is the [Basestation SDK](../solutions/basestation-sdk-grpc.md).
 
 ## Typical uses
 
-- **Expert juries** (architecture, design, ideas and research competitions)
-- **Awards ceremonies** with jury and audience scoring
-- **Talent, singing, dance and music competitions**
-- **Pitch events and start-up competitions** with scoring criteria
-- **Scientific poster sessions and prizes** at conferences
-- **School and youth competitions**
+- Expert juries (architecture, design, ideas and research competitions)
+- Awards ceremonies with jury and audience scoring
+- Talent, singing, dance and music competitions
+- Pitch events and start-up competitions with scoring criteria
+- Scientific poster sessions and prizes at conferences
+- School and youth competitions
 
 ## Requirements
 
-- **Independent individual scoring:** no one sees the others' scores in advance
-- **Several criteria** per entry on a common scale
-- **Instant, traceable result:** totals, averages, ranking
-- **Anonymity or named records**, depending on the rules
-- **Records** for the organiser and the call for entries
-- **Jury plus audience:** separate scores, optionally combined
+- Independent individual scoring: no one sees the others' scores in advance
+- Several criteria per entry on a common scale
+- Instant, traceable result: totals, averages, ranking
+- Anonymity or named records, depending on the rules
+- Records for the organiser and the call for entries
+- Jury plus audience: separate scores, optionally combined
 
 ## Setup
 

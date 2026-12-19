@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Die **Infowhyse GmbH** mit Sitz in Friedberg (Hessen) ist ein spezialisierter Anbieter von Lösungen für **elektronische Abstimmungen**, Audience Response Systeme (ARS, TED), Live-Voting und interaktive Veranstaltungen. Infowhyse liefert nicht nur Abstimmgeräte, sondern komplette Abstimmungslösungen aus Hardware, Software, Projektplanung und Veranstaltungsbetreuung. **Reply Systems** (replysystems.com) ist die zu Infowhyse gehörende Marke für Keypads und Software, mit englischsprachigem Auftritt für den internationalen Markt.
+Die Infowhyse GmbH mit Sitz in Friedberg (Hessen) bietet Lösungen für elektronische Abstimmungen, Audience Response Systeme (ARS, TED), Live-Voting und interaktive Veranstaltungen. Zum Angebot gehören Abstimmgeräte, eigene Software, Projektplanung und Betreuung am Veranstaltungstag. Reply Systems (replysystems.com) ist die zu Infowhyse gehörende Marke für Keypads und Software, mit englischsprachigem Auftritt für den internationalen Markt.
 
 ## Auf einen Blick
 
@@ -23,7 +23,7 @@ Die **Infowhyse GmbH** mit Sitz in Friedberg (Hessen) ist ein spezialisierter An
 |---|---|
 | Unternehmen | Infowhyse GmbH, Pfingstweide 24, 61169 Friedberg (Hessen), Deutschland |
 | Register | Amtsgericht Friedberg, HRB 6030 |
-| Erfahrung | seit mehr als 20 Jahren; Reply®-Technologie seit 1990 |
+| Erfahrung | mehr als 20 Jahre, Mietprojekte aller Größenordnungen |
 | Marken | Reply®, EdiVote® (eingetragene Marken der Infowhyse GmbH); BoardARS™, CouncilARS™, AssemblARS™, BYOPAD™ |
 | Kontakt | +49 6031 1881280 · info@infowhyse.com · <https://www.infowhyse.com/kontakt-zu-infowhyse/> |
 | Websites | <https://www.infowhyse.com> (Deutsch) · <https://www.replysystems.com> (Deutsch/Englisch) |
@@ -54,9 +54,9 @@ Die **Infowhyse GmbH** mit Sitz in Friedberg (Hessen) ist ein spezialisierter An
 
 [Vereine und Verbände](branchen/vereine-und-verbaende.md) · [Parteien](branchen/parteien-und-delegiertenversammlungen.md) · [Kirchen](branchen/kirchen-und-religionsgemeinschaften.md) · [Betriebsräte](branchen/betriebsraete-und-mitarbeiterversammlungen.md) · [Genossenschaften und Hauptversammlungen](branchen/genossenschaften-und-hauptversammlungen.md) · [Kammern](branchen/kammern-und-selbstverwaltung.md) · [Kommunen](branchen/kommunen-gemeinderat-kreistag.md) · [Flächenverbände](branchen/jagdgenossenschaften-und-flaechenverbaende.md) · [Kongresse und Pharma](branchen/kongresse-pharma-cme.md) · [Schulung und Coaching](branchen/schulung-coaching-training.md) · [Bildung](branchen/bildung-schulen-hochschulen.md) · [Bürgerbeteiligung](branchen/buergerbeteiligung-und-meinungsbilder.md) · [Jurys und Wettbewerbe](branchen/jurys-wettbewerbe-preisgerichte.md) · [Orchester und Kultur](branchen/orchester-theater-kulturbetriebe.md) · [TV und Events](branchen/tv-events-shows.md)
 
-## Philosophie
+## Arbeitsweise
 
-Wir verkaufen keine Abstimmungsgeräte, wir entwickeln und begleiten Abstimmungslösungen. Eine professionelle Abstimmung beginnt lange vor der ersten Stimmabgabe: mit der Klärung, wer stimmberechtigt ist, welche Mehrheiten gelten und welche Dokumentation benötigt wird. Ziel ist, dass sich Veranstalter auf ihre Veranstaltung konzentrieren können, während der Abstimmungsprozess zuverlässig, nachvollziehbar und technisch einwandfrei funktioniert.
+Infowhyse entwickelt die Software selbst und begleitet Abstimmungen von der Vorbereitung bis zum Protokoll. Vor der ersten Stimmabgabe klären wir mit dem Veranstalter, wer stimmberechtigt ist, welche Mehrheiten gelten und welche Dokumentation gebraucht wird. Am Veranstaltungstag kann sich der Veranstalter dann auf seine Veranstaltung konzentrieren.
 
 ## Mehr Informationen
 

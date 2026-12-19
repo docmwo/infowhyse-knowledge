@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-**BoardARS™** ist die Abstimmungssoftware von Infowhyse für **einfache Mitgliederversammlungen, Board Meetings und Verbandssitzungen**. Sie ist für einfache Abstimmungen und Einzelwahlen mit bis zu 5 Personen gebaut, gibt das Abstimmverhalten übersichtlich aus und arbeitet **offline** (Reply® Interact Mini), **online** per Browser (BYOPAD™) oder **hybrid**. Für Generalversammlungen, AGMs und komplexere Wahlen gibt es [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md).
+BoardARS™ ist die Abstimmungssoftware von Infowhyse für einfache Mitgliederversammlungen, Board Meetings und Verbandssitzungen. Sie ist für einfache Abstimmungen und Einzelwahlen mit bis zu 5 Personen gebaut, gibt das Abstimmverhalten übersichtlich aus und arbeitet offline (Reply® Interact Mini), online per Browser (BYOPAD™) oder hybrid. Für Generalversammlungen, AGMs und komplexere Wahlen gibt es [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md).
 
 ## Für wen?
 
@@ -25,16 +25,16 @@ updated: 2026-12-18
 
 ## Funktionen
 
-- **Offene und geheime Abstimmungen:** Bei geheimen Abstimmungen werden nur Gesamtergebnisse gespeichert, keine individuellen Daten.
-- **Ausgabe des Abstimmverhaltens:** Bei offenen Abstimmungen wird die Stimme dem Teilnehmer zugeordnet und im Protokoll ausgegeben.
-- **Direkte Visualisierung:** Empfangene Stimmen und Ergebnisse werden für alle Teilnehmer transparent angezeigt; jeder sieht sofort, dass seine Stimme gezählt wurde.
-- **Stimmrechtsverwaltung und Stimmübergabe (Vollmacht):** Stimmrechte lassen sich zuweisen und entziehen.
-- **Anwesenheit** live erfassen, bearbeiten und visualisieren.
-- **Kopfstimmen und gewichtete Stimmen** (eine Gewichtung) werden parallel angezeigt.
-- **Stimmenauszählung** inklusive Enthaltungen.
-- **Wahlen:** Einzelwahl mit bis zu 5 Personen.
-- **Wortmeldungen und Anträge** über das Abstimmgerät erfassen; Anträge manuell eingeben oder importieren, auch kurzfristig.
-- **Berichte:** pro Beschluss eine Excel-Datei, optional Screenshot des Ergebnisses.
+- Offene und geheime Abstimmungen: Bei geheimen Abstimmungen werden nur Gesamtergebnisse gespeichert, keine individuellen Daten.
+- Ausgabe des Abstimmverhaltens: Bei offenen Abstimmungen wird die Stimme dem Teilnehmer zugeordnet und im Protokoll ausgegeben.
+- Direkte Anzeige: Empfangene Stimmen und Ergebnisse sind für alle Teilnehmer sichtbar; jeder sieht sofort, dass seine Stimme gezählt wurde.
+- Stimmrechtsverwaltung und Stimmübergabe (Vollmacht): Stimmrechte lassen sich zuweisen und entziehen.
+- Anwesenheit live erfassen, bearbeiten und visualisieren.
+- Kopfstimmen und gewichtete Stimmen (eine Gewichtung) werden parallel angezeigt.
+- Stimmenauszählung inklusive Enthaltungen.
+- Wahlen: Einzelwahl mit bis zu 5 Personen.
+- Wortmeldungen und Anträge über das Abstimmgerät erfassen; Anträge manuell eingeben oder importieren, auch kurzfristig.
+- Berichte: pro Beschluss eine Excel-Datei, optional Screenshot des Ergebnisses.
 
 ## Betriebsarten
 
@@ -46,7 +46,7 @@ updated: 2026-12-18
 
 ## Grenzen und Alternative
 
-BoardARS™ ist bewusst schlank gehalten. Für **mehrere unterschiedliche Gewichtungen, komplexe Wahlmodi, freie Quoren oder Wahlen mit mehr als 5 Personen** ist [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md) die passende Software.
+BoardARS™ hat einen kleineren Funktionsumfang. Für mehrere unterschiedliche Gewichtungen, komplexe Wahlmodi, freie Quoren oder Wahlen mit mehr als 5 Personen ist [AssemblARS™](assemblars-mitglieder-und-hauptversammlung.md) die passende Software.
 
 ## Häufige Fragen
 

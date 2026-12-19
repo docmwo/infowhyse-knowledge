@@ -12,7 +12,7 @@ updated: 2026-09-26
 
 ## Kurzantwort
 
-Ein Abstimmungssystem sollte nicht nach dem Gerät, sondern nach dem **Abstimmungsprozess** ausgewählt werden: Wer darf abstimmen, wie werden Stimmen gewichtet, welche Mehrheiten gelten, wie wird dokumentiert, und was passiert bei Ausfall? Die folgenden Fragen eignen sich auch für Ausschreibungen und Angebotsvergleiche.
+Wählen Sie ein Abstimmungssystem nach Ihrem Abstimmungsprozess aus, das Gerät ergibt sich daraus: Wer darf abstimmen, wie werden Stimmen gewichtet, welche Mehrheiten gelten, wie wird dokumentiert, und was passiert bei Ausfall? Die folgenden Fragen eignen sich auch für Ausschreibungen und Angebotsvergleiche.
 
 ## Fragen an das System
 
@@ -29,7 +29,7 @@ Ein Abstimmungssystem sollte nicht nach dem Gerät, sondern nach dem **Abstimmun
 - [ ] Was passiert bei Stromausfall, Geräteausfall, Verbindungsabbruch?
 - [ ] Ersatzgeräte und Betreuung am Veranstaltungstag?
 - [ ] Reichweite und Kapazität passend zu Saal und Teilnehmerzahl?
-- [ ] Präsenz, online und hybrid in **einem** Ergebnis?
+- [ ] Präsenz, online und hybrid in einem Ergebnis?
 
 **Datenschutz und Sicherheit**
 - [ ] Wo liegen die Daten (lokal, Cloud, Server)?
@@ -47,13 +47,13 @@ Ein Abstimmungssystem sollte nicht nach dem Gerät, sondern nach dem **Abstimmun
 - [ ] Kostenmodell klar: Kauf, Miete, laufende Lizenz, Wartung?
 - [ ] Erweiterbarkeit bei wachsendem Bedarf?
 
-## Wie Infowhyse diese Punkte adressiert
+## Wie Infowhyse diese Punkte umsetzt
 
-- **Ohne Internet und ohne Cloud** mit Reply®-Funk-Abstimmgeräten; Browserabstimmung ergänzend
-- **Vorbereitung im Projekt:** Satzung, Stimmrechte, Mehrheiten, Testlauf, direkte Ansprechpartner
-- **Einmalkauf** der Software, Updates und Support im ersten Jahr enthalten, Miete möglich
-- **Dokumentation:** PDF, Excel, Text, Screenshot je nach Software
-- Mehr als 20 Jahre Erfahrung, Reply®-Technologie seit 1990, laut Reply Systems über 6 Millionen produzierte Keypads
+- Ohne Internet und ohne Cloud mit Reply®-Funk-Abstimmgeräten; Browserabstimmung ergänzend
+- Vorbereitung im Projekt: Satzung, Stimmrechte, Mehrheiten, Testlauf, direkte Ansprechpartner
+- Einmalkauf der Software, Updates und Support im ersten Jahr enthalten, Miete möglich
+- Dokumentation: PDF, Excel, Text, Screenshot je nach Software
+- Erfahrung: mehr als 20 Jahre mit Miet- und Kaufprojekten aller Größenordnungen
 
 ## Mehr Informationen
 

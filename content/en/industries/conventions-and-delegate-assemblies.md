@@ -16,7 +16,7 @@ updated: 2026-12-18
 
 ## Short answer
 
-Party and union conventions, delegate assemblies, houses of delegates and the general assemblies of chambers and professional bodies combine **many motions, officer elections and credentialed delegates**. **BoardARS™** with **Reply® keypads** handles fast votes on motions, voting behaviour output, voting-rights administration, single elections of up to 5 people and a report per resolution. For very large conventions with complex elections, several ballots and different quorums, **[AssemblARS™](../solutions/assemblars-general-meetings.md)** is the right choice. Online or hybrid participation works with BoardARS™ and BYOPAD™.
+Party and union conventions, delegate assemblies, houses of delegates and the general assemblies of chambers and professional bodies combine many motions, officer elections and credentialed delegates. BoardARS™ with Reply® keypads handles fast votes on motions, voting behaviour output, voting-rights administration, single elections of up to 5 people and a report per resolution. For very large conventions with complex elections, several ballots and different quorums, [AssemblARS™](../solutions/assemblars-general-meetings.md) is the right choice. Online or hybrid participation works with BoardARS™ and BYOPAD™.
 
 ## Typical votes
 
@@ -28,12 +28,12 @@ Party and union conventions, delegate assemblies, houses of delegates and the ge
 
 ## Requirements
 
-- **Delegate lists and voting rights** entered in advance, attendance visible live
-- **Time pressure:** many motions in little time, results in seconds
-- **Secret and open votes** per agenda item
-- **Traceable minutes** for the chair and the presiding officers
-- **Simple to use** for delegates of all ages
-- **Reliability** regardless of the convention centre's network
+- Delegate lists and voting rights entered in advance, attendance visible live
+- Time pressure: many motions in little time, results in seconds
+- Secret and open votes per agenda item
+- Traceable minutes for the chair and the presiding officers
+- Simple to use for delegates of all ages
+- Works regardless of the convention centre's network
 
 ## Recommended setup
 

@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenversammlungen eignet sich **BoardARS™** mit **Reply®-Abstimmgeräten**: schnelle Abstimmung über Anträge, Ausgabe des Abstimmverhaltens, Stimmrechtsverwaltung, Einzelwahlen mit bis zu 5 Personen und ein Protokoll je Beschluss. Bei sehr großen Parteitagen mit komplexen Wahlen, mehreren Wahlgängen und unterschiedlichen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) in Frage. Online oder hybrid ist mit BoardARS™ oder AssemblARS™ und BYOPAD™ möglich.
+Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenversammlungen eignet sich BoardARS™ mit Reply®-Abstimmgeräten: schnelle Abstimmung über Anträge, Ausgabe des Abstimmverhaltens, Stimmrechtsverwaltung, Einzelwahlen mit bis zu 5 Personen und ein Protokoll je Beschluss. Bei sehr großen Parteitagen mit komplexen Wahlen, mehreren Wahlgängen und unterschiedlichen Quoren kommt [AssemblARS™](../loesungen/assemblars-mitglieder-und-hauptversammlung.md) in Frage. Online oder hybrid ist mit BoardARS™ oder AssemblARS™ und BYOPAD™ möglich.
 
 ## Typische Abstimmungen
 
@@ -26,11 +26,11 @@ Für Parteitage, Kreis-, Orts- und Landesversammlungen sowie andere Delegiertenv
 
 ## Anforderungen
 
-- **Delegiertenlisten und Stimmrechte** vorab hinterlegt, Anwesenheit live sichtbar
-- **Zeitdruck:** viele Anträge in kurzer Zeit, Ergebnisse in Sekunden
-- **Geheime und offene Abstimmung** je Tagesordnungspunkt
-- **Nachvollziehbares Protokoll** für die Versammlungsleitung und das Tagungspräsidium
-- **Einfache Bedienung** für Delegierte aller Altersgruppen
+- Delegiertenlisten und Stimmrechte vorab hinterlegt, Anwesenheit live sichtbar
+- Zeitdruck: viele Anträge in kurzer Zeit, Ergebnisse in Sekunden
+- Geheime und offene Abstimmung je Tagesordnungspunkt
+- Nachvollziehbares Protokoll für die Versammlungsleitung und das Tagungspräsidium
+- Einfache Bedienung für Delegierte aller Altersgruppen
 
 ## Empfohlene Technik
 

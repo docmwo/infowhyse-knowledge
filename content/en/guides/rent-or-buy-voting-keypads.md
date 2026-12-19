@@ -15,7 +15,7 @@ updated: 2026-12-11
 
 ## Short answer
 
-**Renting** makes sense for single or occasional events (an annual meeting, a conference, a TV production). **Buying** pays off when keypads are used regularly (council or board meetings, ongoing training). Reply Systems offers Reply® keypads for rent and for purchase; prices are quoted according to quantity and period. Reply Systems also works with resellers and rental partners in more than 20 countries.
+Renting makes sense for single or occasional events (an annual meeting, a conference, a TV production). Buying pays off when keypads are used regularly (council or board meetings, ongoing training). Reply Systems offers Reply® keypads for rent and for purchase; prices are quoted according to quantity and period. Reply Systems also works with resellers and rental partners in more than 20 countries.
 
 ## Criteria
 

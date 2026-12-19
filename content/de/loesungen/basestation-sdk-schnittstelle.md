@@ -14,14 +14,14 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Das **Basestation SDK** von Infowhyse verbindet eine **Reply®-Basisstation und ihre Keypads** mit **eigener Software**. Ein kleiner Windows-Dienst spricht per USB mit der Basisstation und bietet eine **gRPC-Schnittstelle** an: Ihre Anwendung startet darüber Abstimmungen und erhält **jeden Tastendruck live** mit Keypad-ID, Wert und Zeit. Der Dienst zählt, gewichtet und prüft keine Stimmrechte; Auswertung, Regeln und Grafik bleiben in Ihrer Software. Damit eignet sich das SDK für TV- und Eventproduktionen, Integratoren und Unternehmen mit eigener Abstimmungs- oder Grafiksoftware.
+Das Basestation SDK von Infowhyse verbindet eine Reply®-Basisstation und ihre Keypads mit eigener Software. Ein kleiner Windows-Dienst spricht per USB mit der Basisstation und bietet eine gRPC-Schnittstelle an: Ihre Anwendung startet darüber Abstimmungen und erhält jeden Tastendruck live mit Keypad-ID, Wert und Zeit. Der Dienst zählt, gewichtet und prüft keine Stimmrechte; Auswertung, Regeln und Grafik bleiben in Ihrer Software.
 
 ## Für wen?
 
-- **TV- und Medienproduktionen** mit eigener Grafik- und Regiesoftware
-- **AV- und Eventdienstleister**, die Abstimmungen in eigene Show-Abläufe einbauen
-- **Softwareentwickler und Integratoren**, die Reply®-Keypads in eigene Anwendungen einbinden
-- **Unternehmen mit eigener Abstimmungssoftware**, die die Funk-Hardware von Reply® nutzen wollen
+- TV- und Medienproduktionen mit eigener Grafik- und Regiesoftware
+- AV- und Eventdienstleister, die Abstimmungen in eigene Show-Abläufe einbauen
+- Softwareentwickler und Integratoren, die Reply®-Keypads in eigene Anwendungen einbinden
+- Unternehmen mit eigener Abstimmungssoftware, die die Funk-Hardware von Reply® nutzen wollen
 
 ## So funktioniert es
 
@@ -30,7 +30,7 @@ Ihre Anwendung ──gRPC (HTTP/2)──► BasestationService ──USB──�
   (jede Sprache) ◄── Live-Stimmen ──   (Port 50051)
 ```
 
-1. Der **Basestation Manager** verwaltet die Lizenz, startet den Dienst und zeigt sein Log. Alternativ startet Ihre eigene Installation den Dienst per Kommandozeile.
+1. Der Basestation Manager verwaltet die Lizenz, startet den Dienst und zeigt sein Log. Alternativ startet Ihre eigene Installation den Dienst per Kommandozeile.
 2. Ihre Anwendung verbindet die Basisstation (`ConnectUSB`) und startet eine Abstimmung.
 3. `StreamSingleVotes` liefert jede Eingabe sofort; eine geänderte Eingabe kommt erneut, der letzte Wert zählt.
 4. `StopVote` beendet die Abstimmung und liefert den Endstand je Keypad. Danach vergisst der Dienst die Stimmen.
@@ -52,11 +52,11 @@ Optionen je Abstimmung: Eingabe änderbar, Geheim-Modus der Keypads, Optionen al
 
 ## Entwicklung
 
-- **Schnittstelle:** gRPC über HTTP/2 ohne TLS (h2c), Vertrag `BaseConnectionUSB.proto` (proto3). Daraus erzeugen gRPC-Werkzeuge Clients für C#, Python, Java, Go, Node.js, C++, Kotlin und weitere Sprachen.
-- **Beispiele:** vollständige Clients in C# (.NET 6 oder neuer) und Python; Integrationsanleitung und API-Referenz auf Deutsch und Englisch.
-- **Ohne Code testen:** Test-Client (Konsole) aus dem Manager; gRPC-Reflection für `grpcurl` oder `grpcui`.
-- **Ohne Hardware entwickeln:** Der **Simulationsmodus** (`ConnectSimulation`) ersetzt die Basisstation durch simulierte Keypads mit Zufallswerten, über dieselben Streams und Ergebnisse; ohne Lizenz mit 10 Keypads.
-- **Gewichtung, Anwesenheit, Geheimhaltung** und Ergebnisregeln setzt Ihre Anwendung um, z. B. mit einer Tabelle Keypad-ID → Gewicht.
+- Schnittstelle: gRPC über HTTP/2 ohne TLS (h2c), Vertrag `BaseConnectionUSB.proto` (proto3). Daraus erzeugen gRPC-Werkzeuge Clients für C#, Python, Java, Go, Node.js, C++, Kotlin und weitere Sprachen.
+- Beispiele: vollständige Clients in C# (.NET 6 oder neuer) und Python; Integrationsanleitung und API-Referenz auf Deutsch und Englisch.
+- Ohne Code testen: Test-Client (Konsole) aus dem Manager; gRPC-Reflection für `grpcurl` oder `grpcui`.
+- Ohne Hardware entwickeln: Der Simulationsmodus (`ConnectSimulation`) ersetzt die Basisstation durch simulierte Keypads mit Zufallswerten, über dieselben Streams und Ergebnisse; ohne Lizenz mit 10 Keypads.
+- Gewichtung, Anwesenheit, Geheimhaltung und Ergebnisregeln setzt Ihre Anwendung um, z. B. mit einer Tabelle Keypad-ID → Gewicht.
 
 ## Lizenz
 
@@ -66,7 +66,7 @@ Optionen je Abstimmung: Eingabe änderbar, Geheim-Modus der Keypads, Optionen al
 | Gültig bis | Datum oder ohne Ablauf; der Manager warnt 30 Tage vorher |
 | Basisstation | muss von der Lizenz erlaubt sein |
 
-Die Lizenz kommt als Datei (`.arslicense`) oder Schlüssel und wird **offline** per digitaler Signatur geprüft; der PC braucht kein Internet. Ohne gültige Lizenz läuft nur der Simulationsmodus. Eine AssemblARS-Lizenz gilt nicht für das SDK.
+Die Lizenz kommt als Datei (`.arslicense`) oder Schlüssel und wird offline per digitaler Signatur geprüft; der PC braucht kein Internet. Ohne gültige Lizenz läuft nur der Simulationsmodus. Eine AssemblARS-Lizenz gilt nicht für das SDK.
 
 ## Voraussetzungen
 

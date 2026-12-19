@@ -14,7 +14,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Das Reply® Interact ist ein kompaktes, leichtes Funk-Abstimmgerät mit **10 Tasten** und **5-stelligem Display**. Es deckt die meisten Anwendungen ab: Versammlungen, Schulungen, Gruppendiskussionen, Klassenarbeiten, Quiz und Wahlen. Es bietet mehr Funktionen als das Interact Mini, etwa Anmeldung mit eindeutiger ID, freie Zahleneingabe und Wahlmodus.
+Das Reply® Interact ist ein kleines, leichtes Funk-Abstimmgerät mit 10 Tasten und 5-stelligem Display. Es wird in Versammlungen, Schulungen, Gruppendiskussionen, Klassenarbeiten, beim Quiz und bei Wahlen eingesetzt. Gegenüber dem Interact Mini kann es mehr, zum Beispiel Anmeldung mit eindeutiger ID, freie Zahleneingabe und einen Wahlmodus.
 
 ## Technische Daten
 
@@ -36,8 +36,7 @@ Hersteller-Kurzübersicht: Reply® Interact IN2100.
 
 ## Wann Interact statt Interact Mini oder Pro?
 
-- **Mehr als 5 Antwortoptionen** oder freie Zahleneingabe nötig → Interact statt Interact Mini.
-- **Sehr große Veranstaltungen, Wahlen mit Kandidatenlisten, wiederaufladbarer Akku gewünscht** → [Reply® Interact Pro](reply-interact-pro.md).
+Nehmen Sie das Interact statt des Interact Mini, wenn Sie mehr als 5 Antwortoptionen oder eine freie Zahleneingabe brauchen. Für sehr große Veranstaltungen, Wahlen mit Kandidatenlisten oder wenn ein Akku gewünscht ist, passt das [Reply® Interact Pro](reply-interact-pro.md).
 
 ## Mehr Informationen
 

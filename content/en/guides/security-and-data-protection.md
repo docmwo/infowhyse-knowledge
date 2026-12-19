@@ -16,20 +16,20 @@ updated: 2026-12-11
 
 ## Short answer
 
-With Reply® keypads, in-person votes travel by **encrypted radio without internet**, the data stays **locally on the organiser's PC**, and there is **no cloud connection** (CouncilARS™). With browser voting (BYOPAD™), votes pass through a server and session data is deleted after the session. For secret ballots, only the overall result is stored. No method offers absolute security; what matters is a suitable concept and good organisation.
+With Reply® keypads, in-person votes travel by encrypted radio without internet, the data stays locally on the organiser's PC, and there is no cloud connection (CouncilARS™). With browser voting (BYOPAD™), votes pass through a server and session data is deleted after the session. For secret ballots, only the overall result is stored. No method offers absolute security; what matters is a suitable concept and good organisation.
 
 ## Wireless keypads (Reply® Interact)
 
-- **Proprietary radio protocol** with its own encryption and integrity check; signals can only be read or generated with the matching parameters (modulation, address, format).
-- **Short range:** the signal essentially stays within the meeting room.
-- **Confirmation to the keypad:** participants see that their vote arrived.
-- **Honest assessment:** any encryption can in principle be broken with enough effort; the aim is to make interception and forgery as hard as possible.
+- Proprietary radio protocol with its own encryption and integrity check; signals can only be read or generated with the matching parameters (modulation, address, format).
+- Short range: the signal essentially stays within the meeting room.
+- Confirmation to the keypad: participants see that their vote arrived.
+- Limits: any encryption can in principle be broken with enough effort; the aim is to make interception and forgery as hard as possible.
 
 ## Browser voting (BYOPAD™)
 
 - No app, no user registration
 - Encrypted transmission; votes pass through a server; session data is deleted after the session
-- **Choose event codes that cannot be guessed**, and for sensitive sessions use a session password or individual passwords per participant
+- Choose event codes that cannot be guessed, and for sensitive sessions use a session password or individual passwords per participant
 - Session types: anonymous, anonymous with password, identified with individual password
 
 ## Data storage

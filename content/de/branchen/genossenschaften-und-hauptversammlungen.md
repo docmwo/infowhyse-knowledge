@@ -15,7 +15,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Bei Haupt-, General- und Aktionärsversammlungen kommt es auf **gewichtete Stimmen, Anteile, Quoren, Vollmachten und lückenlose Dokumentation** an. Dafür bietet Infowhyse **AssemblARS™** mit **Reply® Interact Pro** oder **Interact**: mehrere Gewichtungen (z. B. Köpfe und Anteile), frei wählbare Mehrheiten und Quoren, Vollmachten mit Weisungen, komplexe Wahlen mit Folgewahlgängen, Protokoll und Audit-Log. Abgestimmt wird offline mit Keypads, per Smartphone (BYOPAD™) oder mit beidem gleichzeitig. Für einfachere Versammlungen gibt es BoardARS™.
+Bei Haupt-, General- und Aktionärsversammlungen kommt es auf gewichtete Stimmen, Anteile, Quoren, Vollmachten und lückenlose Dokumentation an. Dafür bietet Infowhyse AssemblARS™ mit Reply® Interact Pro oder Interact: mehrere Gewichtungen (z. B. Köpfe und Anteile), frei wählbare Mehrheiten und Quoren, Vollmachten mit Weisungen, komplexe Wahlen mit Folgewahlgängen, Protokoll und Audit-Log. Abgestimmt wird offline mit Keypads, per Smartphone (BYOPAD™) oder mit beidem gleichzeitig. Für einfachere Versammlungen gibt es BoardARS™.
 
 ## Typische Abstimmungen
 
@@ -26,12 +26,12 @@ Bei Haupt-, General- und Aktionärsversammlungen kommt es auf **gewichtete Stimm
 
 ## Besondere Anforderungen
 
-- **Anteile oder Stimmrechte** unterscheiden sich; eine Stimme zählt nicht bei allen gleich
-- **Vollmachten und Weisungen** müssen vor Beginn erfasst sein
-- **Beschlussfähigkeit** verändert sich, wenn Teilnehmer kommen oder gehen
-- **Einzelne Ausschlüsse** von Abstimmungen
-- **Dokumentation** je Beschluss für Versammlungsleitung, Notar und Protokoll
-- **Große Teilnehmerzahlen** und weitläufige Säle: Reichweite und Kanalplanung
+- Anteile oder Stimmrechte unterscheiden sich; eine Stimme zählt nicht bei allen gleich
+- Vollmachten und Weisungen müssen vor Beginn erfasst sein
+- Beschlussfähigkeit verändert sich, wenn Teilnehmer kommen oder gehen
+- Einzelne Ausschlüsse von Abstimmungen
+- Dokumentation je Beschluss für Versammlungsleitung, Notar und Protokoll
+- Große Teilnehmerzahlen und weitläufige Säle: Reichweite und Kanalplanung
 
 ## Was das System leistet
 
@@ -45,12 +45,12 @@ Bei Haupt-, General- und Aktionärsversammlungen kommt es auf **gewichtete Stimm
 | Offen, namentlich, geheim | je Abstimmung |
 | Protokoll | PDF oder Markdown mit Anwesenheit je Abstimmung, dazu Audit-Log |
 
-Nach Erfahrung von Infowhyse liegen die meisten Fehlerquellen nicht in der Technik, sondern in unklaren Satzungsregelungen. Deshalb werden Stimmrechte, Mehrheiten und Sonderfälle vorab gemeinsam geprüft. Das ist keine Rechtsberatung; rechtliche Fragen klären Sie mit Ihrer Rechtsberatung.
+Nach Erfahrung von Infowhyse entstehen die meisten Fehler durch unklare Satzungsregelungen und seltener durch die Technik. Deshalb werden Stimmrechte, Mehrheiten und Sonderfälle vorab gemeinsam geprüft. Das ist keine Rechtsberatung; rechtliche Fragen klären Sie mit Ihrer Rechtsberatung.
 
 ## Empfohlene Technik
 
-- **Präsenz:** [Reply® Interact Pro](../hardware/reply-interact-pro.md) (Akku, ca. 100 m Reichweite, Kandidatenwahl) oder [Interact](../hardware/reply-interact.md)
-- **Hybrid:** AssemblARS™ kann Keypads und Smartphones per [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) in derselben Abstimmung auswerten (BYOPAD™ braucht Internet). Mehrfachstimmen für einen Kandidaten (Häufeln) gehen nur mit Keypads.
+- Präsenz: [Reply® Interact Pro](../hardware/reply-interact-pro.md) (Akku, ca. 100 m Reichweite, Kandidatenwahl) oder [Interact](../hardware/reply-interact.md)
+- Hybrid: AssemblARS™ kann Keypads und Smartphones per [BYOPAD™](../loesungen/byopad-browser-abstimmung.md) in derselben Abstimmung auswerten (BYOPAD™ braucht Internet). Mehrfachstimmen für einen Kandidaten (Häufeln) gehen nur mit Keypads.
 
 ## Mehr Informationen
 

@@ -16,21 +16,21 @@ updated: 2026-12-11
 
 ## Short answer
 
-For congresses, scientific conferences, pharma meetings and continuing medical education (CME), **EdiVote®** connects live questions with PowerPoint. The audience answers with **Reply® keypads** or **smartphones (BYOPAD™)**. Results appear in the presentation immediately and can be analysed in an Excel report.
+For congresses, scientific conferences, pharma meetings and continuing medical education (CME), EdiVote® connects live questions with PowerPoint. The audience answers with Reply® keypads or smartphones (BYOPAD™). Results appear in the presentation immediately and can be analysed in an Excel report.
 
 ## Typical uses
 
-- **Knowledge checks before and after a talk** to show learning progress
-- **Case votes** in symposia and workshops
-- **Opinion polls** and audience questions without microphone logistics
-- **Anonymous feedback** on sessions and speakers
-- **Quizzes** and gamification to keep attendees engaged
-- **Breakdowns by group**, for example by specialty (demographic analysis)
+- Knowledge checks before and after a talk to show learning progress
+- Case votes in symposia and workshops
+- Opinion polls and audience questions without microphone logistics
+- Anonymous feedback on sessions and speakers
+- Quizzes and gamification to keep attendees engaged
+- Breakdowns by group, for example by specialty (demographic analysis)
 
 ## Requirements
 
 - Answers within seconds, even with hundreds of participants
-- Reliable even when hotel Wi-Fi is overloaded
+- Works even when the hotel Wi-Fi is overloaded
 - Anonymous answers where needed
 - Integration into speakers' existing slide decks
 - Reports for organisers and sponsors
@@ -50,7 +50,7 @@ Many conferences mix both: keypads in the hall, BYOPAD™ for online attendees. 
 ## Practical notes
 
 - EdiVote® runs with PowerPoint for Windows (2016 up to Office 365; not the browser version, not Mac). Check early if speakers use Macs.
-- Keypads can be **rented** for a conference.
+- Keypads can be rented for a conference.
 - A rehearsal before the event reduces risk; presentations and run-of-show can be prepared together with the organiser.
 
 ## More information

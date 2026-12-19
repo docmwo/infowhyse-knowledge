@@ -15,19 +15,19 @@ updated: 2026-09-26
 
 ## Kurzantwort
 
-Ein **TED-System** (Tele-Dialog; heute allgemein Synonym für elektronische Abstimmanlage, Audience Response System oder „Clicker“) besteht aus Funk-Abstimmgeräten, einer Basisstation (Empfänger) und Software auf einem PC. Es arbeitet **ohne Internet und ohne WLAN**: Die Stimmen laufen per Funk zur Basisstation, von dort auf den PC, der das Ergebnis sofort anzeigt.
+Ein TED-System (Tele-Dialog; heute allgemein Synonym für elektronische Abstimmanlage, Audience Response System oder „Clicker“) besteht aus Funk-Abstimmgeräten, einer Basisstation (Empfänger) und Software auf einem PC. Es arbeitet ohne Internet und ohne WLAN: Die Stimmen laufen per Funk zur Basisstation, von dort auf den PC, der das Ergebnis sofort anzeigt.
 
 ## So funktioniert es
 
-1. **Teilnehmer geben ihre Stimme** am Reply®-Abstimmgerät ab. Eine Taste genügt; die zuletzt gedrückte Taste zählt, mehrfaches Drücken derselben Taste ändert nichts.
-2. **Die Daten werden verschlüsselt per Funk** an die Reply®-Basisstation übertragen. Das Gerät erhält eine Bestätigung, dass die Eingabe angekommen ist.
-3. **Die Basisstation leitet die Antworten an die Software** auf dem PC weiter, die das Ergebnis sofort für Moderator oder Gruppe anzeigt (Beamer, Bildschirm).
+1. Teilnehmer geben ihre Stimme am Reply®-Abstimmgerät ab. Eine Taste genügt; die zuletzt gedrückte Taste zählt, mehrfaches Drücken derselben Taste ändert nichts.
+2. Die Daten werden verschlüsselt per Funk an die Reply®-Basisstation übertragen. Das Gerät erhält eine Bestätigung, dass die Eingabe angekommen ist.
+3. Die Basisstation leitet die Antworten an die Software auf dem PC weiter, die das Ergebnis sofort für Moderator oder Gruppe anzeigt (Beamer, Bildschirm).
 
 Ergebnisse lassen sich darstellen als Gesamtergebnis der Gruppe, Einzelantworten, demografische Auswertung, Punktestand oder Team-Ranking.
 
 ## Warum offline?
 
-Bei rechtlich relevanten oder zeitkritischen Abstimmungen zählen Zuverlässigkeit, Datenschutz und Verfügbarkeit:
+Für rechtlich relevante oder zeitkritische Abstimmungen hat die Offline-Abstimmung diese Vorteile:
 
 - unabhängig von WLAN, Mobilfunk und IT-Richtlinien des Veranstaltungsorts
 - keine Ablenkung durch Smartphones (E-Mail, Messenger)

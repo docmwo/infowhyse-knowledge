@@ -14,7 +14,7 @@ updated: 2026-12-18
 
 ## Kurzantwort
 
-Bei **namentlichen** Abstimmungen wird jede Stimme dem Teilnehmer zugeordnet und dokumentiert. Bei **geheimen** Abstimmungen wird nur das Gesamtergebnis gespeichert, das Einzelvotum ist nicht rekonstruierbar. **Offen** heißt, das Abstimmverhalten ist sichtbar (z. B. Ampelanzeige), muss aber nicht ins Protokoll. Elektronische Systeme wie CouncilARS™ und BoardARS™ unterstützen alle Varianten je Tagesordnungspunkt.
+Bei namentlichen Abstimmungen wird jede Stimme dem Teilnehmer zugeordnet und dokumentiert. Bei geheimen Abstimmungen wird nur das Gesamtergebnis gespeichert, das Einzelvotum ist nicht rekonstruierbar. Offen heißt, das Abstimmverhalten ist sichtbar (z. B. Ampelanzeige), muss aber nicht ins Protokoll. Elektronische Systeme wie CouncilARS™ und BoardARS™ unterstützen alle Varianten je Tagesordnungspunkt.
 
 ## Die Varianten
 
@@ -33,9 +33,9 @@ Bei **namentlichen** Abstimmungen wird jede Stimme dem Teilnehmer zugeordnet und
 
 ## Wichtig bei Wahlen
 
-Ob und wie eine **geheime Wahl** elektronisch zulässig ist, ist rechtlich geregelt und unterscheidet sich je nach Organisation und Land. Bei Kommunalgremien kann z. B. die auf der Wand sichtbare Ergebnisanzeige mit dem Wahlgeheimnis kollidieren. Ein Praxisbeispiel finden Sie im [Beitrag zur Kommunalaufsicht Brandenburg](kommunalaufsicht-praxisbeispiel-brandenburg.md).
+Ob und wie eine geheime Wahl elektronisch zulässig ist, ist rechtlich geregelt und unterscheidet sich je nach Organisation und Land. Bei Kommunalgremien kann z. B. die auf der Wand sichtbare Ergebnisanzeige mit dem Wahlgeheimnis kollidieren. Ein Praxisbeispiel finden Sie im [Beitrag zur Kommunalaufsicht Brandenburg](kommunalaufsicht-praxisbeispiel-brandenburg.md).
 
-## Best Practice
+## Empfehlung
 
 Schon in der Vorbereitung festlegen, welche Tagesordnungspunkte geheim oder namentlich abgestimmt werden und welche Berichte danach benötigt werden. So vermeiden Sie Fehlkonfigurationen während der Sitzung.
 
