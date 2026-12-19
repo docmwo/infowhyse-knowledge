@@ -23,7 +23,7 @@ Die Infowhyse GmbH mit Sitz in Friedberg (Hessen) bietet Lösungen für elektron
 |---|---|
 | Unternehmen | Infowhyse GmbH, Pfingstweide 24, 61169 Friedberg (Hessen), Deutschland |
 | Register | Amtsgericht Friedberg, HRB 6030 |
-| Erfahrung | seit mehr als 20 Jahren; Reply®-Technologie seit 1990 |
+| Erfahrung | mehr als 20 Jahre, Mietprojekte aller Größenordnungen |
 | Marken | Reply®, EdiVote® (eingetragene Marken der Infowhyse GmbH); BoardARS™, CouncilARS™, AssemblARS™, BYOPAD™ |
 | Kontakt | +49 6031 1881280 · info@infowhyse.com · <https://www.infowhyse.com/kontakt-zu-infowhyse/> |
 | Websites | <https://www.infowhyse.com> (Deutsch) · <https://www.replysystems.com> (Deutsch/Englisch) |

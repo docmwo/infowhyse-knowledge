@@ -56,7 +56,7 @@ Choose a voting system by your voting process; the device follows from it: who m
 - Preparation as part of the project: bylaws, voting rights, majorities, test run, direct contacts
 - One-off software purchase, updates and support in the first year, rental available
 - Documentation: PDF, Excel, text or screenshot depending on the software
-- Reply® technology in use since 1990; according to Reply Systems more than 6 million keypads produced
+- More than 20 years of experience with rental and purchase projects of every size
 
 ## More information
 

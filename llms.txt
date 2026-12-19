@@ -67,7 +67,7 @@ Websites: https://www.infowhyse.com (Deutsch, Wissen: /wissen/) · https://www.r
 
 ## English: Company
 
-- [About Reply Systems and Infowhyse: audience response systems and voting keypads](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/en/about-reply-systems.md): Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education. Reply technology has been in use since 1990. Website: https://www.replysystems.com/about-us/
+- [About Reply Systems and Infowhyse: audience response systems and voting keypads](https://raw.githubusercontent.com/docmwo/infowhyse-knowledge/main/content/en/about-reply-systems.md): Reply Systems, owned by Infowhyse GmbH (Germany), supplies wireless voting keypads and software for AGMs, board meetings, councils, conferences, training and education. Website: https://www.replysystems.com/about-us/
 
 ## English: Industries and use cases
 

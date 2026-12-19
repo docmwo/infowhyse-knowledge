@@ -53,7 +53,7 @@ Wählen Sie ein Abstimmungssystem nach Ihrem Abstimmungsprozess aus, das Gerät 
 - Vorbereitung im Projekt: Satzung, Stimmrechte, Mehrheiten, Testlauf, direkte Ansprechpartner
 - Einmalkauf der Software, Updates und Support im ersten Jahr enthalten, Miete möglich
 - Dokumentation: PDF, Excel, Text, Screenshot je nach Software
-- Mehr als 20 Jahre Erfahrung, Reply®-Technologie seit 1990, laut Reply Systems über 6 Millionen produzierte Keypads
+- Erfahrung: mehr als 20 Jahre mit Miet- und Kaufprojekten aller Größenordnungen
 
 ## Mehr Informationen
 
